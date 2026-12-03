@@ -1,0 +1,3 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+export default defineConfig({plugins:[react()],server:{proxy:{'/api':'http://127.0.0.1:5187'},fs:{deny:['.env','.env.*','**/.local/**','**/*.sqlite*','**/*.pem','**/*.key']}},build:{target:'es2020',rollupOptions:{input:{"home":"index.html","services":"services/index.html","about":"about/index.html","results":"results/index.html","book":"book/index.html","contact":"contact/index.html","staff":"staff/index.html","privacy":"privacy/index.html","brown":"versions/brown/index.html","mixed":"versions/mixed/index.html","compare":"compare/index.html"}}}});

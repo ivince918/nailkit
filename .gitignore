@@ -10,3 +10,9 @@ dist
 !.env.example
 *.pem
 *.key
+
+# Appointment databases, local staff credentials and SQLite journals
+.local/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

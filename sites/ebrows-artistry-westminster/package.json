@@ -1,0 +1,24 @@
+{
+  "name": "site-ebrows-artistry-westminster",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "api": "node scripts/backend.mjs api",
+    "start": "node scripts/backend.mjs start",
+    "staff:create": "node scripts/backend.mjs staff:create",
+    "test": "node --test ../../packages/template/server/appointments/*.test.mjs ../../packages/template/src/designs/esthetics/requests.test.mjs",
+    "build": "vite build && node scripts/prerender.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 5184"
+  },
+  "engines": { "node": ">=24.14.0 <25" },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.3.4"
+  }
+}

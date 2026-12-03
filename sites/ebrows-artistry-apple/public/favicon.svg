@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#835944"/>
+      <stop offset="1" stop-color="#57382a"/>
+    </linearGradient>
+    <linearGradient id="glyph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf5ec"/>
+      <stop offset="1" stop-color="#ecdcc7"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".32"/>
+      <stop offset=".35" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Continuous-corner tile (squircle), lit from above -->
+  <path d="M0 20C0 5 5 0 20 0H44C59 0 64 5 64 20V44C64 59 59 64 44 64H20C5 64 0 59 0 44Z" fill="url(#bg)"/>
+  <path d="M.5 20C.5 5.5 5.5.5 20 .5H44C58.5.5 63.5 5.5 63.5 20V44C63.5 58.5 58.5 63.5 44 63.5H20C5.5 63.5.5 58.5.5 44Z" fill="none" stroke="url(#edge)"/>
+  <!-- Brand mark: brow over e, optically centred (sits slightly above true centre) -->
+  <g fill="url(#glyph)" transform="translate(3.1 4.4) scale(.74)">
+    <path d="M12 20C25 5 47 5 66 17C48 10 29 12 12 20Z"/>
+    <path fill-rule="evenodd" d="M47 43C42 49 36 52 29 51C19 50 14 42 17 31C20 20 29 14 38 16C46 17 50 24 47 32L25 38C24 44 27 47 32 47C37 48 42 45 45 41ZM26 34L40 30C42 23 40 19 36 19C32 18 28 24 26 34Z" transform="translate(6 12)"/>
+  </g>
+</svg>

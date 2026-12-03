@@ -1,0 +1,244 @@
+/* Only the selected cream/olive homepage gets this visual and motion pass.
+   The comparison versions and all working product pages retain their styling. */
+.eb-page-home.eb-home-polished {
+  --home-ease: cubic-bezier(.22, .75, .2, 1);
+  --home-fast: 180ms;
+  --home-reveal: 850ms;
+  --portrait-blend-start: 48%;
+}
+.eb-home-polished .eb-cover {
+  overflow: clip;
+  padding-bottom: 52px;
+}
+.eb-home-polished .eb-cover::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  bottom: -1px;
+  left: -5%;
+  width: 110%;
+  height: 44px;
+  background: var(--bg);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+.eb-home-polished .eb-cover-photo { overflow: hidden; }
+.eb-home-polished .eb-cover-photo img { transform-origin: 62% 45%; }
+.eb-home-polished.eb-page-home .eb-cover-shade {
+  background: linear-gradient(90deg, #5c6b53 0%, #5c6b53 var(--portrait-blend-start), #5c6b53c4 56%, #5c6b5340 68%, #5c6b5300 80%),
+              linear-gradient(0deg, #35462d42, transparent 40%);
+}
+.eb-cover-light {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 24% 0%, #e2e9cb13, transparent 55%);
+}
+.eb-portrait-lines {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: 22px;
+  right: -1%;
+  height: calc(100% + 30px);
+  width: 51%;
+  stroke: #faf6f0;
+  stroke-width: .8;
+  opacity: .23;
+}
+.eb-portrait-lines path + path { opacity: .45; }
+.eb-home-polished .eb-cover-content .eb-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.eb-home-polished .eb-cover-content .eb-eyebrow::before {
+  content: '';
+  width: 32px;
+  height: 1px;
+  flex: 0 0 32px;
+  background: currentColor;
+  opacity: .6;
+}
+.eb-home-polished .eb-title-line { display: block; }
+.eb-cover-explore {
+  position: absolute;
+  bottom: 57px;
+  left: 6%;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  font-size: .68rem;
+  letter-spacing: .04em;
+  color: #faf6f0;
+}
+.eb-explore-icon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #faf6f070;
+  border-radius: 50%;
+}
+.eb-explore-icon svg { transform: rotate(90deg); }
+.eb-cover-explore:hover .eb-explore-icon { background: #faf6f018; }
+.eb-home-polished .eb-treatment-edit { padding-top: 62px; }
+.eb-home-polished .eb-treatment-pair {
+  grid-template-columns: 1.08fr 1fr;
+  align-items: start;
+  gap: 34px;
+}
+.eb-home-polished .eb-treatment-tile {
+  min-height: 480px;
+  border-radius: 6px;
+  isolation: isolate;
+}
+.eb-home-polished .eb-brow-tile {
+  margin-top: 64px;
+  min-height: 430px;
+}
+.eb-home-polished .eb-treatment-tile::before {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  z-index: 1;
+  pointer-events: none;
+  border: 1px solid #faf6f038;
+  border-radius: 2px;
+}
+.eb-home-polished .eb-treatment-tile>img {
+  transition: transform 950ms var(--home-ease);
+}
+.eb-home-polished .eb-tile-arrow {
+  transition: background var(--home-fast), transform 350ms var(--home-ease);
+}
+.eb-home-polished .eb-treatment-tile:focus-visible {
+  outline: 3px solid #5c6b53;
+  outline-offset: 6px;
+}
+.eb-home-polished .eb-treatment-tile:focus-visible .eb-tile-arrow { background: #fff3; }
+.eb-home-polished .eb-studio-edit {
+  margin: 25px 3% 0;
+  padding: 48px;
+  gap: 24px;
+  border-radius: 6px;
+}
+.eb-home-polished .eb-studio-image {
+  border-radius: 200px 200px 6px 6px;
+  min-height: 540px;
+}
+.eb-home-polished .eb-studio-copy { padding: 40px 10%; }
+.eb-home-polished .eb-visit-steps li { position: relative; }
+.eb-home-polished .eb-visit-steps li>span {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #a5b09b;
+  border-radius: 50%;
+}
+
+/* A single entrance, then a still page. No idle loops or scroll listeners. */
+@media (prefers-reduced-motion: no-preference) {
+  .eb-home-polished .eb-cover-photo img {
+    animation: eb-portrait-settle 1900ms var(--home-ease) both;
+  }
+  .eb-home-polished .eb-cover-content .eb-eyebrow,
+  .eb-home-polished .eb-title-line,
+  .eb-home-polished .eb-cover-description {
+    animation: eb-home-arrive 950ms var(--home-ease) both;
+  }
+  .eb-home-polished .eb-title-line:first-child { animation-delay: 60ms; }
+  .eb-home-polished .eb-title-line + .eb-title-line { animation-delay: 130ms; }
+  .eb-home-polished .eb-cover-description { animation-delay: 200ms; }
+  /* Primary actions stay visible and usable from the first frame. */
+  .eb-home-polished .eb-cover-actions { animation: eb-actions-settle 850ms var(--home-ease) both; }
+  .eb-home-polished .eb-portrait-lines { animation: eb-lines-arrive 1500ms 180ms var(--home-ease) both; }
+  .eb-home-polished .eb-cover-light { animation: eb-light-settle 2200ms var(--home-ease) both; }
+  .eb-home-polished .eb-home-reveal.is-in {
+    animation: eb-home-arrive var(--home-reveal) var(--home-ease) both;
+  }
+  .eb-home-polished .eb-brow-tile.is-in,
+  .eb-home-polished .eb-studio-copy.is-in { animation-delay: 70ms; }
+  .eb-home-polished .eb-visit-steps li:nth-child(2).is-in { animation-delay: 60ms; }
+  .eb-home-polished .eb-visit-steps li:nth-child(3).is-in { animation-delay: 120ms; }
+  .eb-home-polished .eb-home-reveal:focus-within { animation: none; }
+}
+@keyframes eb-home-arrive {
+  from { opacity: 0; transform: translate3d(0, 22px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes eb-actions-settle {
+  from { transform: translate3d(0, 10px, 0); }
+  to { transform: none; }
+}
+@keyframes eb-portrait-settle {
+  from { opacity: .75; transform: scale(1.045); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes eb-lines-arrive {
+  from { opacity: 0; transform: translate3d(18px, 0, 0); }
+  to { opacity: .23; transform: none; }
+}
+@keyframes eb-light-settle {
+  from { opacity: 0; transform: translate3d(-30px, 0, 0); }
+  to { opacity: 1; transform: none; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .eb-home-polished .eb-treatment-tile:hover>img { transform: scale(1.045); }
+  .eb-home-polished .eb-treatment-tile:hover .eb-tile-arrow { transform: rotate(8deg); background: #fff2; }
+  .eb-home-polished .eb-cover-actions .eb-button svg { transition: transform 350ms var(--home-ease); }
+  .eb-home-polished .eb-cover-actions .eb-button:hover svg { transform: translate(2px,-2px); }
+}
+@media (max-width: 1100px) {
+  .eb-home-polished .eb-cover { padding-bottom: 65px; }
+  .eb-home-polished .eb-cover-explore { bottom: 48px; }
+  .eb-home-polished .eb-treatment-tile { min-height: 420px; }
+  .eb-home-polished .eb-brow-tile { min-height: 390px; }
+  .eb-home-polished .eb-studio-edit { padding: 30px; gap: 10px; }
+  .eb-home-polished .eb-studio-image { min-height: 490px; }
+  .eb-home-polished .eb-studio-copy { padding: 30px 7%; }
+}
+@media (max-width: 820px) {
+  .eb-home-polished { --portrait-blend-start: 40%; }
+  .eb-home-polished .eb-treatment-pair { gap: 22px; }
+  .eb-home-polished .eb-studio-edit { margin-inline: 3%; padding: 24px; }
+  .eb-home-polished .eb-studio-image { min-height: 460px; }
+  .eb-home-polished .eb-studio-copy h2 { font-size: 2.4rem; }
+}
+@media (max-width: 580px) {
+  .eb-page-home.eb-home-polished .eb-cover { padding-bottom: 0; }
+  .eb-page-home.eb-home-polished .eb-cover-content { padding-bottom: 66px; }
+  .eb-page-home.eb-home-polished .eb-cover-photo { height: 310px; }
+  .eb-home-polished .eb-cover-photo::before {
+    content: ''; position: absolute; inset: -1px 0 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(180deg,#5c6b53, #5c6b5390 12%, transparent 42%);
+  }
+  .eb-home-polished .eb-cover::after { height: 24px; }
+  .eb-home-polished .eb-portrait-lines { top: auto; bottom: -36px; width: 80%; height: 345px; z-index: 1; }
+  .eb-home-polished .eb-cover-explore { bottom: 330px; z-index: 2; font-size: .65rem; min-height: 36px; }
+  .eb-home-polished .eb-explore-icon { width: 28px; height: 28px; }
+  .eb-home-polished .eb-cover-content .eb-eyebrow { gap: 10px; font-size: .57rem; }
+  .eb-home-polished .eb-cover-content .eb-eyebrow::before { width: 20px; flex-basis: 20px; }
+  .eb-home-polished .eb-treatment-edit { padding-top: 42px; }
+  .eb-home-polished .eb-treatment-pair { grid-template-columns: 1fr; gap: 24px; }
+  .eb-home-polished .eb-treatment-tile,.eb-home-polished .eb-brow-tile { min-height: 400px; margin-top: 0; }
+  .eb-home-polished .eb-studio-edit { margin: 12px 4% 0; padding: 22px; gap: 0; }
+  .eb-home-polished .eb-studio-image { min-height: 0; height: 350px; }
+  .eb-home-polished .eb-studio-copy { padding: 32px 2% 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eb-home-polished *, .eb-home-polished *::before, .eb-home-polished *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .eb-home-polished .eb-home-reveal { opacity: 1; transform: none; }
+  .eb-home-polished .eb-treatment-tile:hover>img,
+  .eb-home-polished .eb-treatment-tile:hover .eb-tile-arrow,
+  .eb-home-polished .eb-cover-actions .eb-button:hover svg { transform: none; }
+}

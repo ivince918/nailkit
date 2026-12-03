@@ -428,3 +428,23 @@ Generation is ~15 seconds per salon, mostly photo downloads.
 The shared template includes a skippable 2.75-second polish-monogram opening, shown once per tab session. Reduced-motion visitors and direct section links skip it. Service-menu links preselect the treatment in the booking request form.
 
 Set optional `heroImage` in an input JSON or salon config to keep campaign artwork separate from gallery placeholders. Supply `src`, `srcSm`, `width`, `height`, `smallWidth`, and `concept: true` for preview concept imagery. Place the referenced files in that site’s `public/photos/` folder. The Precious Nails source artwork is preserved at `assets/hero-editorial-v2.png`; responsive WebP copies use its native resolution without upscaling. Booking requests still require the existing SMS backend configuration before live use.
+
+
+## Ebrows Artistry: two previews
+
+Both versions share `packages/template/src/designs/esthetics/` and the appointment
+backend. Business content and photo credits are in each site's `salon.config.json`
+and `import-report.json`. Use Node 24.14+ (24.x), then `npm ci`.
+
+| Version | Command | Website / API ports |
+| --- | --- | --- |
+| Warm editorial | `npm run dev -- ebrows-artistry-westminster` | 5184 / 5185 |
+| Apple-style variation | `npm run dev -- ebrows-artistry-apple` | 5186 / 5187 |
+
+Before starting the Apple-style version, copy its `.env.example` to `.env.local`
+inside `sites/ebrows-artistry-apple/` to select ports 5186/5187.
+
+Build either with `npm run build -- <slug>`. Run the shared request/backend tests
+with `npm run test -w site-ebrows-artistry-westminster`. See each site's README
+for setup and limitations. Delivery stays in test mode; no email or SMS is sent.
+Local databases, staff-login files and environment credentials are excluded.
