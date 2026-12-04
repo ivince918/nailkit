@@ -1,34 +1,31 @@
-/* Ebrows editorial type: readable body copy, substantial serif headings. */
-@font-face{font-family:'Cormorant Garamond';src:url('/fonts/cormorant-garamond.ttf') format('truetype');font-weight:300 700;font-style:normal;font-display:swap}
-@font-face{font-family:Lato;src:url('/fonts/lato-regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:Lato;src:url('/fonts/lato-bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
-.eb-site.eb-calm.eb-spa{font-family:Lato,sans-serif;font-size:18px;line-height:1.7;--display:'Cormorant Garamond',Georgia,serif;--muted:#645246}
-.eb-site.eb-calm.eb-spa main :is(p,li,dt,dd,label,summary,input,select,textarea):not(.eb-eyebrow){font-family:Lato,sans-serif;font-size:18px;line-height:1.7;font-weight:400;letter-spacing:0}
-.eb-site.eb-calm.eb-spa :is(h1,h2,h3){font-family:var(--display);font-weight:500;letter-spacing:.015em;line-height:1.1}
+/* Original Ebrows typefaces, enlarged for readability; centered header retained. */
+.eb-site.eb-calm.eb-spa{font-family:'DM Sans',sans-serif;font-size:20px;line-height:1.7;--display:'DM Sans',sans-serif;--muted:#645246}
+.eb-site.eb-calm.eb-spa main :is(p,li,dt,dd,label,summary,input,select,textarea):not(.eb-eyebrow){font-family:'DM Sans',sans-serif;font-size:20px;line-height:1.7;font-weight:400;letter-spacing:0}
+.eb-site.eb-calm.eb-spa :is(h1,h2,h3){font-family:var(--display);font-weight:500;letter-spacing:-.025em;line-height:1.1}
 .eb-site.eb-calm.eb-spa h1{font-size:clamp(3.5rem,5.5vw,5.5rem)}
 .eb-site.eb-calm.eb-spa h2{font-size:clamp(2.75rem,4vw,4rem)}
 .eb-site.eb-calm.eb-spa h3{font-size:2rem;font-weight:600}
-.eb-site.eb-calm.eb-spa .eb-editorial-copy h1{font-size:clamp(4.5rem,7.4vw,7rem);line-height:1.02;letter-spacing:.005em;margin-bottom:28px}
-.eb-site.eb-calm.eb-spa .eb-editorial-copy h1 em{font-family:inherit;font-style:normal;font-weight:inherit;letter-spacing:inherit}
+.eb-site.eb-calm.eb-spa .eb-editorial-copy h1{font-size:clamp(4.5rem,7.4vw,7rem);line-height:1.02;letter-spacing:-.045em;margin-bottom:28px}
+.eb-site.eb-calm.eb-spa .eb-editorial-copy h1 em{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.035em}
 .eb-site.eb-calm.eb-spa .eb-editorial-copy>p:not(.eb-hero-location){font-size:20px;line-height:1.65;color:#f3e5d4;margin-bottom:32px}
 .eb-site.eb-calm.eb-spa .eb-editorial-copy .eb-hero-location{font-size:16px;color:#f3e5d4;margin-bottom:28px}
-.eb-site.eb-calm.eb-spa .eb-eyebrow{font-family:Lato,sans-serif;font-size:16px;font-weight:700;letter-spacing:.04em;line-height:1.5}
-.eb-site.eb-calm.eb-spa :is(.eb-button,.eb-text-link,.eb-filter-row button,.eb-calm-service-card a,.eb-gallery-jump,.eb-hero-bottom a){font-family:Lato,sans-serif;font-size:17px;font-weight:700;letter-spacing:0;line-height:1.5}
+.eb-site.eb-calm.eb-spa .eb-eyebrow{font-family:'DM Sans',sans-serif;font-size:16px;font-weight:700;letter-spacing:.04em;line-height:1.5}
+.eb-site.eb-calm.eb-spa :is(.eb-button,.eb-text-link,.eb-filter-row button,.eb-calm-service-card a,.eb-gallery-jump,.eb-hero-bottom a){font-family:'DM Sans',sans-serif;font-size:18px;font-weight:600;letter-spacing:0;line-height:1.5}
 .eb-site.eb-calm.eb-spa .eb-button{min-height:54px;padding:14px 25px}
-.eb-site.eb-calm.eb-spa :is(.eb-tile-top,.eb-tile-top span,.eb-gallery-item figcaption,.eb-gallery-placeholder,.eb-menu-count,.eb-hero-hours,.eb-book-next>span,.eb-field-title,.eb-stepper,.eb-calendar-top strong,.eb-calendar-weekdays,.eb-calendar-grid button){font-family:Lato,sans-serif;font-size:16px;letter-spacing:0;line-height:1.5}
-.eb-site.eb-calm.eb-spa .eb-tile-bottom h3{font-family:var(--display);font-size:clamp(2.25rem,3.2vw,3.25rem);font-weight:600;letter-spacing:.01em}
+.eb-site.eb-calm.eb-spa :is(.eb-tile-top,.eb-tile-top span,.eb-gallery-item figcaption,.eb-gallery-placeholder,.eb-menu-count,.eb-hero-hours,.eb-book-next>span,.eb-field-title,.eb-stepper,.eb-calendar-top strong,.eb-calendar-weekdays,.eb-calendar-grid button){font-family:'DM Sans',sans-serif;font-size:17px;letter-spacing:0;line-height:1.5}
+.eb-site.eb-calm.eb-spa .eb-tile-bottom h3{font-family:var(--display);font-size:clamp(2.25rem,3.2vw,3.25rem);font-weight:600;letter-spacing:-.025em}
 .eb-site.eb-calm.eb-spa .eb-tile-bottom p{font-size:18px;line-height:1.5;margin-top:12px}
 .eb-site.eb-calm.eb-spa .eb-tile-bottom{padding:30px;gap:20px}
-.eb-site.eb-calm.eb-spa .eb-calm-service-card h3{font-family:var(--display);font-size:32px;font-weight:600;letter-spacing:.01em;line-height:1.15;min-height:0}
+.eb-site.eb-calm.eb-spa .eb-calm-service-card h3{font-family:var(--display);font-size:32px;font-weight:600;letter-spacing:-.025em;line-height:1.15;min-height:0}
 .eb-site.eb-calm.eb-spa .eb-calm-service-card>p{margin:18px 0 28px}
 .eb-site.eb-calm.eb-spa .eb-calm-service-card>div>span{font-size:17px}
 .eb-site.eb-calm.eb-spa .eb-calm-service-card strong{font-size:22px;font-weight:700}
 .eb-site.eb-calm.eb-spa .eb-faq-list summary{padding:24px 0;font-weight:700}
 .eb-site.eb-calm.eb-spa .eb-faq-list details p{padding-bottom:24px}
 .eb-site.eb-calm.eb-spa .eb-page-intro{max-width:540px}
-.eb-site.eb-calm.eb-spa .eb-footer :is(p,a:not(.eb-brand),h2){font-family:Lato,sans-serif;font-size:16px;letter-spacing:0;line-height:1.7}
+.eb-site.eb-calm.eb-spa .eb-footer :is(p,a:not(.eb-brand),h2){font-family:'DM Sans',sans-serif;font-size:17px;letter-spacing:0;line-height:1.7}
 .eb-site.eb-calm.eb-spa .eb-footer h2{font-weight:700}
-.eb-site.eb-calm.eb-spa .eb-footer-bottom{font-size:15px;line-height:1.6;gap:20px}
+.eb-site.eb-calm.eb-spa .eb-footer-bottom{font-size:16px;line-height:1.6;gap:20px}
 .eb-site.eb-calm.eb-spa .eb-footer-main{column-gap:40px}
 .eb-site.eb-calm.eb-spa .eb-footer-main>div:first-child>p{max-width:300px}
 
@@ -39,10 +36,10 @@
 .eb-spa-header .eb-nav-links,.eb-spa-header .eb-nav-actions{display:flex;align-items:center;gap:28px;grid-row:1}
 .eb-spa-header .eb-nav-links{grid-column:1}
 .eb-spa-header .eb-nav-actions{grid-column:3;justify-content:flex-end}
-.eb-site.eb-calm.eb-spa .eb-spa-header nav a{font-family:Lato,sans-serif;font-size:18px;letter-spacing:0;line-height:1.5;white-space:nowrap}
+.eb-site.eb-calm.eb-spa .eb-spa-header nav a{font-family:'DM Sans',sans-serif;font-size:18px;letter-spacing:0;line-height:1.5;white-space:nowrap}
 .eb-site.eb-calm.eb-spa .eb-spa-header nav a:not(.eb-button){padding:10px 0;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:7px;transition:text-decoration-color 180ms}
 .eb-site.eb-calm.eb-spa .eb-spa-header nav a:not(.eb-button):is(:hover,:focus-visible,[aria-current]){text-decoration-color:currentColor}
-.eb-site.eb-calm.eb-spa .eb-spa-header .eb-button{font-size:16px;padding:13px 22px}
+.eb-site.eb-calm.eb-spa .eb-spa-header .eb-button{font-size:17px;padding:13px 22px}
 .eb-spa .eb-hero-signature{display:none}
 @media(min-width:1101px){
   .eb-site.eb-calm.eb-spa.eb-page-home .eb-spa-header{position:absolute;top:0;left:0;right:0;z-index:20;color:#fbf3e8;background:linear-gradient(#241b16db,#241b1666 75%,transparent);border:0}
@@ -64,8 +61,8 @@
   .eb-site.eb-calm.eb-spa .eb-spa-header .eb-header-call{display:grid;place-items:center;width:44px;height:44px;border:1px solid #a99079;border-radius:50%;margin-left:auto;margin-right:12px;color:var(--ink)}
 }
 @media(max-width:700px){
-  .eb-site.eb-calm.eb-spa main :is(p,li,dt,dd,label,summary,input,select,textarea):not(.eb-eyebrow){font-size:17px}
-  .eb-site.eb-calm.eb-spa .eb-editorial-copy h1{font-size:clamp(3.5rem,12vw,4.75rem);line-height:1.02}
+  .eb-site.eb-calm.eb-spa main :is(p,li,dt,dd,label,summary,input,select,textarea):not(.eb-eyebrow){font-size:18px}
+  .eb-site.eb-calm.eb-spa .eb-editorial-copy h1{font-size:clamp(3rem,11.5vw,4.5rem);line-height:1.02}
   .eb-site.eb-calm.eb-spa .eb-editorial-copy>p:not(.eb-hero-location){font-size:18px;line-height:1.6}
   .eb-site.eb-calm.eb-spa .eb-editorial-copy>p br{display:none}
   .eb-site.eb-calm.eb-spa .eb-editorial-hero{height:850px;padding-top:36px}

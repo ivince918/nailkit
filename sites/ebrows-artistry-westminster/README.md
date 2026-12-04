@@ -308,3 +308,10 @@ Verified all seven public pages on desktop and at 320px without horizontal
 overflow, mobile menu Enter/Escape and focus restoration, and treatment filters.
 Cloudflare continues to serve the static preview with booking/staff submissions
 disabled. The Apple version and comparison homepages keep their existing design.
+
+### Typeface adjustment
+
+Restored DM Sans throughout the public UI and Newsreader for the first hero
+headline line. The centered header remains. Body copy is now 20px on desktop
+and 18px on mobile; controls and supporting details retain their larger sizes.
+This supersedes the Cormorant/Lato pairing described above.
