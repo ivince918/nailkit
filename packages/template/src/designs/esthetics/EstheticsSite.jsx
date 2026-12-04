@@ -12,6 +12,7 @@ import './calm-luminous.css';
 import './sunlit-editorial.css';
 import './review-fixes.css';
 import './brand.css';
+import './editorial-spa.css';
 import { CalmHero, CalmServices, AppointmentFAQ, ArtistIntro, categories, categoryAnchor, fromPrice } from './CalmDesign.jsx';
 
 const hostedPreview = import.meta.env.VITE_HOSTED_PREVIEW === 'true';
@@ -43,6 +44,16 @@ function Header({ config, page, homeVariant }) {
     document.addEventListener('keydown', close);
     return () => document.removeEventListener('keydown', close);
   }, [open]);
+  const editorial = config.appearance?.typography === 'editorial-spa' && (page !== 'home' || homeVariant === 'olive');
+  if (editorial) return <header className="eb-header eb-spa-header">
+    <Brand config={config}/>
+    <nav aria-label="Main navigation" id="main-navigation" className={open ? 'is-open' : ''}>
+      <div className="eb-nav-links"><a href="/" aria-current={page === 'home' ? 'page' : undefined}>Home</a><a href="/services/" aria-current={page === 'services' ? 'page' : undefined}>Treatments</a><a href="/about/" aria-current={page === 'about' ? 'page' : undefined}>About</a>{config.clientResults?.length > 0 && <a href="/results/" aria-current={page === 'results' ? 'page' : undefined}>Results</a>}</div>
+      <div className="eb-nav-actions"><a href="/contact/" aria-current={page === 'contact' ? 'page' : undefined}>Visit</a><ButtonLink className="eb-nav-book">{BOOK_LABEL}</ButtonLink></div>
+    </nav>
+    <a className="eb-header-call" href={`tel:${config.phone}`} aria-label={`Call ${config.phoneDisplay}`}><Phone size={20} aria-hidden="true"/></a>
+    <button ref={toggle} className="eb-menu-toggle" type="button" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-controls="main-navigation" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X size={23}/> : <Menu size={23}/>}</button>
+  </header>;
   // Results stays reachable by URL but leaves the menus until real client photos exist.
   const nav = [['services', 'Treatments'], ['about', 'About'], ...(config.clientResults?.length ? [['results', 'Results']] : []), ['contact', 'Visit']];
   return <>{(page === 'home' && homeVariant === 'espresso') && <div className="eb-topline"><span>Westminster, California</span><a href={`tel:${config.phone}`}>{config.phoneDisplay}</a></div>}<header className="eb-header"><Brand config={config} />{config.brand?.specialties && <div className="eb-brand-specialties" aria-hidden="true">{config.brand.specialties.map(line => <span key={line}>{line}</span>)}</div>}<nav aria-label="Main navigation" id="main-navigation" className={open ? 'is-open' : ''}>{nav.map(([route,label]) => <a key={route} aria-current={page === route ? 'page' : undefined} href={`/${route}/`}>{label}</a>)}<ButtonLink className="eb-nav-book">{BOOK_LABEL}</ButtonLink></nav><a className="eb-header-call" href={`tel:${config.phone}`} aria-label={`Call ${config.phoneDisplay}`}><Phone size={20} aria-hidden="true"/></a><button ref={toggle} className="eb-menu-toggle" type="button" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-controls="main-navigation" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X size={23}/> : <Menu size={23}/>}</button></header></>;
@@ -215,5 +226,5 @@ export default function EstheticsSite({ config, page='home', homeVariant='olive'
   useScrollReveal();
   const components={home:Home,services:config.appearance?.direction === 'calm-luminous' ? CalmServices : Services,about:About,results:Results,book:Book,contact:Contact,privacy:Privacy};
   const Page=hostedPreview && ['book','staff'].includes(page) ? HostedPreview : hostedPreview && page==='privacy' ? HostedPrivacy : components[page]||Home;
-  return <div className={`eb-site eb-page-${page} ${config.appearance?.direction === 'calm-luminous' && (page !== 'home' || homeVariant === 'olive') ? 'eb-calm' : ''} ${page !== 'home' ? 'eb-inner' : ''} ${page === 'home' ? `eb-home-${homeVariant}${homeVariant === 'olive' && config.homepage.visualEnhancements !== false ? ' eb-home-polished' : ''}` : ''}`}><a className="eb-skip" href="#main">Skip to content</a>{page==='staff'&&!hostedPreview?<StaffDashboard config={config}/>:<><Header config={config} page={page} homeVariant={homeVariant}/><main id="main"><Page config={config} homeVariant={homeVariant}/></main><Footer config={config}/></>}</div>;
+  return <div className={`eb-site ${config.appearance?.typography === 'editorial-spa' && page !== 'staff' && (page !== 'home' || homeVariant === 'olive') ? 'eb-spa' : ''} eb-page-${page} ${config.appearance?.direction === 'calm-luminous' && (page !== 'home' || homeVariant === 'olive') ? 'eb-calm' : ''} ${page !== 'home' ? 'eb-inner' : ''} ${page === 'home' ? `eb-home-${homeVariant}${homeVariant === 'olive' && config.homepage.visualEnhancements !== false ? ' eb-home-polished' : ''}` : ''}`}><a className="eb-skip" href="#main">Skip to content</a>{page==='staff'&&!hostedPreview?<StaffDashboard config={config}/>:<><Header config={config} page={page} homeVariant={homeVariant}/><main id="main"><Page config={config} homeVariant={homeVariant}/></main><Footer config={config}/></>}</div>;
 }

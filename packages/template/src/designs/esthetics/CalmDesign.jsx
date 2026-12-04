@@ -87,7 +87,7 @@ export function CalmHero({ config: c, Photo }) {
   return <section className="eb-editorial-hero" aria-labelledby="home-title">
     {c.brand && <div className="eb-hero-signature" aria-hidden="true"><img src={c.brand.markLight} width="80" height="80" alt=""/><span>{c.brand.signature}</span></div>}
     <div className="eb-editorial-photo"><Photo photo={c.photos[c.homepage.heroPhoto]} priority sizes="(max-width: 700px) 100vw, 65vw"/></div>
-    <div className="eb-editorial-copy"><p className="eb-hero-location">Westminster, California</p><h1 id="home-title"><span className="eb-hero-line"><em>Brow artistry.</em></span><span className="eb-hero-line">Skin care.</span></h1><p>3D hair-stroke brows, permanent makeup<br/>and facials by Truc Le.</p><a className="eb-button" href="/book/">Request an appointment</a></div>
+    <div className="eb-editorial-copy"><p className="eb-hero-location">Westminster, California</p><h1 id="home-title"><span className="eb-hero-line"><em>Brow artistry.</em></span><span className="eb-hero-line">Skin care.</span></h1><p>3D hair-stroke brows, permanent makeup<br/> and facials by Truc Le.</p><a className="eb-button" href="/book/">Request an appointment</a></div>
     <div className="eb-hero-bottom"><a href="/services/">Treatments & prices <ArrowRight size={18} aria-hidden="true"/></a><span className="eb-hero-hours">At Bolsa Mini Mall<br/>Mon–Sat · 9:30 AM–6 PM</span></div>
     {c.homepage.ambientVideo && <AmbientVideo media={c.homepage.ambientVideo}/>}
   </section>;

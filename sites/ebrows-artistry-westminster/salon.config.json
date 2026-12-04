@@ -262,7 +262,8 @@
     }
   },
   "appearance": {
-    "direction": "calm-luminous"
+    "direction": "calm-luminous",
+    "typography": "editorial-spa"
   },
   "appointmentFaqs": [
     {

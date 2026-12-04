@@ -286,3 +286,25 @@ No new fonts, image dependencies or motion were added.
 Verified production build, desktop appearance, 375px and 320px header reflow,
 keyboard menu opening/Escape dismissal, and the About page's compact logo.
 Screenshot: `qa/brand-home-desktop.png`.
+
+## Readability and editorial header — December 3, 2026
+
+`appearance.typography: "editorial-spa"` enables this Ebrows-only refinement.
+Cormorant Garamond headings use medium/semibold weights; Lato body copy is 18px
+on desktop and 17px on mobile, with 20px desktop hero copy. Navigation, controls,
+prices, descriptions, FAQs and footer text are enlarged. Existing photos, warm
+colors, rounded buttons, and appointment behavior are retained.
+
+The desktop header centers the existing logo between navigation and the booking
+action, overlaying the homepage hero. Below 1101px it switches to a compact
+header and keyboard-operable menu. Other pages keep a cream header background.
+The duplicated hero signature is omitted for this header arrangement.
+
+Fonts are self-hosted with SIL licenses in public/fonts. Sources:
+- https://github.com/google/fonts/tree/main/ofl/cormorantgaramond
+- https://github.com/google/fonts/tree/main/ofl/lato
+
+Verified all seven public pages on desktop and at 320px without horizontal
+overflow, mobile menu Enter/Escape and focus restoration, and treatment filters.
+Cloudflare continues to serve the static preview with booking/staff submissions
+disabled. The Apple version and comparison homepages keep their existing design.
