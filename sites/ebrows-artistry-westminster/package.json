@@ -10,9 +10,13 @@
     "staff:create": "node scripts/backend.mjs staff:create",
     "test": "node --test ../../packages/template/server/appointments/*.test.mjs ../../packages/template/src/designs/esthetics/requests.test.mjs",
     "build": "vite build && node scripts/prerender.mjs",
-    "preview": "vite preview --host 127.0.0.1 --port 5184"
+    "preview": "vite preview --host 127.0.0.1 --port 5184",
+    "build:cloudflare": "VITE_HOSTED_PREVIEW=true npm run build",
+    "deploy:cloudflare": "npm run build:cloudflare && npx wrangler deploy"
   },
-  "engines": { "node": ">=24.14.0 <25" },
+  "engines": {
+    "node": ">=24.14.0 <25"
+  },
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

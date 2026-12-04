@@ -20,3 +20,5 @@
 @media(max-width:1150px){.eb-brand-specialties{display:none}.eb-calm.eb-site .eb-header:has(.eb-brand-lockup){gap:20px}.eb-hero-signature{right:4%;width:90px}}
 @media(max-width:820px){.eb-calm.eb-site .eb-header:has(.eb-brand-lockup){gap:0}.eb-brand-lockup>img{width:48px;height:48px}.eb-site .eb-brand.eb-brand-lockup{gap:5px}.eb-wordmark-name{font-size:37px}.eb-wordmark-caption{gap:7px}.eb-wordmark-caption>span:first-child{font-size:7px;letter-spacing:.2em}.eb-wordmark-caption>span:last-child{font-size:11px;padding-left:7px}.eb-hero-signature{display:none}}
 @media(max-width:360px){.eb-brand-lockup>img{width:39px;height:39px}.eb-wordmark-name{font-size:32px}.eb-wordmark-caption>span:first-child{font-size:6px}.eb-wordmark-caption>span:last-child{font-size:10px}}
+
+.eb-hosted-preview{padding-top:0;max-width:900px;margin-left:0}.eb-hosted-preview>p{max-width:620px;color:var(--muted)}.eb-hosted-preview .eb-button-row{margin:30px 0;gap:24px}

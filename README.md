@@ -448,3 +448,24 @@ Build either with `npm run build -- <slug>`. Run the shared request/backend test
 with `npm run test -w site-ebrows-artistry-westminster`. See each site's README
 for setup and limitations. Delivery stays in test mode; no email or SMS is sent.
 Local databases, staff-login files and environment credentials are excluded.
+
+### Ebrows Cloudflare preview
+
+The warm editorial version is published at https://ebrows.buildtempest.com on
+`Brile761@gmail.com's Account`, using the `ebrows-preview` Worker. The site-specific
+`wrangler.jsonc` pins the shared account and custom domain.
+
+From this repository root, with Node 24.14+ and Wrangler authenticated:
+
+```bash
+npm run deploy:cloudflare -w site-ebrows-artistry-westminster
+node --test sites/ebrows-artistry-westminster/scripts/preview-worker.test.mjs
+```
+
+The deployment command builds with `VITE_HOSTED_PREVIEW=true`. This renders a
+phone-contact notice instead of the booking form or staff login, and uses a
+preview-specific privacy page. The Worker rejects all `/api` requests with 503,
+redirects HTTP to HTTPS, and adds `noindex, nofollow` to responses. The Node/SQLite
+backend, customer records, email delivery, and SMS delivery are not deployed.
+Regular local builds retain the request and dashboard flows. This domain is a
+public review preview, not the production booking system.

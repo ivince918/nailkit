@@ -15,14 +15,14 @@ const config = JSON.parse(await readFile(resolve(root, 'salon.config.json'), 'ut
 const server = await createServer({ root, optimizeDeps: { noDiscovery: true, include: [] }, server: { middlewareMode: true, hmr: { server: createHttpServer() } }, appType: 'custom' });
 try {
   const { default: Site } = await server.ssrLoadModule(resolve(root, '../../packages/template/src/designs/esthetics/EstheticsSite.jsx'));
-  for (const page of ['home', 'services', 'about', 'results', 'contact', 'privacy']) {
+  for (const page of ['home', 'services', 'about', 'results', 'contact', 'privacy', ...(process.env.VITE_HOSTED_PREVIEW === 'true' ? ['book','staff'] : [])]) {
     const path = resolve(root, 'dist', page === 'home' ? 'index.html' : `${page}/index.html`);
     const html = await readFile(path, 'utf8');
     const markup = renderToString(React.createElement(Site, { config, page }));
     if (!html.includes('<div id="root"></div>')) throw new Error(`Missing render target: ${page}`);
     await writeFile(path, html.replace('<div id="root"></div>', `<div id="root">${markup}</div><noscript><style>.reveal{opacity:1!important;transform:none!important}.eb-filter-row,.eb-menu-toggle{display:none}</style></noscript>`));
   }
-  console.log('Prerendered 6 public pages. Preview indexing remains disabled.');
+  console.log('Prerendered public pages. Preview indexing remains disabled.');
 } finally {
   await server.close();
 }

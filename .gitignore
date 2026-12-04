@@ -16,3 +16,6 @@ dist
 *.sqlite
 *.sqlite-wal
 *.sqlite-shm
+
+# Cloudflare local cache and deployment state
+.wrangler/
