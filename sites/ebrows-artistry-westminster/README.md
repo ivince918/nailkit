@@ -286,3 +286,22 @@ No new fonts, image dependencies or motion were added.
 Verified production build, desktop appearance, 375px and 320px header reflow,
 keyboard menu opening/Escape dismissal, and the About page's compact logo.
 Screenshot: `qa/brand-home-desktop.png`.
+
+## Public UI refinement — December 3, 2026
+
+`appearance.refinedUI` enables the focused cleanup in shared `refined-ui.css`.
+It removes repeated eyebrow labels, header specialties, decorative counters,
+and redundant hero badges from the public presentation. Prices, gallery
+placeholders, opening hours, photo credits and booking instructions remain.
+
+Public content uses self-hosted Albert Sans with four type roles (16, 24, 40,
+and 64px on desktop, scaled down for mobile); the custom logo stays unchanged.
+Font source: https://github.com/google/fonts/tree/main/ofl/albertsans. The SIL
+Open Font License is included in public/fonts/Albert-Sans-OFL.txt.
+Buttons retain their rounded shape and warm colors, with a horizontal highlight
+and arrow movement on hover or keyboard focus. Reduced motion removes movement.
+The Apple variant, comparison homepages and staff dashboard keep their styling.
+
+Verified production build, all seven public routes at desktop and 320px without
+horizontal overflow, mobile menu Enter/Escape focus behavior, category filtering
+and treatment preselection. Reduced-motion rules were checked in source.

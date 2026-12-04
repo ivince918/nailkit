@@ -1,0 +1,88 @@
+/* Opt-in public UI refinement. Existing comparison and staff views keep their styles. */
+@font-face{font-family:'Albert Sans';src:url('/fonts/albert-sans.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+.eb-site.eb-calm.eb-refined{
+  --type-body:1rem;--type-card:1.5rem;--type-section:2.5rem;--type-title:4rem;
+  font-family:'Albert Sans',sans-serif;font-size:var(--type-body);letter-spacing:0;line-height:1.65;
+}
+.eb-site.eb-calm.eb-refined :is(p,a,button,input,select,textarea,label,legend,summary,small,span,address,li,strong,dt,dd):where(:not(.eb-brand, .eb-brand *, .eb-hero-signature *)){
+  font-family:inherit;font-size:var(--type-body);letter-spacing:0;
+}
+.eb-site.eb-calm.eb-refined :is(h1,h2,h3,h1 em){font-family:'Albert Sans',sans-serif;font-style:normal;font-weight:400;letter-spacing:-.025em;line-height:1.15}
+.eb-site.eb-calm.eb-refined h1{font-size:var(--type-title)}
+.eb-site.eb-calm.eb-refined h1 .eb-hero-line{font-size:inherit;letter-spacing:inherit}
+.eb-site.eb-calm.eb-refined h2{font-size:var(--type-section)}
+.eb-site.eb-calm.eb-refined h3{font-size:var(--type-card)}
+.eb-site.eb-calm.eb-refined .eb-footer h2{font-size:var(--type-body);font-weight:600;letter-spacing:0}
+
+/* Remove decorative labels; retain prices, form help, photo credits, and real contact information. */
+.eb-refined :is(.eb-eyebrow,.eb-hero-location,.eb-brand-specialties,.eb-hero-signature,.eb-hero-hours,.eb-menu-footnote,.eb-gallery-index,.eb-tile-top>span:first-child){display:none}
+.eb-site.eb-calm.eb-refined .eb-header{justify-content:space-between}
+.eb-site.eb-calm.eb-refined .eb-header nav{margin-left:auto;gap:32px}
+.eb-site.eb-calm.eb-refined .eb-tile-top{justify-content:flex-end}
+.eb-site.eb-calm.eb-refined .eb-tile-price{letter-spacing:0;text-transform:none}
+
+/* Consistent title → copy → action spacing. */
+.eb-site.eb-calm.eb-refined .eb-editorial-copy{max-width:580px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.eb-site.eb-calm.eb-refined .eb-editorial-copy :is(h1,p){margin:0}
+.eb-site.eb-calm.eb-refined .eb-editorial-copy>p{max-width:400px;line-height:1.65}
+.eb-site.eb-calm.eb-refined .eb-page-heading{padding-top:72px;padding-bottom:48px}
+.eb-site.eb-calm.eb-refined .eb-page-heading h1{margin:0}
+.eb-site.eb-calm.eb-refined .eb-page-intro{margin-top:24px;max-width:620px}
+.eb-site.eb-calm.eb-refined :is(.eb-edit-heading h2,.eb-artist-copy h2,.eb-studio-copy h2,.eb-visit-edit h2,.eb-faq h2,.eb-gallery-heading h2){margin:0 0 24px}
+.eb-site.eb-calm.eb-refined .eb-edit-heading{margin-bottom:32px;align-items:center}
+.eb-site.eb-calm.eb-refined .eb-edit-heading h2{margin:0}
+.eb-site.eb-calm.eb-refined :is(.eb-artist-copy>p,.eb-studio-copy>p,.eb-visit-edit>div>p){margin:0 0 24px;line-height:1.65}
+.eb-site.eb-calm.eb-refined .eb-studio-address{margin:0 0 24px}
+.eb-site.eb-calm.eb-refined .eb-visit-edit .eb-button{margin-top:0}
+.eb-site.eb-calm.eb-refined .eb-tile-bottom{gap:20px;padding:28px}
+.eb-site.eb-calm.eb-refined .eb-tile-bottom p{margin-top:12px;line-height:1.5}
+.eb-site.eb-calm.eb-refined .eb-calm-service-card h3{min-height:0}
+.eb-site.eb-calm.eb-refined .eb-calm-service-card>p{margin:16px 0 24px}
+.eb-site.eb-calm.eb-refined .eb-footer-main{column-gap:40px}
+.eb-site.eb-calm.eb-refined .eb-footer-main>div:first-child>p{max-width:300px}
+
+/* A continuous fill and arrow movement, without changing the button's footprint. */
+.eb-site.eb-calm.eb-refined .eb-button{
+  min-height:52px;padding:14px 24px;gap:16px;line-height:1.4;
+  background-image:linear-gradient(#ffffff1a,#ffffff1a);background-size:0% 100%;background-repeat:no-repeat;
+  transition:background-size 360ms cubic-bezier(.2,.7,.2,1),box-shadow 240ms;
+}
+.eb-site.eb-calm.eb-refined .eb-button:not(:has(svg))::after{content:'';display:inline-block;flex-shrink:0;width:18px;height:18px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 14 14 4M4 4h10v10' fill='none' stroke='black' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform 360ms cubic-bezier(.2,.7,.2,1)}
+.eb-site.eb-calm.eb-refined .eb-button svg{flex-shrink:0;transition:transform 360ms cubic-bezier(.2,.7,.2,1)}
+.eb-site.eb-calm.eb-refined .eb-button:is(:hover,:focus-visible){background-size:100% 100%;transform:none;box-shadow:0 5px 16px #30251f18}
+.eb-site.eb-calm.eb-refined .eb-button:is(:hover,:focus-visible):not(:has(svg))::after,
+.eb-site.eb-calm.eb-refined .eb-button:is(:hover,:focus-visible) svg{transform:translate(3px,-2px)}
+.eb-site.eb-calm.eb-refined .eb-button:active{box-shadow:none}
+.eb-site.eb-calm.eb-refined .eb-button:disabled{box-shadow:none;background-size:0% 100%}
+.eb-site.eb-calm.eb-refined .eb-button:disabled::after,.eb-site.eb-calm.eb-refined .eb-button:disabled svg{transform:none}
+.eb-site.eb-calm.eb-refined .eb-text-link svg{transition:transform 240ms}
+.eb-site.eb-calm.eb-refined .eb-text-link:is(:hover,:focus-visible) svg{transform:translateX(3px)}
+.eb-site.eb-calm.eb-refined :focus-visible{outline:2px solid currentColor;outline-offset:5px}
+
+@media(max-width:1000px){
+  .eb-site.eb-calm.eb-refined{--type-title:3.5rem;--type-section:2.25rem}
+  .eb-site.eb-calm.eb-refined .eb-header nav{gap:20px}
+}
+@media(max-width:820px){
+  .eb-site.eb-calm.eb-refined .eb-header nav{margin-left:0;gap:0}
+  .eb-site.eb-calm.eb-refined .eb-header-call{margin-left:auto}
+}
+@media(max-width:700px){
+  .eb-site.eb-calm.eb-refined{--type-title:2.625rem;--type-section:2rem;--type-card:1.375rem}
+  .eb-site.eb-calm.eb-refined .eb-page-heading{padding-top:48px;padding-bottom:32px;gap:24px}
+  .eb-site.eb-calm.eb-refined .eb-page-intro{margin-top:0}
+  .eb-site.eb-calm.eb-refined .eb-editorial-copy{gap:24px}
+  .eb-site.eb-calm.eb-refined .eb-editorial-copy>p br{display:none}
+  .eb-site.eb-calm.eb-refined .eb-editorial-copy>p{max-width:320px}
+  .eb-site.eb-calm.eb-refined .eb-edit-heading{align-items:flex-start;gap:24px}
+  .eb-site.eb-calm.eb-refined .eb-tile-bottom{padding:24px}
+  .eb-site.eb-calm.eb-refined .eb-footer-main{column-gap:24px}
+  .eb-site.eb-calm.eb-refined .eb-filter-row{flex-wrap:wrap;gap:8px;justify-content:flex-start}
+  .eb-site.eb-calm.eb-refined .eb-filter-row button{padding:12px 16px}
+}
+@media(max-width:380px){
+  .eb-site.eb-calm.eb-refined .eb-footer-main{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  .eb-site.eb-calm.eb-refined .eb-button,.eb-site.eb-calm.eb-refined .eb-button::after,.eb-site.eb-calm.eb-refined .eb-button svg,.eb-site.eb-calm.eb-refined .eb-text-link svg{transition:none;transform:none!important}
+}

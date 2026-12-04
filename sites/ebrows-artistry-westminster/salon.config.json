@@ -262,7 +262,8 @@
     }
   },
   "appearance": {
-    "direction": "calm-luminous"
+    "direction": "calm-luminous",
+    "refinedUI": true
   },
   "appointmentFaqs": [
     {

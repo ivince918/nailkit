@@ -12,6 +12,7 @@ import './calm-luminous.css';
 import './sunlit-editorial.css';
 import './review-fixes.css';
 import './brand.css';
+import './refined-ui.css';
 import { CalmHero, CalmServices, AppointmentFAQ, ArtistIntro, categories, categoryAnchor, fromPrice } from './CalmDesign.jsx';
 
 const hostedPreview = import.meta.env.VITE_HOSTED_PREVIEW === 'true';
@@ -215,5 +216,5 @@ export default function EstheticsSite({ config, page='home', homeVariant='olive'
   useScrollReveal();
   const components={home:Home,services:config.appearance?.direction === 'calm-luminous' ? CalmServices : Services,about:About,results:Results,book:Book,contact:Contact,privacy:Privacy};
   const Page=hostedPreview && ['book','staff'].includes(page) ? HostedPreview : hostedPreview && page==='privacy' ? HostedPrivacy : components[page]||Home;
-  return <div className={`eb-site eb-page-${page} ${config.appearance?.direction === 'calm-luminous' && (page !== 'home' || homeVariant === 'olive') ? 'eb-calm' : ''} ${page !== 'home' ? 'eb-inner' : ''} ${page === 'home' ? `eb-home-${homeVariant}${homeVariant === 'olive' && config.homepage.visualEnhancements !== false ? ' eb-home-polished' : ''}` : ''}`}><a className="eb-skip" href="#main">Skip to content</a>{page==='staff'&&!hostedPreview?<StaffDashboard config={config}/>:<><Header config={config} page={page} homeVariant={homeVariant}/><main id="main"><Page config={config} homeVariant={homeVariant}/></main><Footer config={config}/></>}</div>;
+  return <div className={`eb-site ${config.appearance?.refinedUI && page !== 'staff' && (page !== 'home' || homeVariant === 'olive') ? 'eb-refined' : ''} eb-page-${page} ${config.appearance?.direction === 'calm-luminous' && (page !== 'home' || homeVariant === 'olive') ? 'eb-calm' : ''} ${page !== 'home' ? 'eb-inner' : ''} ${page === 'home' ? `eb-home-${homeVariant}${homeVariant === 'olive' && config.homepage.visualEnhancements !== false ? ' eb-home-polished' : ''}` : ''}`}><a className="eb-skip" href="#main">Skip to content</a>{page==='staff'&&!hostedPreview?<StaffDashboard config={config}/>:<><Header config={config} page={page} homeVariant={homeVariant}/><main id="main"><Page config={config} homeVariant={homeVariant}/></main><Footer config={config}/></>}</div>;
 }
