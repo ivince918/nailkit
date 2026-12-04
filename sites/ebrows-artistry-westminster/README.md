@@ -315,3 +315,17 @@ Restored DM Sans throughout the public UI and Newsreader for the first hero
 headline line. The centered header remains. Body copy is now 20px on desktop
 and 18px on mobile; controls and supporting details retain their larger sizes.
 This supersedes the Cormorant/Lato pairing described above.
+
+### Section readability and color refinement
+
+Original DM Sans/Newsreader styling is retained. Public section paragraphs now
+use 22px on desktop and 20px on mobile. Address spans, experience captions and
+step numbers previously inheriting 11–14px rules are explicitly 20px desktop /
+18px mobile. Supporting text is darker, with medium-weight body copy.
+
+Pale sage artist and skincare surfaces, a warm clay studio panel, and a deep
+olive appointment section break up the cream canvas. An original, static SVG
+paper grain adds subtle texture without a runtime animation or external request.
+New foreground/background pairs were measured above 6.4:1 before the subtle
+texture. Desktop and 320px checks cover all seven public routes without overflow.
+The mobile menu opens with Enter and closes with Escape, restoring focus.

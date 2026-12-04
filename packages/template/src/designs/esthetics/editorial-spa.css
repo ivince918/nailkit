@@ -1,29 +1,29 @@
 /* Original Ebrows typefaces, enlarged for readability; centered header retained. */
-.eb-site.eb-calm.eb-spa{font-family:'DM Sans',sans-serif;font-size:20px;line-height:1.7;--display:'DM Sans',sans-serif;--muted:#645246}
-.eb-site.eb-calm.eb-spa main :is(p,li,dt,dd,label,summary,input,select,textarea):not(.eb-eyebrow){font-family:'DM Sans',sans-serif;font-size:20px;line-height:1.7;font-weight:400;letter-spacing:0}
-.eb-site.eb-calm.eb-spa :is(h1,h2,h3){font-family:var(--display);font-weight:500;letter-spacing:-.025em;line-height:1.1}
+.eb-site.eb-calm.eb-spa{font-family:'DM Sans',sans-serif;font-size:22px;line-height:1.65;--display:'DM Sans',sans-serif;--muted:#51483e}
+.eb-site.eb-calm.eb-spa main :is(p,li,dt,dd,label,summary,input,select,textarea):not(.eb-eyebrow){font-family:'DM Sans',sans-serif;font-size:22px;line-height:1.65;font-weight:450;letter-spacing:0}
+.eb-site.eb-calm.eb-spa :is(h1,h2,h3){font-family:var(--display);font-weight:400;letter-spacing:-.025em;line-height:1.1}
 .eb-site.eb-calm.eb-spa h1{font-size:clamp(3.5rem,5.5vw,5.5rem)}
 .eb-site.eb-calm.eb-spa h2{font-size:clamp(2.75rem,4vw,4rem)}
-.eb-site.eb-calm.eb-spa h3{font-size:2rem;font-weight:600}
+.eb-site.eb-calm.eb-spa h3{font-size:2rem;font-weight:500}
 .eb-site.eb-calm.eb-spa .eb-editorial-copy h1{font-size:clamp(4.5rem,7.4vw,7rem);line-height:1.02;letter-spacing:-.045em;margin-bottom:28px}
 .eb-site.eb-calm.eb-spa .eb-editorial-copy h1 em{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.035em}
-.eb-site.eb-calm.eb-spa .eb-editorial-copy>p:not(.eb-hero-location){font-size:20px;line-height:1.65;color:#f3e5d4;margin-bottom:32px}
-.eb-site.eb-calm.eb-spa .eb-editorial-copy .eb-hero-location{font-size:16px;color:#f3e5d4;margin-bottom:28px}
-.eb-site.eb-calm.eb-spa .eb-eyebrow{font-family:'DM Sans',sans-serif;font-size:16px;font-weight:700;letter-spacing:.04em;line-height:1.5}
-.eb-site.eb-calm.eb-spa :is(.eb-button,.eb-text-link,.eb-filter-row button,.eb-calm-service-card a,.eb-gallery-jump,.eb-hero-bottom a){font-family:'DM Sans',sans-serif;font-size:18px;font-weight:600;letter-spacing:0;line-height:1.5}
+.eb-site.eb-calm.eb-spa .eb-editorial-copy>p:not(.eb-hero-location){font-size:22px;line-height:1.65;color:#fff5e8;margin-bottom:32px}
+.eb-site.eb-calm.eb-spa .eb-editorial-copy .eb-hero-location{font-size:18px;color:#fff5e8;margin-bottom:28px}
+.eb-site.eb-calm.eb-spa .eb-eyebrow{font-family:'DM Sans',sans-serif;font-size:18px;font-weight:500;letter-spacing:.01em;line-height:1.5}
+.eb-site.eb-calm.eb-spa :is(.eb-button,.eb-text-link,.eb-filter-row button,.eb-calm-service-card a,.eb-gallery-jump,.eb-hero-bottom a){font-family:'DM Sans',sans-serif;font-size:20px;font-weight:500;letter-spacing:0;line-height:1.5}
 .eb-site.eb-calm.eb-spa .eb-button{min-height:54px;padding:14px 25px}
-.eb-site.eb-calm.eb-spa :is(.eb-tile-top,.eb-tile-top span,.eb-gallery-item figcaption,.eb-gallery-placeholder,.eb-menu-count,.eb-hero-hours,.eb-book-next>span,.eb-field-title,.eb-stepper,.eb-calendar-top strong,.eb-calendar-weekdays,.eb-calendar-grid button){font-family:'DM Sans',sans-serif;font-size:17px;letter-spacing:0;line-height:1.5}
-.eb-site.eb-calm.eb-spa .eb-tile-bottom h3{font-family:var(--display);font-size:clamp(2.25rem,3.2vw,3.25rem);font-weight:600;letter-spacing:-.025em}
+.eb-site.eb-calm.eb-spa :is(.eb-tile-top,.eb-tile-top span,.eb-gallery-item figcaption,.eb-gallery-placeholder,.eb-menu-count,.eb-hero-hours,.eb-book-next>span,.eb-field-title,.eb-stepper,.eb-calendar-top strong,.eb-calendar-weekdays,.eb-calendar-grid button){font-family:'DM Sans',sans-serif;font-size:19px;letter-spacing:0;line-height:1.5}
+.eb-site.eb-calm.eb-spa .eb-tile-bottom h3{font-family:var(--display);font-size:clamp(2.25rem,3.2vw,3.25rem);font-weight:400;letter-spacing:-.025em}
 .eb-site.eb-calm.eb-spa .eb-tile-bottom p{font-size:18px;line-height:1.5;margin-top:12px}
 .eb-site.eb-calm.eb-spa .eb-tile-bottom{padding:30px;gap:20px}
-.eb-site.eb-calm.eb-spa .eb-calm-service-card h3{font-family:var(--display);font-size:32px;font-weight:600;letter-spacing:-.025em;line-height:1.15;min-height:0}
+.eb-site.eb-calm.eb-spa .eb-calm-service-card h3{font-family:var(--display);font-size:32px;font-weight:500;letter-spacing:-.025em;line-height:1.15;min-height:0}
 .eb-site.eb-calm.eb-spa .eb-calm-service-card>p{margin:18px 0 28px}
 .eb-site.eb-calm.eb-spa .eb-calm-service-card>div>span{font-size:17px}
 .eb-site.eb-calm.eb-spa .eb-calm-service-card strong{font-size:22px;font-weight:700}
 .eb-site.eb-calm.eb-spa .eb-faq-list summary{padding:24px 0;font-weight:700}
 .eb-site.eb-calm.eb-spa .eb-faq-list details p{padding-bottom:24px}
 .eb-site.eb-calm.eb-spa .eb-page-intro{max-width:540px}
-.eb-site.eb-calm.eb-spa .eb-footer :is(p,a:not(.eb-brand),h2){font-family:'DM Sans',sans-serif;font-size:17px;letter-spacing:0;line-height:1.7}
+.eb-site.eb-calm.eb-spa .eb-footer :is(p,a:not(.eb-brand),h2){font-family:'DM Sans',sans-serif;font-size:18px;letter-spacing:0;line-height:1.7}
 .eb-site.eb-calm.eb-spa .eb-footer h2{font-weight:700}
 .eb-site.eb-calm.eb-spa .eb-footer-bottom{font-size:16px;line-height:1.6;gap:20px}
 .eb-site.eb-calm.eb-spa .eb-footer-main{column-gap:40px}
@@ -61,9 +61,9 @@
   .eb-site.eb-calm.eb-spa .eb-spa-header .eb-header-call{display:grid;place-items:center;width:44px;height:44px;border:1px solid #a99079;border-radius:50%;margin-left:auto;margin-right:12px;color:var(--ink)}
 }
 @media(max-width:700px){
-  .eb-site.eb-calm.eb-spa main :is(p,li,dt,dd,label,summary,input,select,textarea):not(.eb-eyebrow){font-size:18px}
+  .eb-site.eb-calm.eb-spa main :is(p,li,dt,dd,label,summary,input,select,textarea):not(.eb-eyebrow){font-size:20px}
   .eb-site.eb-calm.eb-spa .eb-editorial-copy h1{font-size:clamp(3rem,11.5vw,4.5rem);line-height:1.02}
-  .eb-site.eb-calm.eb-spa .eb-editorial-copy>p:not(.eb-hero-location){font-size:18px;line-height:1.6}
+  .eb-site.eb-calm.eb-spa .eb-editorial-copy>p:not(.eb-hero-location){font-size:20px;line-height:1.6}
   .eb-site.eb-calm.eb-spa .eb-editorial-copy>p br{display:none}
   .eb-site.eb-calm.eb-spa .eb-editorial-hero{height:850px;padding-top:36px}
   .eb-site.eb-calm.eb-spa .eb-editorial-photo{height:58%}
@@ -80,4 +80,43 @@
   .eb-site.eb-calm.eb-spa .eb-footer-main{grid-template-columns:1fr}
   .eb-site.eb-calm.eb-spa .eb-spa-header .eb-header-call{margin-right:4px}
   .eb-site.eb-calm.eb-spa .eb-book-form{padding:22px 14px}
+}
+
+/* Readability covers nested labels too, not only paragraphs. */
+.eb-site.eb-calm.eb-spa :is(.eb-studio-address,.eb-studio-address span,.eb-artist-mark small,.eb-visit-steps>li>span,.eb-gallery-index,.eb-about-photo-placeholder,.eb-results-placeholder,.eb-contact-details address,.eb-selected-service,.eb-selected-service span,.eb-book-help,.eb-book-help a){font-family:'DM Sans',sans-serif;font-size:20px;font-weight:450;line-height:1.65;letter-spacing:0}
+.eb-site.eb-calm.eb-spa main .eb-faq-list summary{font-weight:550}
+.eb-site.eb-calm.eb-spa .eb-artist-copy>p{max-width:62ch}
+.eb-site.eb-calm.eb-spa .eb-studio-copy{min-width:0}
+.eb-site.eb-calm.eb-spa .eb-studio-address{gap:14px;align-items:flex-start}
+.eb-site.eb-calm.eb-spa .eb-studio-address svg{flex-shrink:0;margin-top:5px}
+.eb-site.eb-calm.eb-spa .eb-visit-steps>li{grid-template-columns:40px 1fr;gap:20px}
+.eb-site.eb-calm.eb-spa .eb-footer .eb-wordmark-caption>span:first-child{font-size:11px;letter-spacing:.14em}
+.eb-site.eb-calm.eb-spa .eb-footer .eb-wordmark-caption>span:last-child{font-size:15px}
+
+/* Warm paper, pale sage, and an olive appointment section give the page rhythm. */
+.eb-site.eb-calm.eb-spa{--sage-surface:#e3e8dc;--olive-ink:#35452e;--olive-surface:#46563d;--clay-surface:#ead8ca;--paper-texture:url('/textures/paper-grain.svg');background-image:var(--paper-texture)}
+.eb-site.eb-calm.eb-spa .eb-artist{background-color:var(--sage-surface);background-image:var(--paper-texture);border-top:1px solid #b7c2ab;border-bottom:1px solid #b7c2ab;max-width:none;gap:7%;padding-block:80px}
+.eb-site.eb-calm.eb-spa .eb-artist :is(h2,.eb-eyebrow,.eb-text-link){color:var(--olive-ink)}
+.eb-site.eb-calm.eb-spa .eb-studio-edit{background-color:var(--clay-surface);background-image:var(--paper-texture);border:1px solid #ccb39e;margin-block:72px}
+.eb-site.eb-calm.eb-spa .eb-visit-edit{background-color:var(--olive-surface);background-image:var(--paper-texture);color:#fbf6ed;gap:8%;padding-block:88px}
+.eb-site.eb-calm.eb-spa .eb-visit-edit :is(h2,h3,p,.eb-eyebrow,.eb-visit-steps>li>span){color:#fbf6ed}
+.eb-site.eb-calm.eb-spa .eb-visit-steps li{border-color:#87957c}
+.eb-site.eb-calm.eb-spa .eb-visit-edit .eb-button{background:#f2e4cd;border-color:#f2e4cd;color:#293322}
+.eb-site.eb-calm.eb-spa .eb-visit-edit .eb-button:is(:hover,:focus-visible){background:#fff9ed;border-color:#fff9ed;color:#293322}
+.eb-site.eb-calm.eb-spa .eb-faq{background-color:#faf6ee;background-image:var(--paper-texture)}
+.eb-site.eb-calm.eb-spa .eb-faq-list details{border-color:#b6ad9f}
+.eb-site.eb-calm.eb-spa .eb-calm-service-group#makeup .eb-calm-service-card{background-color:#efdfd3;background-image:var(--paper-texture);border-color:#c9ac96}
+.eb-site.eb-calm.eb-spa .eb-calm-service-group#skincare .eb-calm-service-card{background-color:var(--sage-surface);background-image:var(--paper-texture);border-color:#b7c2ab}
+.eb-site.eb-calm.eb-spa .eb-calm-menu-help,.eb-site.eb-calm.eb-spa .eb-address-panel{background-color:var(--sage-surface);background-image:var(--paper-texture);border-color:#b7c2ab}
+.eb-site.eb-calm.eb-spa .eb-treatment-gallery,.eb-site.eb-calm.eb-spa .eb-footer{background-image:var(--paper-texture)}
+@media(max-width:700px){
+  .eb-site.eb-calm.eb-spa :is(.eb-studio-address,.eb-studio-address span,.eb-artist-mark small,.eb-visit-steps>li>span,.eb-gallery-index,.eb-about-photo-placeholder,.eb-results-placeholder,.eb-selected-service,.eb-selected-service span){font-size:18px}
+  .eb-site.eb-calm.eb-spa .eb-artist{padding-block:56px}
+  .eb-site.eb-calm.eb-spa .eb-studio-edit{margin-block:40px}
+  .eb-site.eb-calm.eb-spa .eb-visit-edit{padding-block:60px}
+  .eb-site.eb-calm.eb-spa .eb-visit-steps>li{grid-template-columns:32px 1fr;gap:14px}
+  .eb-site.eb-calm.eb-spa .eb-tile-top{gap:12px;flex-wrap:wrap}
+}
+@media(max-width:380px){
+  .eb-site.eb-calm.eb-spa .eb-button{font-size:18px;padding:14px 16px;gap:10px}
 }
