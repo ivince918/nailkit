@@ -117,7 +117,7 @@ Shared UI: `packages/template/src/designs/esthetics/` (relative to NailKit).
 Shared backend: `packages/template/server/appointments/`.
 Business facts: this site's `salon.config.json`.
 
-English only. Monday–Saturday 9:30 AM–6 PM; Sunday closed. Bolsa Mini Mall,
+English and Vietnamese public pages, with a remembered language switch. Staff tools and outgoing appointment messages remain in English. Monday–Saturday 9:30 AM–6 PM; Sunday closed. Bolsa Mini Mall,
 9613 Bolsa Ave, Westminster CA 92683; (714) 775-8745. Services/prices are from the
 user-confirmed CamScanner brochure. Staff names and treatment lengths are unknown.
 
@@ -329,3 +329,19 @@ paper grain adds subtle texture without a runtime animation or external request.
 New foreground/background pairs were measured above 6.4:1 before the subtle
 texture. Desktop and 320px checks cover all seven public routes without overflow.
 The mobile menu opens with Enter and closes with Escape, restoring focus.
+
+## English / Vietnamese interface
+
+The public language control uses a sliding selection indicator, radio-group keyboard
+controls, and reduced-motion support. Choice is saved only in localStorage under
+`ebrows-artistry-westminster:language`. Translations are bundled locally; no visitor
+content is sent to an external translation service. Switching preserves the current
+treatment filter and in-progress form fields. Dates use `vi-VN` for Vietnamese.
+
+Shared interface text is in `translations.vi.json`; studio-specific translations
+are in `salon.config.json` under `translations.vi`. `languages: ["en", "vi"]` opts
+this site in without changing other salons. Service IDs, prices, and request data
+remain canonical. Staff tools and outgoing notifications remain English.
+
+Control adapted from [Halaska Segmented Control](https://21st.dev/community/components/halaska-studio/segmented-control/two-segments)
+(MIT, Halaska UI, https://ui.halaska.com), using the existing React/CSS stack.

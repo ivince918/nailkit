@@ -5,9 +5,9 @@ export function localToday(timezone = 'America/Los_Angeles', now = new Date()) {
   return ['year', 'month', 'day'].map(type => parts.find(p => p.type === type).value).join('-');
 }
 
-export function dateLabel(value, options = {}) {
+export function dateLabel(value, options = {}, locale = 'en-US') {
   if (!value) return 'No date selected';
-  return new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC', ...options }).format(new Date(`${value}T12:00:00Z`));
+  return new Intl.DateTimeFormat(locale, { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC', ...options }).format(new Date(`${value}T12:00:00Z`));
 }
 
 export function validRequestDate(value, config, now = new Date()) {
