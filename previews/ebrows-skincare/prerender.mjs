@@ -45,6 +45,7 @@ try {
  }
  // The shared public folder carries the older site's icons; this preview ships icons drawn from the client's own logo.
  await cp('client-photos','dist/client-photos',{recursive:true});
+ await cp('fonts','dist/fonts',{recursive:true});
  await copyFile('ebrows-mark.svg','dist/ebrows-mark.svg');
  await copyFile('ebrows-mark.svg','dist/favicon.svg');
  for(const [from,to] of [['favicon.ico','favicon.ico'],['favicon-16.png','favicon-16.png'],['favicon-32.png','favicon-32.png'],['icon-180.png','apple-touch-icon.png'],['icon-192.png','favicon-192.png']])await copyFile(`brand/${from}`,`dist/${to}`);

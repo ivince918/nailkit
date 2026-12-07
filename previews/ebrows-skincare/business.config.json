@@ -576,7 +576,12 @@
       "stepDay": "Pick a preferred day",
       "stepDetails": "Your details",
       "moreDays": "Need a later day? Call the studio.",
-      "callInstead": "Prefer to call?"
+      "callInstead": "Prefer to call?",
+      "heroTitle": "Brows that look like your own.",
+      "heroLine": "3D hair-stroke brows, permanent makeup and skincare by Truc Le, in Westminster.",
+      "before": "Before",
+      "after": "After",
+      "heroPhotoAlt": "The same brows before and after a 3D brow treatment, shown as a slow wipe."
     },
     "vi": {
       "home": "Trang chủ",
@@ -710,7 +715,12 @@
       "stepDay": "Chọn ngày mong muốn",
       "stepDetails": "Thông tin của bạn",
       "moreDays": "Cần ngày xa hơn? Hãy gọi studio.",
-      "callInstead": "Muốn gọi điện?"
+      "callInstead": "Muốn gọi điện?",
+      "heroTitle": "Chân mày tự nhiên như của chính bạn.",
+      "heroLine": "Điêu khắc chân mày 3D, phun xăm thẩm mỹ và chăm sóc da cùng Truc Le tại Westminster.",
+      "before": "Trước",
+      "after": "Sau",
+      "heroPhotoAlt": "Cùng một đôi chân mày trước và sau khi điêu khắc 3D, chuyển cảnh chậm."
     }
   },
   "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.588036066535!2d-117.9614881!3d33.7454674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd27b7a2ab6975%3A0x3e31a657816fef24!2s9613%20Bolsa%20Ave%2C%20Westminster%2C%20CA%2092683!5e0!3m2!1sen!2sus!4v1796461469519!5m2!1sen!2sus",
@@ -816,5 +826,11 @@
     "count": 13,
     "source": "Google Business Profile",
     "checkedOn": "2026-12-06"
+  },
+  "heroBeforeAfter": {
+    "before": "/client-photos/hero-brows-before.jpg",
+    "after": "/client-photos/hero-brows-after.jpg",
+    "width": 888,
+    "height": 370
   }
 }

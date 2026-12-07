@@ -56,13 +56,18 @@ function Header({ c, t, language, onLanguage, home }) {
   </header>;
 }
 
+// Hero: one promise, one button, the rating, and the proof. The before/after wipes on its own;
+// with reduced motion it rests as a still half-and-half split.
 function Hero({ c,t }) {
-  const r=c.reviewSummary;
-  return <section className="sk-hero"><Photo c={c} name="sunlitPortrait" alt={t.photoHero} priority className="sk-hero-photo"/><div className="sk-hero-shade"/>
-    <div className="sk-hero-inner sk-container"><div className="sk-hero-copy"><h1><span>{t.hero1}</span> <span>{t.hero2}</span></h1><p>{t.heroDescription}</p>
-      <div className="sk-actions"><Link href="/book/">{t.request}</Link><Link href="/services/" outline>{t.treatmentPrices}</Link></div></div>
-      <div className="sk-hero-bottom">{r&&<a className="sk-hero-rating" href="#reviews"><Stars size={18}/><span>{t.ratingLine}</span></a>}<span>{c.streetAddress}, {c.city}</span></div>
-    </div></section>;
+  const ba=c.heroBeforeAfter;
+  return <section className="sk-hero"><div className="sk-container">
+    <div className="sk-hero-top"><h1>{t.heroTitle}</h1><div className="sk-hero-side"><p>{t.heroLine}</p><div className="sk-actions"><Link href="/book/">{t.request}</Link></div><a className="sk-hero-rating" href="#reviews"><Stars size={18}/><span>{t.ratingLine}</span></a></div></div>
+    <figure className="sk-ba-hero"><div className="sk-ba-stage" role="img" aria-label={t.heroPhotoAlt}>
+      <img className="sk-ba-after" src={ba.after} alt="" width={ba.width} height={ba.height} fetchpriority="high"/><span className="sk-ba-tag sk-ba-tag-after" aria-hidden="true">{t.after}</span>
+      <div className="sk-ba-before" aria-hidden="true"><img src={ba.before} alt="" width={ba.width} height={ba.height}/><span className="sk-ba-tag sk-ba-tag-before">{t.before}</span></div>
+      <span className="sk-ba-line" aria-hidden="true"/>
+    </div><figcaption>{t.galleryBrowsBA}</figcaption></figure>
+  </div></section>;
 }
 function SectionHeading({ title, desc, children, id }) {
   return <div className="sk-section-heading"><div><h2 id={id}>{title}</h2>{desc&&<p>{desc}</p>}</div>{children}</div>;
@@ -151,5 +156,5 @@ export default function SkincarePreview({config:c,page='home'}) {
   const [language,setLanguage]=useState('en');const t=c.translations[language];useScrollReveal();
   useEffect(()=>{try{const stored=localStorage.getItem('ebrows-preview-language');if(stored==='vi')setLanguage('vi');}catch{}},[]);
   useEffect(()=>{document.documentElement.lang=language;document.title=c.seo?.[page]?.title||c.name;try{localStorage.setItem('ebrows-preview-language',language);}catch{}},[language,page,t,c]);
-  return <div className={`sk-site sk-page-${page}`}><Header c={c} t={t} language={language} onLanguage={setLanguage} home={page==='home'}/><span className="sk-sr-only" role="status">{t.languageStatus}</span><main id="main">{page==='home'?<><Hero c={c} t={t}/><TreatmentsIntro c={c} t={t}/><BeforeAfterStrip c={c} t={t}/><Reviews c={c} t={t}/><Appointment t={t}/><FAQ c={c} t={t}/><Visit c={c} t={t} language={language}/></>:page==='services'?<Services c={c} t={t} language={language}/>:page==='book'?<Booking c={c} t={t} language={language}/>:page==='privacy'?<section className="sk-container sk-privacy"><h1>{t.privacy}</h1><p>{t.privacyText}</p></section>:page==='about'?<About c={c} t={t}/>:page==='notfound'?<section className="sk-container sk-privacy sk-not-found"><h1>{t.notFoundTitle}</h1><p>{t.notFoundText}</p><div className="sk-actions"><Link href="/services/">{t.treatmentPrices}</Link><Link href="/" outline>{t.home}</Link></div></section>:<><Visit c={c} t={t} language={language} main/><FAQ c={c} t={t}/></>}</main><Footer c={c} t={t}/></div>;
+  return <div className={`sk-site sk-page-${page}`}><Header c={c} t={t} language={language} onLanguage={setLanguage} home={false}/><span className="sk-sr-only" role="status">{t.languageStatus}</span><main id="main">{page==='home'?<><Hero c={c} t={t}/><TreatmentsIntro c={c} t={t}/><BeforeAfterStrip c={c} t={t}/><Reviews c={c} t={t}/><Appointment t={t}/><FAQ c={c} t={t}/><Visit c={c} t={t} language={language}/></>:page==='services'?<Services c={c} t={t} language={language}/>:page==='book'?<Booking c={c} t={t} language={language}/>:page==='privacy'?<section className="sk-container sk-privacy"><h1>{t.privacy}</h1><p>{t.privacyText}</p></section>:page==='about'?<About c={c} t={t}/>:page==='notfound'?<section className="sk-container sk-privacy sk-not-found"><h1>{t.notFoundTitle}</h1><p>{t.notFoundText}</p><div className="sk-actions"><Link href="/services/">{t.treatmentPrices}</Link><Link href="/" outline>{t.home}</Link></div></section>:<><Visit c={c} t={t} language={language} main/><FAQ c={c} t={t}/></>}</main><Footer c={c} t={t}/></div>;
 }
