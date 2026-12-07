@@ -60,8 +60,8 @@ function Header({ c, t, language, onLanguage, home }) {
 // with reduced motion it rests as a still half-and-half split.
 function Hero({ c,t }) {
   const ba=c.heroBeforeAfter;
-  return <section className="sk-hero"><div className="sk-container">
-    <div className="sk-hero-top"><h1>{t.heroTitle}</h1><div className="sk-hero-side"><p>{t.heroLine}</p><div className="sk-actions"><Link href="/book/">{t.request}</Link></div><a className="sk-hero-rating" href="#reviews"><Stars size={18}/><span>{t.ratingLine}</span></a></div></div>
+  return <section className="sk-hero"><div className="sk-container sk-hero-grid">
+    <div className="sk-hero-copy"><h1>{t.heroTitle}</h1><p>{t.heroLine}</p><div className="sk-actions"><Link href="/book/">{t.request}</Link></div><a className="sk-hero-rating" href="#reviews"><Stars size={18}/><span>{t.ratingLine}</span></a></div>
     <figure className="sk-ba-hero"><div className="sk-ba-stage" role="img" aria-label={t.heroPhotoAlt}>
       <img className="sk-ba-after" src={ba.after} alt="" width={ba.width} height={ba.height} fetchpriority="high"/><span className="sk-ba-tag sk-ba-tag-after" aria-hidden="true">{t.after}</span>
       <div className="sk-ba-before" aria-hidden="true"><img src={ba.before} alt="" width={ba.width} height={ba.height}/><span className="sk-ba-tag sk-ba-tag-before">{t.before}</span></div>
