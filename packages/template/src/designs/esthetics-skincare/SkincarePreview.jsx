@@ -130,8 +130,8 @@ function Header({ c, t, language, onLanguage }) {
   </header>;
 }
 
-// Hero: direction C's layout. The right side is A's proof (the real before/after that wipes on its own, her crescent
-// behind it, a second real photo overlapping) set inside C's doorway arch. With reduced motion the wipe rests half and half.
+// Hero: direction C's layout. The right side is A's proof (the real before/after that wipes on its own and a
+// second real photo overlapping) set inside C's doorway arch. With reduced motion the wipe rests half and half.
 function Hero({ c,t }) {
   const ba=c.heroBeforeAfter;
   return <section className="sk-hero"><img className="sk-hero-shadow" src={IMG('florals-shadow')} alt="" width="1600" height="900"/><div className="sk-container sk-hero-grid">
