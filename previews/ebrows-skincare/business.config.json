@@ -695,7 +695,8 @@
       "ratingCount": "Over 30+ reviews",
       "yelpReviews": "Read reviews on Yelp",
       "storefrontAlt": "The Ebrows Artistry storefront in Bolsa Mini Mall, with the Advanced Skincare sign",
-      "yelpReview": "Yelp review"
+      "yelpReview": "Yelp review",
+      "reviewPhotoAlt": "Photo from {author}'s review"
     },
     "vi": {
       "home": "Trang chủ",
@@ -941,7 +942,8 @@
       "ratingCount": "Hơn 30+ đánh giá",
       "yelpReviews": "Xem đánh giá trên Yelp",
       "storefrontAlt": "Mặt tiền Ebrows Artistry tại Bolsa Mini Mall, với bảng hiệu Advanced Skincare",
-      "yelpReview": "Đánh giá trên Yelp"
+      "yelpReview": "Đánh giá trên Yelp",
+      "reviewPhotoAlt": "Ảnh trong đánh giá của {author}"
     }
   },
   "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.588036066535!2d-117.9614881!3d33.7454674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd27b7a2ab6975%3A0x3e31a657816fef24!2s9613%20Bolsa%20Ave%2C%20Westminster%2C%20CA%2092683!5e0!3m2!1sen!2sus!4v1796461469519!5m2!1sen!2sus",
@@ -955,18 +957,25 @@
   },
   "reviews": [
     {
+      "author": "Thuong Le",
+      "text": "This is before & after Freckles treatment by Jenny 🌹.",
+      "excerpt": "This is before & after Freckles treatment by Jenny 🌹.",
+      "fullText": "This is before & after Freckles treatment by Jenny 🌹.",
+      "source": "google",
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
       "sourceName": "Google Maps",
       "originalLanguage": "en",
       "rating": 5,
-      "sourceEvidence": "Google review screenshots supplied by Brian, 2026-12-06",
-      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
-      "verifiedOn": "2026-12-06",
-      "author": "Serena Wentzel",
-      "excerpt": true,
-      "text": "My eyebrows are naturally very sparse and now they are full and look very natural.",
-      "fullText": "I had an amazing experience getting microbladding done here! It was a very calm and relaxing process, and went very smoothly. My eyebrows are naturally very sparse and now they are full and look very natural. The microbladding blends in very naturally with my hairs. I’m so happy to have gotten this done.",
-      "source": "google"
+      "sourceEvidence": "Read from the Google Maps reviews panel in Brian's Chrome, 2026-12-07; photo attached to the review",
+      "verificationMethod": "Copied verbatim from the review",
+      "verifiedOn": "2026-12-07",
+      "photos": [
+        {
+          "src": "/web/review-thuong-freckles.webp",
+          "width": 900,
+          "height": 721
+        }
+      ]
     },
     {
       "sourceUrl": "https://www.yelp.com/biz/trucle-permanent-makeup-center-westminster-3",
@@ -980,7 +989,19 @@
       "source": "yelp",
       "author": "Monique T.",
       "date": "2018-12",
-      "text": "Trucle was fixed my eyebrows from someone else messed up, she does color correction and fixed the shape to my liking. … She's truly an artist."
+      "text": "Trucle was fixed my eyebrows from someone else messed up, she does color correction and fixed the shape to my liking. … She's truly an artist.",
+      "photos": [
+        {
+          "src": "/web/review-monique-brows.webp",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "src": "/web/review-monique-studio.webp",
+          "width": 480,
+          "height": 640
+        }
+      ]
     },
     {
       "author": "phuong to",
@@ -1018,10 +1039,10 @@
       "sourceEvidence": "Google review screenshots supplied by Brian, 2026-12-06",
       "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
       "verifiedOn": "2026-12-06",
-      "author": "Jessica Pham",
-      "excerpt": false,
-      "text": "Love Truc.. She is so good with microblading, clean and very detailed.. Definitely recommend her. You will be pleased..",
-      "fullText": null,
+      "author": "Serena Wentzel",
+      "excerpt": true,
+      "text": "My eyebrows are naturally very sparse and now they are full and look very natural.",
+      "fullText": "I had an amazing experience getting microbladding done here! It was a very calm and relaxing process, and went very smoothly. My eyebrows are naturally very sparse and now they are full and look very natural. The microbladding blends in very naturally with my hairs. I’m so happy to have gotten this done.",
       "source": "google"
     },
     {
@@ -1039,17 +1060,17 @@
       "text": "The place was very clean and she greeted me with a friendly smile. Truc was very professional and friendly. … Her hands were not heavy at all."
     },
     {
-      "author": "Tiffany Phan",
-      "text": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve.",
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
       "sourceName": "Google Maps",
-      "sourceEvidence": "Screenshot 2026-12-05 at 1.21.13 AM.png",
-      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
-      "verifiedOn": "2026-12-05",
-      "excerpt": true,
       "originalLanguage": "en",
       "rating": 5,
-      "fullText": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve. It was so relaxing throughout and I loved how thorough Thuong cleansed and treated my skin with such care. I recommend her!!",
+      "sourceEvidence": "Google review screenshots supplied by Brian, 2026-12-06",
+      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
+      "verifiedOn": "2026-12-06",
+      "author": "Jessica Pham",
+      "excerpt": false,
+      "text": "Love Truc.. She is so good with microblading, clean and very detailed.. Definitely recommend her. You will be pleased..",
+      "fullText": null,
       "source": "google"
     },
     {
@@ -1065,6 +1086,20 @@
       "author": "Dena P.",
       "date": "2019-07",
       "text": "I would like to recommend Truc Le to everyone because she very professional and willing to listen to her customers. … She would give you the best consultation before any procedure!"
+    },
+    {
+      "author": "Tiffany Phan",
+      "text": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve.",
+      "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
+      "sourceName": "Google Maps",
+      "sourceEvidence": "Screenshot 2026-12-05 at 1.21.13 AM.png",
+      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
+      "verifiedOn": "2026-12-05",
+      "excerpt": true,
+      "originalLanguage": "en",
+      "rating": 5,
+      "fullText": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve. It was so relaxing throughout and I loved how thorough Thuong cleansed and treated my skin with such care. I recommend her!!",
+      "source": "google"
     }
   ],
   "reviewSourceNote": "Review text and five-star ratings transcribed from screenshots supplied by the user on 2026-12-05. Names and wording retained. Full text opens locally; Google links open the business listing, not individual review permalinks. Relative dates are omitted. These are client quotations, not independently verified studio policies or a live feed. 2026-12-06: Serena Wentzel and Jessica Pham added from screenshots supplied by Brian; 5.0 from 13 Google reviews on that date. Not used: remy dang (student testimonial for her microblading classes), Julia Trieu (credits another artist), Miracle Wands (truncated).",

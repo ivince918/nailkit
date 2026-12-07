@@ -1,4 +1,5 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+const useIsoLayout=typeof window!=='undefined'?useLayoutEffect:useEffect;
 import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, Phone, Languages, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '../../hooks/useScrollReveal.js';
 import { ICONS } from './icons.js';
@@ -31,7 +32,7 @@ const IMG=name=>`/web/${name}.webp`;
 // Real photos load over a tiny blurred copy of themselves and sharpen into place (the copies live in config.imagePlaceholders).
 function Photo({ c, src, alt = '', width, height, eager = false, className = '' }) {
   const img=useRef(null);const [loaded,setLoaded]=useState(false);
-  useEffect(()=>{if(img.current?.complete)setLoaded(true);},[]);
+  useIsoLayout(()=>{if(img.current?.complete)setLoaded(true);},[]);
   const ph=c.imagePlaceholders?.[src];
   return <span className={`sk-ph ${loaded?'is-loaded':''} ${className}`.trim()} style={ph?{backgroundImage:`url(${ph})`}:undefined}>
     <img ref={img} src={src} alt={alt} width={width} height={height} loading={eager?undefined:'lazy'} decoding="async" onLoad={()=>setLoaded(true)}/>
@@ -98,12 +99,12 @@ const price=(s,t)=>`${s.startingAt?`${t.from} `:''}$${s.priceUsd}`;
 // inside it, or under reduced motion.
 function Header({ c, t, language, onLanguage }) {
   const [open,setOpen]=useState(false);const [closing,setClosing]=useState(false);
-  const [scrolled,setScrolled]=useState(false);const [hidden,setHidden]=useState(false);
+  const [scrolled,setScrolled]=useState(false);
   const toggle=useRef(null);const panel=useRef(null);
   const closeMenu=()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)panel.current?.close();else setClosing(true);};
   useEffect(()=>{
-    const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let last=Math.max(0,scrollY);let queued=false;
-    const read=()=>{queued=false;const y=Math.max(0,scrollY);setScrolled(y>8);if(still||y<120){setHidden(false);last=y;return;}const d=y-last;if(Math.abs(d)<8)return;setHidden(d>0);last=y;};
+    let queued=false;
+    const read=()=>{queued=false;setScrolled(Math.max(0,scrollY)>8);};
     const onScroll=()=>{if(!queued){queued=true;requestAnimationFrame(read);}};
     read();addEventListener('scroll',onScroll,{passive:true});return()=>removeEventListener('scroll',onScroll);
   },[]);
@@ -116,7 +117,7 @@ function Header({ c, t, language, onLanguage }) {
     return()=>{document.body.style.overflowY=bodyOverflow;document.documentElement.style.overflowY=rootOverflow;window.removeEventListener('resize',resize);};
   },[open]);
   useEffect(()=>{if(!closing)return;const timer=setTimeout(()=>panel.current?.close(),360);return()=>clearTimeout(timer);},[closing]);
-  return <header className={`sk-header ${scrolled?'is-scrolled':''} ${hidden&&!open?'is-hidden':''}`}>
+  return <header className={`sk-header ${scrolled?'is-scrolled':''}`}>
     <a className="sk-skip" href="#main">{t.skip}</a>
     <Brand c={c}/>
     <nav className="sk-desktop-nav" aria-label={t.menu}><a href="/services/">{t.treatments}</a><a href="/gallery/">{t.navGallery}</a><a href="/about/">{t.about}</a><a href="/contact/">{t.visit}</a></nav>
@@ -204,6 +205,7 @@ function ReviewCard({review:r,t,dup=false}) {
   return <li className={`sk-rev ${dup?'':'sk-client-review'}`}>
     <span role="img" aria-label={t.reviewRating.replace('{rating}',r.rating)}><Stars n={r.rating} size={20}/></span>
     <blockquote lang={r.originalLanguage}>{r.text}</blockquote>
+    {r.photos?.length>0&&<div className={`sk-rev-photos sk-rev-photos-${r.photos.length}`}>{r.photos.map(ph=><img key={ph.src} src={ph.src} width={ph.width} height={ph.height} alt={dup?'':t.reviewPhotoAlt.replace('{author}',r.author)} loading="lazy" decoding="async"/>)}</div>}
     <p className="sk-rev-by"><span className="sk-rev-name">{r.author}</span>{r.source==='yelp'?<span className="sk-rev-src" role="img" aria-label={t.yelpReview}><YelpMark size={22}/></span>:<span className="sk-rev-src" role="img" aria-label={t.googleReview}><GoogleG size={22}/></span>}</p>
   </li>;
 }
@@ -246,7 +248,7 @@ function Meet({c,t}) {
 function Visit({c,t,language,main=false}) {
   return <section className="sk-visit" id="visit"><div className="sk-container"><SecHead title={t.studioTitle} as={main?'h1':'h2'}/>
     {main&&<figure className="sk-storefront reveal"><Photo c={c} src="/web/storefront.webp" width="1600" height="672" alt={t.storefrontAlt}/></figure>}
-    <div className="sk-visit-grid"><div className="sk-map sk-map-frame reveal"><iframe src={`${c.mapEmbedUrl}&hl=${language||'en'}`} width="600" height="450" title={t.mapTitle} allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin"/></div>
+    <div className="sk-visit-grid"><div className="sk-map sk-map-frame reveal"><iframe src={`${c.mapEmbedUrl}&hl=${language||'en'}`} width="600" height="450" title={t.mapTitle} allowFullScreen loading="lazy" onLoad={e=>e.currentTarget.classList.add('is-loaded')} referrerPolicy="strict-origin-when-cross-origin"/></div>
       <div className="sk-vcard reveal" style={{'--i':1}}><dl>
         <div><dt>{t.labelAddress}</dt><dd><address>{c.address}</address>{c.locatedIn} · <a href={c.mapUrl} target="_blank" rel="noreferrer">{t.directions}</a></dd></div>
         <div><dt>{t.labelHours}</dt><dd>{t.hours}<br/>{t.sunday}</dd></div>
@@ -300,29 +302,31 @@ function Booking({c,t,language}) {
   useEffect(()=>{if(review)summary.current?.focus();},[review]);
   const set=(name,value)=>{setError('');setInvalidField('');setReview(false);setForm(f=>({...f,[name]:value}));};
   const update=e=>set(e.target.name,e.target.value);
-  const submit=e=>{e.preventDefault();let issue='';let field=['treatment','date','name','phone'].find(key=>!form[key].trim())||'';if(field)issue='requiredError';else if(!days.some(d=>d.value===form.date)){issue='dateError';field='date';}else if(form.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)){issue='emailError';field='email';}setError(issue);setInvalidField(field);if(!issue)setReview(true);else (field==='date'?document.querySelector('.sk-days input'):document.getElementById(field))?.focus();};
+  const submit=e=>{e.preventDefault();let issue='';let field=['treatment','date','name','phone'].find(key=>!form[key].trim())||'';if(field)issue='requiredError';else if(!days.some(d=>d.value===form.date)){issue='dateError';field='date';}else if(form.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)){issue='emailError';field='email';}setError(issue);setInvalidField(field);if(!issue)setReview(true);else (field==='date'?document.querySelector('.sk-days input'):field==='treatment'?document.querySelector('.sk-picks input'):document.getElementById(field))?.focus();};
   const selected=c.services.find(s=>s.id===form.treatment);
+  const [menu,setMenu]=useState('makeup');useEffect(()=>{if(selected)setMenu(selected.category==='Advanced Skincare'?'skin':'makeup');},[selected?.id]);
   const name=s=>language==='vi'?s.vi.name:s.name;
   const groups=[['makeup','Permanent Makeup'],['skin','Advanced Skincare']];
   return <section className="sk-booking sk-container">
     <div className="sk-booking-intro"><Strokes/><h1>{t.bookTitle}</h1><p className="sk-preview-notice">{t.previewNotice} <a href={`tel:${c.phone}`}>{c.phoneDisplay}</a></p><figure className="sk-booking-arch"><Photo c={c} src={c.meetPhoto.src} width={c.meetPhoto.width} height={c.meetPhoto.height} alt={t.meetPhotoAlt}/></figure><ul className="sk-booking-facts"><li><MapPin size={20} aria-hidden="true"/><span>{c.address}</span></li><li><Clock3 size={20} aria-hidden="true"/><span>{t.hours}</span></li></ul></div>
     <div className="sk-booking-panel">{!review?<form onSubmit={submit} noValidate data-endpoint="">
-      <Step n={1} done={!!form.treatment} title={t.stepTreatment}><label htmlFor="treatment" className="sk-sr-only">{t.treatmentLabel}</label><div className="sk-select"><select id="treatment" name="treatment" aria-invalid={invalidField==='treatment'} aria-describedby="booking-error" value={form.treatment} onChange={update} required><option value="">{t.choose}</option>{groups.map(([key,category])=><optgroup key={key} label={t[key]}>{c.services.filter(s=>s.category===category).map(s=><option value={s.id} key={s.id}>{name(s)}: {s.startingAt?`${t.from} `:''}${s.priceUsd}</option>)}</optgroup>)}</select><ChevronDown size={22} aria-hidden="true"/></div></Step>
+      <Step n={1} done={!!form.treatment} title={t.stepTreatment}><div className="sk-menu-toggle" role="group" aria-label={t.treatmentLabel} style={{'--k':groups.findIndex(([k])=>k===menu)}}>{groups.map(([key])=><button type="button" key={key} aria-pressed={menu===key} onClick={()=>setMenu(key)}>{t[key]}</button>)}<span className="sk-menu-toggle-pill" aria-hidden="true"/></div>
+        <div className="sk-picks" role="radiogroup" aria-label={t[menu]} aria-describedby="booking-error" key={menu}>{c.services.filter(s=>s.category===groups.find(([k])=>k===menu)[1]).map((s,i)=><label className="sk-pick" key={s.id} style={{'--i':i}}><input type="radio" name="treatment" value={s.id} checked={form.treatment===s.id} onChange={update} aria-invalid={invalidField==='treatment'}/><span className="sk-pick-row"><span className="sk-pick-check" aria-hidden="true"><Check size={16} strokeWidth={2.5}/></span><span className="sk-pick-name">{name(s)}</span><span className="sk-pick-price">{s.startingAt?<small>{t.from} </small>:null}${s.priceUsd}</span></span></label>)}</div></Step>
       <Step n={2} done={!!form.date} title={t.stepDay}><div className="sk-days" role="radiogroup" aria-label={t.dateLabel} aria-describedby="booking-error">{days.map(d=><label key={d.value} className="sk-day"><input type="radio" name="date" value={d.value} checked={form.date===d.value} onChange={update} aria-invalid={invalidField==='date'}/><span><small>{d.weekday}</small>{d.date}</span></label>)}</div></Step>
       <Step n={3} done={!!(form.name.trim()&&form.phone.trim())} title={t.stepDetails}><div className="sk-fields"><div><label htmlFor="name">{t.nameLabel}</label><input id="name" name="name" aria-invalid={invalidField==='name'} aria-describedby="booking-error" autoComplete="name" value={form.name} onChange={update} required/></div><div><label htmlFor="phone">{t.phoneLabel}</label><input id="phone" name="phone" aria-invalid={invalidField==='phone'} aria-describedby="booking-error" type="tel" autoComplete="tel" value={form.phone} onChange={update} required/></div><div className="sk-field-wide"><label htmlFor="email">{t.emailLabel}</label><input id="email" name="email" type="email" autoComplete="email" value={form.email} onChange={update} aria-describedby="booking-error" aria-invalid={invalidField==='email'}/></div></div></Step>
-      <p role="alert" id="booking-error">{error?t[error]:''}</p><Book c={c} label={t.review} submit className="sk-submit"/>
+      <p role="alert" id="booking-error">{error?t[error]:''}</p>{selected&&<p className="sk-booking-sum" aria-live="polite"><span>{name(selected)}</span>{form.date&&<span>{longDate(form.date,language)}</span>}<b>{selected.startingAt?`${t.from} `:''}${selected.priceUsd}</b></p>}<Book c={c} label={t.review} submit className="sk-submit"/>
     </form>:<div className="sk-review"><h2 ref={summary} tabIndex="-1">{t.reviewTitle}</h2><dl>{[[t.treatmentLabel,selected&&name(selected)],[t.dateLabel,longDate(form.date,language)],[t.nameLabel,form.name],[t.phoneLabel,form.phone],...(form.email?[[t.emailLabel,form.email]]:[])].map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl><p role="status">{t.previewNotice}</p><div className="sk-actions"><Link href={`tel:${c.phone}`}>{t.call} {c.phoneDisplay}</Link><button className="sk-text-link" type="button" onClick={()=>setReview(false)}>{t.edit}</button></div></div>}</div>
   </section>;
 }
 export default function SkincarePreview({config:c,page='home'}) {
   const [language,setLanguage]=useState('en');const t=c.translations[language];
-  // Entrance pre-states are switched on from here, so nothing is ever hidden if JavaScript fails. What is already on
-  // screen is marked as arrived first, so it does not blink.
-  useEffect(()=>{const vh=innerHeight;document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<vh*.92)el.classList.add('is-in');});document.documentElement.classList.add('sk-js');},[]);
-  // Tag the pieces that should arrive as you scroll (each card, row and photo in turn), before the reveal hook runs.
-  useEffect(()=>{if(typeof document==='undefined')return;
+  // One pass before the first paint after hydration: tag what should arrive on scroll, mark whatever is already on
+  // screen as arrived, then switch the entrance pre-states on. In this order nothing on screen ever blinks out.
+  useIsoLayout(()=>{
     const groups=['.sk-sec-head','.sk-res-grid>*','.sk-res-more','.sk-treatment-pair>*','.sk-prices>li','.sk-menu-icons>li','.sk-styles>li','.sk-meet-grid>*','.sk-facts>li','.sk-visit-grid>*','.sk-storefront','.sk-gal-grid>*','.sk-rev-head','.sk-faq>*','.sk-faq details','.sk-about-detail>*','.sk-artist-grid>*','.sk-booking>*'];
     groups.forEach(sel=>document.querySelectorAll(sel).forEach(el=>{if(el.closest('.sk-hero'))return;if(!el.classList.contains('reveal')){el.classList.add('reveal');const sib=[...el.parentElement.children].indexOf(el);el.style.setProperty('--i',Math.min(sib,8));}}));
+    const vh=innerHeight;document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<vh*.92)el.classList.add('is-in');});
+    document.documentElement.classList.add('sk-js');
   },[page]);
   useScrollReveal();
   useEffect(()=>{try{const stored=localStorage.getItem('ebrows-preview-language');if(stored==='vi')setLanguage('vi');}catch{}},[]);

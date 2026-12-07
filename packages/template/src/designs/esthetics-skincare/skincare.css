@@ -795,3 +795,61 @@ h1{overflow-wrap:normal;word-break:normal;hyphens:none}
 
 /* Both review links read and underline the same way */
 .sk-rev-actions .sk-text-link{border-bottom:0;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--color-gold-light);text-underline-offset:8px;background:none}
+
+/* Inner pages arrive in one calm move from the first paint (CSS only, so hydration cannot restart or blink it).
+ * Home already has its hero entrance. */
+@keyframes sk-page-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sk-site:not(.sk-page-home) main{animation:sk-page-in 700ms cubic-bezier(.2,.8,.2,1) both}
+@media(prefers-reduced-motion:reduce){.sk-site:not(.sk-page-home) main{animation:sk-fade-in 200ms linear both}}
+@keyframes sk-fade-in{from{opacity:0}to{opacity:1}}
+
+/* ---------- Booking: treatment picker ----------
+ * Her two menus as a segmented toggle, then the menu itself as rows (name, dotted leader, price), the way her
+ * printed brochure reads. A gold check fills in on the chosen row. */
+.sk-menu-toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:5px;margin-bottom:18px;border-radius:999px;background:var(--color-paper-2);box-shadow:inset 0 0 0 1px rgba(55,43,38,.1);isolation:isolate}
+.sk-menu-toggle button{position:relative;z-index:1;min-height:50px;padding:0 14px;border:0;border-radius:999px;background:none;font:500 16px/1.2 var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:var(--color-muted);cursor:pointer;transition:color 300ms var(--ease-ui)}
+.sk-menu-toggle button[aria-pressed=true]{color:var(--color-paper)}
+.sk-menu-toggle button:focus-visible{outline:3px solid var(--color-focus);outline-offset:2px}
+.sk-menu-toggle button:active{transform:scale(.98)}
+.sk-menu-toggle-pill{position:absolute;z-index:0;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:999px;background:var(--color-accent);box-shadow:0 8px 18px -10px rgba(55,43,38,.7);transform:translateX(calc(var(--k,0)*100%));transition:transform 420ms cubic-bezier(.3,1.2,.4,1)}
+.sk-picks{display:flex;flex-direction:column;border-top:1px solid var(--color-rule)}
+.sk-pick{position:relative;margin:0!important;font-weight:400!important;animation:sk-pick-in 420ms cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*35ms)}
+@keyframes sk-pick-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sk-pick input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.sk-pick-row{display:flex;align-items:center;gap:14px;min-height:62px;padding:10px 14px 10px 10px;border-bottom:1px solid var(--color-rule);border-radius:0;cursor:pointer;transition:background-color 220ms var(--ease-ui)}
+.sk-pick-check{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--color-gold);color:transparent;transform:scale(.92);transition:background-color 220ms var(--ease-ui),color 220ms,transform 320ms cubic-bezier(.3,1.4,.5,1)}
+.sk-pick-name{font-family:var(--font-display);font-size:19px;line-height:1.3;color:var(--color-ink)}
+.sk-pick-price{margin-left:auto;padding-left:16px;font-family:'Prata',var(--font-display);font-size:19px;white-space:nowrap;color:var(--color-ink)}
+.sk-pick-price small{font-family:var(--font-body);font-size:16px;color:var(--color-muted)}
+@media(hover:hover){.sk-pick:hover .sk-pick-row{background:rgba(201,160,82,.08)}}
+.sk-pick input:checked+.sk-pick-row{background:rgba(201,160,82,.14)}
+.sk-pick input:checked+.sk-pick-row .sk-pick-check{background:var(--color-gold-ink);color:var(--color-card);box-shadow:none;transform:scale(1)}
+.sk-pick input:focus-visible+.sk-pick-row{outline:3px solid var(--color-focus);outline-offset:-3px}
+.sk-pick input[aria-invalid=true]+.sk-pick-row .sk-pick-check{box-shadow:inset 0 0 0 1.5px var(--color-error)}
+.sk-booking-sum{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 16px;padding:16px 20px;border-radius:14px;background:var(--color-paper-2);color:var(--color-ink-2);animation:sk-pick-in 360ms cubic-bezier(.2,.8,.2,1) both}
+.sk-booking-sum span+span::before{content:'·';margin-right:14px;color:var(--color-gold-ink)}
+.sk-booking-sum b{margin-left:auto;font:400 20px/1 'Prata',var(--font-display);color:var(--color-ink)}
+@media(max-width:560px){.sk-menu-toggle button{font-size:16px;letter-spacing:.03em;padding:0 8px}.sk-pick-name,.sk-pick-price{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.sk-menu-toggle-pill{transition:none}.sk-pick,.sk-booking-sum{animation:none}}
+@media(max-width:560px){.sk-pick-row{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:14px;row-gap:2px}.sk-pick-check{grid-row:1/3}.sk-pick-price{margin:0;padding:0;font-size:17px;color:var(--color-ink-2)}.sk-booking-sum b{margin-left:0;flex-basis:100%}}
+
+/* Map: beside the card, not under it. Google's place box is cropped off the top (the attribution at the bottom
+ * stays whole), and the map fades in once it has loaded instead of popping in. A 3s fallback shows it regardless. */
+.sk-visit-grid{gap:24px;align-items:stretch}
+.sk-vcard{margin-left:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.sk-map{position:relative;min-height:480px;background:var(--color-paper-3) radial-gradient(circle at 50% 46%,rgba(184,137,46,.18),transparent 60%)}
+.sk-map iframe{position:absolute;left:0;right:0;bottom:0;top:-124px;width:100%;height:calc(100% + 124px);min-height:0;transition:opacity 600ms cubic-bezier(.2,.8,.2,1)}
+.sk-js .sk-map iframe:not(.is-loaded){opacity:0;animation:sk-map-show 0s 3s forwards}
+@keyframes sk-map-show{to{opacity:1}}
+@media(max-width:900px){.sk-vcard{margin:0}.sk-map{min-height:360px}}
+
+/* The sprig photos beside the map have tinted backgrounds; fade their edges so the section edge never cuts them. */
+.sk-visit::before,.sk-visit::after{-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent)}
+.sk-visit::after{bottom:24px!important;top:auto!important}
+
+/* Photos the reviewer attached, shown under their words. */
+.sk-rev-photos{display:flex;gap:8px;margin:-6px 0 22px}
+.sk-rev-photos img{height:150px;width:auto;max-width:100%;min-width:0;flex:0 1 auto;object-fit:cover;border-radius:12px;box-shadow:0 0 0 1px rgba(55,43,38,.08)}
+.sk-rev-photos-1 img{height:190px}
+@media(max-width:560px){.sk-rev-photos img{height:120px}.sk-rev-photos-1 img{height:160px}}
+.sk-rev-photos-1 img{width:100%;height:210px;object-position:center 40%}

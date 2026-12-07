@@ -10,7 +10,7 @@ try{
  await page.click('[role=switch]');await new Promise(r=>setTimeout(r,400));assert.equal(await page.$eval('html',e=>e.lang),'vi');await page.screenshot({path:'qa/home-vi-desktop.png',fullPage:true});
  await ready('/services/');assert.equal(await page.$eval('html',e=>e.lang),'vi');assert.equal(await page.$$eval('[data-service-id]',es=>es.length),15);await page.screenshot({path:'qa/services-vi-desktop.png',fullPage:true});
  assert.equal(await page.$$eval('#makeup [data-service-id]',es=>es.length),6);assert.equal(await page.$$eval('#skin [data-service-id]',es=>es.length),9);
- await ready('/book/?treatment=treatment-11');assert.equal(await page.$eval('#treatment',e=>e.value),'treatment-11');await page.type('#name','Preview Test');await page.type('#phone','7145550123');await page.click('[role=switch]');await new Promise(r=>setTimeout(r,400));assert.equal(await page.$eval('#name',e=>e.value),'Preview Test');
+ await ready('/book/?treatment=treatment-11');assert.equal(await page.$eval('input[name=treatment]:checked',e=>e.value),'treatment-11');await page.type('#name','Preview Test');await page.type('#phone','7145550123');await page.click('[role=switch]');await new Promise(r=>setTimeout(r,400));assert.equal(await page.$eval('#name',e=>e.value),'Preview Test');
  // Days are buttons for the next twelve open days; Sundays are never offered.
  assert.equal(await page.$$eval('.sk-days input',es=>es.length),12);assert.equal(await page.$$eval('.sk-days input',es=>es.some(e=>new Date(e.value+'T12:00:00Z').getUTCDay()===0)),false);
  await page.click('form button[type=submit]');assert.match(await page.$eval('#booking-error',e=>e.textContent),/choose a treatment and a day|chọn dịch vụ và ngày/i);
