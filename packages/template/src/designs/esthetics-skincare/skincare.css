@@ -201,3 +201,13 @@ html{scrollbar-color:var(--color-muted) var(--color-paper)}
 .sk-field-help{font-size:16px}
 @media(max-width:800px){.sk-treatment-caption p{font-size:18px}.sk-faq summary{font-size:19px}.sk-section-heading>.sk-text-link{font-size:17px}}
 @media(max-width:540px){.sk-header .sk-brand-caption{font-size:11px;max-width:110px;white-space:normal}.sk-menu-top{gap:8px}.sk-menu-top>div{gap:4px}.sk-menu-top .sk-brand>span{max-width:100px}.sk-menu-top .sk-brand-caption{max-width:100px}.sk-footer .sk-brand-caption{font-size:12px}.sk-service-card>p{font-size:20px}.sk-footer-bottom,.sk-credits{font-size:14px}}
+/* Traced business logo: brand colours on light surfaces, one cream colour over the hero photo. */
+.sk-brand>svg.sk-mark{width:52px;height:54px}.sk-mark-crescent{fill:var(--mark-crescent,currentColor)}.sk-mark-letters{fill:var(--mark-letters,currentColor)}.sk-header-hero .sk-brand:not(.sk-menu-top .sk-brand) .sk-mark path{fill:currentColor}
+@media(max-width:800px){.sk-brand>svg.sk-mark{width:40px;height:42px}}
+@media(max-width:540px){.sk-brand>svg.sk-mark{width:34px;height:36px}.sk-footer .sk-brand>svg.sk-mark{width:48px;height:50px}}
+/* Sections without a photo collapse to one text column. */
+.sk-artist-grid.sk-no-photo,.sk-about-detail.sk-no-photo{grid-template-columns:minmax(0,1fr)}.sk-artist-grid.sk-no-photo .sk-artist-copy{max-width:820px}.sk-about-detail.sk-no-photo>div{max-width:820px}
+.sk-not-found-links{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-lg);margin-top:var(--space-xl)}
+@media(min-width:801px){.sk-artist-grid.sk-no-photo .sk-artist-copy{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:var(--gap-columns);align-items:start}.sk-artist-grid.sk-no-photo .sk-artist-copy>h1{grid-column:1;grid-row:1}.sk-artist-grid.sk-no-photo .sk-artist-copy>.sk-artist-name{grid-column:1;grid-row:2;margin-top:var(--space-md)}.sk-artist-grid.sk-no-photo .sk-artist-copy>p:not(.sk-artist-name){grid-column:2;grid-row:1/span 2;margin-top:var(--space-sm)}.sk-artist-grid.sk-no-photo .sk-artist-links{grid-column:2;grid-row:3}
+.sk-about-detail.sk-no-photo>div{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:var(--gap-columns);align-items:start}.sk-about-detail.sk-no-photo>div>h2{grid-column:1;grid-row:1/span 5}.sk-about-detail.sk-no-photo>div>:not(h2){grid-column:2}.sk-about-detail.sk-no-photo>div>h2+p{margin-top:var(--space-sm)}}
+@media(min-width:801px){.sk-about-detail.sk-no-photo>div>.sk-text-link,.sk-artist-grid.sk-no-photo .sk-artist-links{justify-self:start}}
