@@ -585,7 +585,7 @@
       "moreDays": "Need a later day? Call the studio.",
       "callInstead": "Prefer to call?",
       "heroTitle": "Brows that look like your own.",
-      "heroLine": "Permanent makeup and advanced skincare in Westminster, CA. Truc Le has 20 years of experience with 3D hair-stroke brows, microblading, eyeliner, lip blush and facials, at Bolsa Mini Mall in Little Saigon.",
+      "heroLine": "3D hair-stroke brows, lip blush and facials, with 20 years of experience. Studio in Bolsa Mini Mall, Little Saigon.",
       "before": "Before",
       "after": "After",
       "heroPhotoAlt": "The same brows before and after a 3D brow treatment, shown as a slow wipe.",
@@ -641,8 +641,8 @@
         "oil": "Balances oil",
         "prevent": "Prevents breakouts"
       },
-      "heroTitleLead": "Brows that look like",
-      "heroTitleScript": "your own.",
+      "heroTitleLead": "Permanent makeup and skincare in Westminster",
+      "heroTitleScript": "",
       "bookAppointment": "Book an appointment",
       "orCall": "or call {phone}",
       "brandSubtitle": "Advanced Skincare",
@@ -830,7 +830,7 @@
       "moreDays": "Cần ngày xa hơn? Hãy gọi studio.",
       "callInstead": "Muốn gọi điện?",
       "heroTitle": "Chân mày tự nhiên như của chính bạn.",
-      "heroLine": "Phun xăm thẩm mỹ và chăm sóc da chuyên sâu tại Westminster, CA. Truc Le có 20 năm kinh nghiệm về điêu khắc chân mày sợi 3D, microblading, phun mí, phun môi và chăm sóc da mặt, tại Bolsa Mini Mall ở Little Saigon.",
+      "heroLine": "Chân mày sợi 3D, phun môi và chăm sóc da mặt, với 20 năm kinh nghiệm. Studio tại Bolsa Mini Mall, Little Saigon.",
       "before": "Trước",
       "after": "Sau",
       "heroPhotoAlt": "Cùng một đôi chân mày trước và sau khi điêu khắc 3D, chuyển cảnh chậm.",
@@ -886,8 +886,8 @@
         "oil": "Cân bằng dầu",
         "prevent": "Ngừa mụn"
       },
-      "heroTitleLead": "Chân mày tự nhiên như",
-      "heroTitleScript": "của chính bạn.",
+      "heroTitleLead": "Phun xăm thẩm mỹ và chăm sóc da tại Westminster",
+      "heroTitleScript": "",
       "bookAppointment": "Đặt lịch hẹn",
       "orCall": "hoặc gọi {phone}",
       "brandSubtitle": "Advanced Skincare",
@@ -1061,10 +1061,11 @@
     "checkedOn": "2026-12-07"
   },
   "heroBeforeAfter": {
-    "before": "/web/hero-brows-before.webp",
-    "after": "/web/hero-brows-after.webp",
-    "width": 888,
-    "height": 370
+    "before": "/web/hero-pair-before.webp",
+    "after": "/web/hero-pair-after.webp",
+    "width": 460,
+    "height": 475,
+    "source": "Yelp y083 (studio upload, stacked before/after), split and cropped to the same box; eyes level within ~5px."
   },
   "work": {
     "source": "Studio uploads on the Ebrows Artistry Yelp page (y068, y083, y076 stacked pairs; y142, y127 single results), collected 2026-12-07, plus the lip blush and acne pairs from the studio's Google posts. Captions name the service only.",

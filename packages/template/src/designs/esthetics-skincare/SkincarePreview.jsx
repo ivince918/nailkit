@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, Phone, Languages, ArrowRight, Pause, Play } from 'lucide-react';
+import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, Phone, Languages, ArrowRight, Instagram } from 'lucide-react';
 import { useScrollReveal } from '../../hooks/useScrollReveal.js';
 import { ICONS } from './icons.js';
 import { FACE, DIVIDER, ULINE } from './linework.js';
@@ -132,7 +132,7 @@ function Header({ c, t, language, onLanguage }) {
 function Hero({ c,t }) {
   const ba=c.heroBeforeAfter;
   return <section className="sk-hero"><img className="sk-hero-shadow" src={IMG('florals-shadow')} alt="" width="1600" height="900"/><div className="sk-container sk-hero-grid">
-    <div className="sk-hero-copy"><h1><span className="sk-h1-lead">{t.heroTitleLead}</span>{' '}<span className="sk-script">{t.heroTitleScript}</span></h1><p className="sk-lede">{t.heroLine}</p>
+    <div className="sk-hero-copy"><h1><span className="sk-h1-lead">{t.heroTitleLead}</span>{t.heroTitleScript&&<>{' '}<span className="sk-script">{t.heroTitleScript}</span></>}</h1><p className="sk-lede">{t.heroLine}</p>
       <div className="sk-cta-row"><Book c={c} label={t.bookAppointment}/><Link href={`tel:${c.phone}`}>{t.orCall.replace('{phone}',c.phoneDisplay)}</Link></div>
       <Rating c={c} t={t} href="#reviews"/></div>
     <figure className="sk-arch-wrap"><div className="sk-arch-stack"><div className="sk-arch"><div className="sk-ba-stage" role="img" aria-label={t.heroPhotoAlt}>
@@ -200,19 +200,30 @@ function ReviewCard({review:r,t,dup=false}) {
   return <li className={`sk-rev ${dup?'':'sk-client-review'}`}>
     <span role="img" aria-label={t.reviewRating.replace('{rating}',r.rating)}><Stars n={r.rating} size={20}/></span>
     <blockquote lang={r.originalLanguage}>{r.text}</blockquote>
-    <p className="sk-rev-by"><span className="sk-rev-name">{r.author}</span><span className="sk-rev-src"><GoogleG size={18}/>{t.googleReview}</span></p>
+    <p className="sk-rev-by"><span className="sk-rev-name">{r.author}</span><span className="sk-rev-src" role="img" aria-label={t.googleReview}><GoogleG size={22}/></span></p>
   </li>;
 }
 function Reviews({c,t}) {
-  const [held,setHeld]=useState(false);const [still,setStill]=useState(false);
+  const [held,setHeld]=useState(false);const [still,setStill]=useState(false);const strip=useRef(null);
   useEffect(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)setStill(true);},[]);
+  // The strip drifts on its own; hovering, focusing or touching it hands control to the visitor, who can scroll it
+  // freely (trackpad, wheel, swipe). It loops by wrapping one set's width.
+  useEffect(()=>{const el=strip.current;if(!el||still)return;let raf,last=performance.now(),pos=el.scrollLeft,paused=false,idle;
+    const stop=()=>{paused=true;clearTimeout(idle);};const go=()=>{clearTimeout(idle);idle=setTimeout(()=>{paused=false;pos=el.scrollLeft;last=performance.now();},1200);};
+    const wrap=()=>{const set=el.querySelector('.sk-rev-set');if(!set)return;const w=set.getBoundingClientRect().width+parseFloat(getComputedStyle(el.firstElementChild).columnGap||0);if(el.scrollLeft>=w)el.scrollLeft-=w;else if(el.scrollLeft<=0&&paused)el.scrollLeft+=w;};
+    const tick=t=>{const dt=Math.min(64,t-last);last=t;if(!paused&&!document.hidden){pos+=dt*0.035;el.scrollLeft=pos;wrap();pos=el.scrollLeft;}raf=requestAnimationFrame(tick);};
+    const onScroll=()=>{if(paused)wrap();};
+    el.addEventListener('pointerenter',stop);el.addEventListener('pointerleave',go);el.addEventListener('focusin',stop);el.addEventListener('focusout',go);el.addEventListener('touchstart',stop,{passive:true});el.addEventListener('touchend',go);el.addEventListener('scroll',onScroll,{passive:true});
+    raf=requestAnimationFrame(tick);
+    return()=>{cancelAnimationFrame(raf);clearTimeout(idle);el.removeEventListener('pointerenter',stop);el.removeEventListener('pointerleave',go);el.removeEventListener('focusin',stop);el.removeEventListener('focusout',go);el.removeEventListener('touchstart',stop);el.removeEventListener('touchend',go);el.removeEventListener('scroll',onScroll);};
+  },[still]);
   if(!c.reviews?.length)return null;
   return <section className="sk-reviews" id="reviews"><img className="sk-rev-crescent" src="/art/crescent.svg" alt="" width="520" height="537" loading="lazy"/>
-    <div className="sk-container"><div className="sk-rev-head reveal"><div><h2>{t.reviewsDescription}</h2><Rating c={c} t={t} size={22} href={c.googleReviewsUrl}/></div>
-      <div className="sk-rev-actions"><Link href={c.googleReviewsUrl} target="_blank" rel="noreferrer">{t.googleReviews}</Link><Link href={c.yelpUrl} target="_blank" rel="noreferrer">{t.yelpReviews}</Link>{!still&&<button type="button" className="sk-rev-pause" aria-pressed={held} aria-label={held?t.playReviews:t.pauseReviews} title={held?t.playReviews:t.pauseReviews} onClick={()=>setHeld(!held)}>{held?<Play size={16} aria-hidden="true"/>:<Pause size={16} aria-hidden="true"/>}</button>}</div></div></div>
-    <div className={`sk-marquee ${still?'is-still':''} ${held?'is-held':''}`} role="region" aria-label={t.reviewsTitle}><div className="sk-track">
+    <div className="sk-container"><div className="sk-rev-head reveal"><div><Strokes/><h2>{t.reviewsDescription}</h2><Rating c={c} t={t} size={22} href={c.googleReviewsUrl}/></div>
+      <div className="sk-rev-actions"><Link href={c.googleReviewsUrl} target="_blank" rel="noreferrer">{t.googleReviews}</Link><Link href={c.yelpUrl} target="_blank" rel="noreferrer">{t.yelpReviews}</Link></div></div></div>
+    <div ref={strip} className={`sk-marquee sk-marquee-js ${still?'is-still':''}`} role="region" aria-label={t.reviewsTitle} tabIndex={0}><div className="sk-track">
       <ul className="sk-rev-set">{c.reviews.map(r=><ReviewCard review={r} t={t} key={r.author}/>)}</ul>
-      {!still&&[1,2].map(n=><ul className="sk-rev-set" aria-hidden="true" key={n}>{c.reviews.map(r=><ReviewCard review={r} t={t} dup key={r.author}/>)}</ul>)}
+      {!still&&[1].map(n=><ul className="sk-rev-set" aria-hidden="true" key={n}>{c.reviews.map(r=><ReviewCard review={r} t={t} dup key={r.author}/>)}</ul>)}
     </div></div>
   </section>;
 }
@@ -224,7 +235,7 @@ function Meet({c,t}) {
       <div className="sk-seal" aria-hidden="true"><span className="sk-seal-n">{c.artist.yearsExperience}</span><span className="sk-seal-t">{t.sealYears}</span></div></div>
     <div className="sk-meet-copy reveal"><Strokes/><h2>{t.artistTitle}</h2><p className="sk-bio">{t.meetBio}</p>
       <ul className="sk-facts"><li><Ring name="hairstroke"/>{t.meetFactYears}</li><li><Ring name="certified"/>{t.meetFactLicensed}</li><li><Ring name="language"/><span lang="vi">{c.translations.vi.bandLanguage}</span></li></ul>
-      <div className="sk-sign-row"><span className="sk-script sk-sign" aria-hidden="true">{c.artist.name}</span><Link href={c.artist.instagram} target="_blank" rel="noreferrer">{t.instagram}<ArrowRight size={20} aria-hidden="true"/></Link></div></div>
+      <div className="sk-sign-row"><span className="sk-script sk-sign" aria-hidden="true">{c.artist.name}</span><a className="sk-ig" href={c.artist.instagram} target="_blank" rel="noreferrer" aria-label={`${t.instagram}: @trucle_3deyebrows`}><Instagram size={22} aria-hidden="true"/><span>@trucle_3deyebrows</span></a></div></div>
   </div></section>;
 }
 // Visit: B's map card with the details card overlapping it. On /contact/ this section carries the page's main heading.
@@ -246,7 +257,7 @@ function PhotoPlaceholder({c,photo,alt}) {
   return <div className="sk-photo-placeholder"><Photo c={c} src={photo.src} alt={alt||photo.alt} width={photo.width} height={photo.height}/></div>;
 }
 // Photo slots render only once a real photo is in the config; empty frames never ship.
-function Artist({c,t}) {const photo=c.artist.photo?.src;return <section className="sk-artist" id="artist"><div className={`sk-container sk-artist-grid ${photo?'':'sk-no-photo'}`}>{photo&&<div className="sk-artist-portrait reveal"><PhotoPlaceholder c={c} photo={c.artist.photo} alt={t.artistPhotoAlt}/></div>}<div className="sk-artist-copy reveal"><Strokes/><h1 className="sk-artist-heading">{t.artistTitle}</h1><p>{t.artistBio}</p><div className="sk-actions"><Book c={c} label={t.bookAppointment}/><Link href={c.artist.instagram} target="_blank" rel="noreferrer">{t.instagram}<ArrowRight size={20} aria-hidden="true"/></Link></div></div></div></section>;}
+function Artist({c,t}) {const photo=c.artist.photo?.src;return <section className="sk-artist" id="artist"><div className={`sk-container sk-artist-grid ${photo?'':'sk-no-photo'}`}>{photo&&<div className="sk-artist-portrait reveal"><PhotoPlaceholder c={c} photo={c.artist.photo} alt={t.artistPhotoAlt}/></div>}<div className="sk-artist-copy reveal"><Strokes/><h1 className="sk-artist-heading">{t.artistTitle}</h1><p>{t.artistBio}</p><div className="sk-actions"><Book c={c} label={t.bookAppointment}/><a className="sk-ig" href={c.artist.instagram} target="_blank" rel="noreferrer" aria-label={`${t.instagram}: @trucle_3deyebrows`}><Instagram size={22} aria-hidden="true"/><span>@trucle_3deyebrows</span></a></div></div></div></section>;}
 function About({c,t}) {const photo=c.aboutPhoto?.src;return <><Artist c={c} t={t}/><section className={`sk-about-detail sk-container ${photo?'':'sk-no-photo'}`}>{photo&&<PhotoPlaceholder c={c} photo={{...c.aboutPhoto,src:IMG('studio-front-desk')}}/>}<div><Strokes/><h2>{t.careTitle}</h2><p>{t.careDescription}</p><div className="sk-about-facts"><div><MapPin size={24} aria-hidden="true"/><div><strong>{c.locatedIn}</strong><address>{c.streetAddress}, {c.city}</address></div></div><div><Clock3 size={24} aria-hidden="true"/><div><strong>{t.hours}</strong><p>{t.sunday}</p></div></div></div><Link href="/services/">{t.treatmentPrices}<ArrowRight size={20} aria-hidden="true"/></Link></div></section><Reviews c={c} t={t}/><Appointment c={c} t={t}/></>;}
 function Appointment({c,t}) {return <section className="sk-appointment"><div className="sk-container sk-appointment-grid"><div className="reveal"><Strokes/><h2>{t.appointmentTitle}</h2><p>{t.appointmentDesc}</p><Book c={c} label={t.request}/></div><ol>{[1,2,3].map(n=><li key={n} className="reveal" style={{'--i':n-1}}><span aria-hidden="true">{n}</span><div><h3>{t[`step${n}`]}</h3><p>{t[`step${n}desc`]}</p></div></li>)}</ol></div></section>;}
 function FAQ({c,t}) {return <section className="sk-faq sk-container"><div className="reveal"><Strokes/><h2>{t.faqTitle}</h2><Link href={`tel:${c.phone}`}>{t.call} {c.phoneDisplay}</Link></div><div>{t.faqs.map((f,i)=><details key={i}><summary>{f.question}<Plus size={22} aria-hidden="true"/></summary><p>{f.answer}</p></details>)}</div></section>;}
@@ -304,6 +315,11 @@ export default function SkincarePreview({config:c,page='home'}) {
   // Entrance pre-states are switched on from here, so nothing is ever hidden if JavaScript fails. What is already on
   // screen is marked as arrived first, so it does not blink.
   useEffect(()=>{const vh=innerHeight;document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<vh*.92)el.classList.add('is-in');});document.documentElement.classList.add('sk-js');},[]);
+  // Tag the pieces that should arrive as you scroll (each card, row and photo in turn), before the reveal hook runs.
+  useEffect(()=>{if(typeof document==='undefined')return;
+    const groups=['.sk-sec-head','.sk-res-grid>*','.sk-res-more','.sk-treatment-pair>*','.sk-prices>li','.sk-menu-icons>li','.sk-styles>li','.sk-meet-grid>*','.sk-facts>li','.sk-visit-grid>*','.sk-storefront','.sk-gal-grid>*','.sk-rev-head','.sk-faq>*','.sk-faq details','.sk-about-detail>*','.sk-artist-grid>*','.sk-booking>*'];
+    groups.forEach(sel=>document.querySelectorAll(sel).forEach(el=>{if(el.closest('.sk-hero'))return;if(!el.classList.contains('reveal')){el.classList.add('reveal');const sib=[...el.parentElement.children].indexOf(el);el.style.setProperty('--i',Math.min(sib,8));}}));
+  },[page]);
   useScrollReveal();
   useEffect(()=>{try{const stored=localStorage.getItem('ebrows-preview-language');if(stored==='vi')setLanguage('vi');}catch{}},[]);
   useEffect(()=>{document.documentElement.lang=language;document.title=c.seo?.[page]?.title||c.shortName;try{localStorage.setItem('ebrows-preview-language',language);}catch{}},[language,page,t,c]);

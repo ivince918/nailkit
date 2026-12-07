@@ -292,7 +292,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .sk-rev-actions{display:flex;flex-wrap:wrap;gap:8px 32px}
 .sk-rev-actions .sk-text-link{text-decoration-color:var(--color-gold-light)}
 .sk-marquee{position:relative;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.sk-js .sk-marquee:not(.is-still){overflow:hidden}
+.sk-js .sk-marquee:not(.is-still):not(.sk-marquee-js){overflow:hidden}
 .sk-track{display:flex;width:max-content}
 .sk-js .sk-marquee:not(.is-still) .sk-track{animation:sk-drift 96s linear infinite}
 .sk-marquee:hover .sk-track,.sk-marquee:focus-within .sk-track,.sk-marquee.is-held .sk-track{animation-play-state:paused!important}
@@ -748,3 +748,34 @@ h1{overflow-wrap:normal;word-break:normal;hyphens:none}
 .sk-rev-head .sk-stars-part .sk-stars-bg .sk-stars{color:rgba(214,176,98,.25)}
 /* Nav links centred on the page: equal side columns around the link group */
 @media(min-width:1201px){.sk-header{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.sk-header>.sk-brand{justify-self:start}.sk-header-actions{justify-self:end}}
+
+/* Plain hero statement, no script word (Brian, 2026-12-07) */
+.sk-hero h1{font-size:clamp(36px,4vw,58px);line-height:1.08;max-width:12em}
+:lang(vi) .sk-hero h1{font-size:clamp(32px,3.6vw,50px)}
+
+/* Hero pair is now a near-square crop (Yelp y083), so centre it */
+.sk-ba-stage img{object-position:50% 50%}
+
+/* Reviews strip: drifts by itself, the visitor can take over and scroll it */
+.sk-marquee-js{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.sk-marquee-js::-webkit-scrollbar{display:none}
+.sk-marquee-js .sk-track{animation:none!important;width:max-content}
+.sk-marquee-js:focus-visible{outline:2px solid var(--color-gold-light);outline-offset:4px}
+/* Instagram handle with the glyph */
+.sk-ig{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:600;color:var(--color-ink);text-decoration:underline;text-decoration-color:var(--color-gold);text-underline-offset:6px}
+.sk-ig svg{color:var(--color-gold-ink)}
+/* Inner pages: less air above the title, titles on one line where they fit */
+.sk-treatments-full,.sk-gallery-page{padding-top:calc(var(--header-h) + 8px)}
+.sk-page-contact .sk-visit{padding-top:calc(var(--header-h) + 8px)}
+.sk-sec-head{max-width:none}
+.sk-visit h1,.sk-visit h2{white-space:nowrap}
+@media(max-width:540px){.sk-visit h1,.sk-visit h2{white-space:normal}}
+.sk-page-contact .sk-visit h1{font-size:clamp(30px,4.2vw,52px)}
+
+/* Scroll entrances, stronger but calm: rise 28px, settle without bounce, children arrive in turn; photos settle from a slight zoom */
+.sk-js .reveal{opacity:0;transform:translateY(28px);transition:opacity 900ms cubic-bezier(.2,.8,.2,1),transform 900ms cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+.sk-js .reveal.is-in{opacity:1;transform:none}
+.sk-js .reveal img{transform:scale(1.04);transition:transform 1400ms cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+.sk-js .reveal.is-in img{transform:none}
+.sk-js .sk-prices>li.reveal{transform:translateY(12px);transition-duration:600ms;transition-delay:calc(var(--i,0)*45ms)}
+@media(prefers-reduced-motion:reduce){.sk-js .reveal,.sk-js .reveal img{transform:none!important;transition:opacity 200ms linear!important;transition-delay:0ms!important}}
