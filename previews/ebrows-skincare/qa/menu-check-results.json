@@ -8,8 +8,8 @@
     "same-page Visit navigation closes menu",
     "reduced-motion disables slide",
     "single treatment frame with equal image heights",
-    "larger step headings and body text",
-    "larger appointment buttons",
+    "step headings 28px and body 18px",
+    "56px appointment buttons",
     "desktop header does not overlap"
   ],
   "errors": []
