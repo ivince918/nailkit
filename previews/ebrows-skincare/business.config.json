@@ -353,17 +353,50 @@
   },
   "treatmentGallery": {
     "title": "A closer look.",
-    "source": "Owner and client photos on the Ebrows Artistry Google Business Profile, collected 2026-12-06 from Brian's signed-in session (gbp-signed-in g30, g31, g03).",
+    "source": "Owner and client photos on the Ebrows Artistry Google Business Profile, collected 2026-12-06 from Brian's signed-in session (gbp-signed-in g30, g31, g03). 2026-12-06: g04, g13, g22, g36 cropped from the studio's promotional posts (Brian's call to use them); captions describe the treatment and do not claim the faces are clients.",
     "items": [
       {
         "id": "brows-before-after",
-        "labelKey": "galleryBeforeAfter",
+        "labelKey": "galleryBrowsBA",
         "tone": "clay",
         "photo": {
           "src": "/client-photos/brows-before-after.jpg",
-          "alt": "A client's brows before and after treatment at Ebrows Artistry",
+          "alt": "Brows before and after permanent makeup",
           "width": 1400,
           "height": 1400
+        }
+      },
+      {
+        "id": "lip-blush",
+        "labelKey": "galleryLipBlush",
+        "tone": "sand",
+        "photo": {
+          "src": "/client-photos/lip-blush.jpg",
+          "alt": "Lips before and after lip blush",
+          "width": 962,
+          "height": 444
+        }
+      },
+      {
+        "id": "brows-before-after-2",
+        "labelKey": "galleryBrowsBA",
+        "tone": "clay",
+        "photo": {
+          "src": "/client-photos/brows-before-after-2.jpg",
+          "alt": "Sparse brows before and full, shaped brows after",
+          "width": 1076,
+          "height": 818
+        }
+      },
+      {
+        "id": "acne-treatment",
+        "labelKey": "galleryAcne",
+        "tone": "sage",
+        "photo": {
+          "src": "/client-photos/acne-treatment.jpg",
+          "alt": "Skin with breakouts before and clearer skin after acne treatment",
+          "width": 1026,
+          "height": 703
         }
       },
       {
@@ -372,9 +405,20 @@
         "tone": "sage",
         "photo": {
           "src": "/client-photos/brows-shading-1.jpg",
-          "alt": "Close-up of powder-shaded brows by Truc Le",
+          "alt": "Close-up of powder-shaded brows",
           "width": 740,
           "height": 740
+        }
+      },
+      {
+        "id": "brows-enhancement",
+        "labelKey": "galleryBrowEnhance",
+        "tone": "sand",
+        "photo": {
+          "src": "/client-photos/brows-enhancement.jpg",
+          "alt": "Brows before and after brow enhancement",
+          "width": 924,
+          "height": 552
         }
       }
     ]
@@ -449,7 +493,7 @@
       "choose": "Choose treatment",
       "priceNote": "Prices marked “From” vary by treatment. Call to discuss your options.",
       "galleryTitle": "A closer look.",
-      "galleryDesc": "Brow work from the studio, as posted on its Google listing.",
+      "galleryDesc": "Before-and-after photos from Ebrows Artistry’s own posts.",
       "bookTitle": "Let’s plan your visit.",
       "previewNotice": "Online requests open soon. Until then, call the studio to book your appointment.",
       "treatmentLabel": "Your treatment",
@@ -465,7 +509,7 @@
       "requiredError": "Please complete your treatment, preferred day, name and phone number.",
       "emailError": "Enter a valid email address or leave this field empty.",
       "footerLine": "Brows, permanent makeup and skincare in Westminster, California.",
-      "photoDisclaimer": "Photos on the home page are illustrative. Gallery and studio photos are from Ebrows Artistry.",
+      "photoDisclaimer": "Home page photos are illustrative. Gallery and studio photos come from Ebrows Artistry’s own posts.",
       "photoCredits": "Photography credits",
       "privacy": "Privacy",
       "privacyText": "The appointment form does not send your details yet. What you enter stays in this browser tab and clears when you reload. Your language choice is saved on this device. External links follow their own privacy policies. The embedded map connects to Google when it loads and follows Google’s privacy policy.",
@@ -521,7 +565,11 @@
       "notFoundTitle": "This page doesn’t exist.",
       "notFoundText": "The link may be old or mistyped. The treatments and prices are one click away.",
       "galleryBeforeAfter": "Before and after",
-      "galleryShading": "Powder-shaded brows"
+      "galleryShading": "Powder-shaded brows",
+      "galleryBrowsBA": "Brows: before and after",
+      "galleryLipBlush": "Lip blush: before and after",
+      "galleryAcne": "Acne treatment: before and after",
+      "galleryBrowEnhance": "Brow enhancement: before and after"
     },
     "vi": {
       "home": "Trang chủ",
@@ -572,7 +620,7 @@
       "choose": "Chọn dịch vụ",
       "priceNote": "Giá ghi “Từ” có thể thay đổi theo dịch vụ. Vui lòng gọi để trao đổi thêm.",
       "galleryTitle": "Cận cảnh vẻ đẹp.",
-      "galleryDesc": "Tác phẩm chân mày của studio, được đăng trên trang Google.",
+      "galleryDesc": "Ảnh trước và sau từ các bài đăng của Ebrows Artistry.",
       "bookTitle": "Cùng lên lịch ghé thăm.",
       "previewNotice": "Đặt lịch trực tuyến sắp ra mắt. Trong lúc chờ, vui lòng gọi studio để đặt lịch hẹn.",
       "treatmentLabel": "Dịch vụ của bạn",
@@ -588,7 +636,7 @@
       "requiredError": "Vui lòng chọn dịch vụ, ngày mong muốn, nhập họ tên và số điện thoại.",
       "emailError": "Nhập địa chỉ email hợp lệ hoặc để trống ô này.",
       "footerLine": "Chân mày, phun xăm thẩm mỹ và chăm sóc da tại Westminster, California.",
-      "photoDisclaimer": "Ảnh trên trang chủ chỉ mang tính minh họa. Ảnh thư viện và studio là của Ebrows Artistry.",
+      "photoDisclaimer": "Ảnh trên trang chủ chỉ mang tính minh họa. Ảnh thư viện và studio lấy từ các bài đăng của Ebrows Artistry.",
       "photoCredits": "Nguồn ảnh",
       "privacy": "Quyền riêng tư",
       "privacyText": "Biểu mẫu lịch hẹn hiện chưa gửi thông tin của bạn. Những gì bạn nhập chỉ nằm trong thẻ trình duyệt này và sẽ bị xóa khi tải lại trang. Lựa chọn ngôn ngữ được lưu trên thiết bị này. Các liên kết bên ngoài có chính sách riêng tư riêng. Bản đồ nhúng kết nối với Google khi tải và tuân theo chính sách quyền riêng tư của Google.",
@@ -644,7 +692,11 @@
       "notFoundTitle": "Trang này không tồn tại.",
       "notFoundText": "Đường dẫn có thể đã cũ hoặc bị gõ sai. Bạn có thể xem dịch vụ và bảng giá ngay bên dưới.",
       "galleryBeforeAfter": "Trước và sau",
-      "galleryShading": "Chân mày phun bột"
+      "galleryShading": "Chân mày phun bột",
+      "galleryBrowsBA": "Chân mày: trước và sau",
+      "galleryLipBlush": "Phun môi: trước và sau",
+      "galleryAcne": "Trị mụn: trước và sau",
+      "galleryBrowEnhance": "Làm đẹp chân mày: trước và sau"
     }
   },
   "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.588036066535!2d-117.9614881!3d33.7454674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd27b7a2ab6975%3A0x3e31a657816fef24!2s9613%20Bolsa%20Ave%2C%20Westminster%2C%20CA%2092683!5e0!3m2!1sen!2sus!4v1796461469519!5m2!1sen!2sus",
