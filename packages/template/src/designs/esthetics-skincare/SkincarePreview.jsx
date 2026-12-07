@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown } from 'lucide-react';
+import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react';
 import { useScrollReveal } from '../../hooks/useScrollReveal.js';
 import './skincare.css';
 
@@ -91,7 +91,7 @@ function PhotoPlaceholder({photo}) {
   return <div className="sk-photo-placeholder"><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async"/></div>;
 }
 // Photo slots render only once a real photo is in the config; empty frames never ship.
-function Artist({c,t}) {const photo=c.artist.photo?.src;return <section className="sk-artist" id="artist"><div className={`sk-container sk-artist-grid ${photo?'':'sk-no-photo'}`}>{photo&&<div className="sk-artist-portrait reveal"><PhotoPlaceholder photo={c.artist.photo}/></div>}<div className="sk-artist-copy reveal"><h1 className="sk-artist-heading">{t.artistTitle}</h1><p className="sk-artist-name">{c.artist.name}</p><p>{t.artistBio}</p><div className="sk-actions"><Link href={`tel:${c.phone}`}>{t.call} {c.phoneDisplay}</Link><Link href={c.artist.instagram} outline target="_blank" rel="noreferrer">{t.instagram}</Link></div></div></div></section>;}
+function Artist({c,t}) {const photo=c.artist.photo?.src;return <section className="sk-artist" id="artist"><div className={`sk-container sk-artist-grid ${photo?'':'sk-no-photo'}`}>{photo&&<div className="sk-artist-portrait reveal"><PhotoPlaceholder photo={c.artist.photo}/></div>}<div className="sk-artist-copy reveal"><h1 className="sk-artist-heading">{t.artistTitle}</h1><p>{t.artistBio}</p><div className="sk-actions"><Link href={`tel:${c.phone}`}>{t.call} {c.phoneDisplay}</Link><Link href={c.artist.instagram} outline target="_blank" rel="noreferrer">{t.instagram}</Link></div></div></div></section>;}
 // On /contact/ the studio section is the page's main heading.
 function Visit({c,t,language,main=false}) {const Heading=main?'h1':'h2';return <section className="sk-visit" id="visit"><div className="sk-container sk-visit-grid"><div className="sk-map-frame"><iframe src={`${c.mapEmbedUrl}&hl=${language||'en'}`} width="600" height="450" title={t.mapTitle} allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin"/><a href={c.mapUrl} target="_blank" rel="noreferrer">{t.mapHelp}</a></div><div className="sk-visit-copy reveal"><Heading>{t.studioTitle}</Heading><p>{t.studioDescription}</p><address>{c.streetAddress}<br/>{c.city}, {c.region} {c.postalCode}</address><p>{t.hours}<br/>{t.sunday}</p><div className="sk-actions"><Link href={c.mapUrl} target="_blank" rel="noreferrer">{t.directions}</Link><Link href={`tel:${c.phone}`} outline>{t.call} {c.phoneDisplay}</Link></div></div></div></section>;}
 function ReviewCard({review:r,t}) {
@@ -103,7 +103,18 @@ function ReviewCard({review:r,t}) {
     <figcaption><strong>{r.author}</strong><a href={r.sourceUrl} target="_blank" rel="noreferrer" aria-label={`${t.googleReviews}: ${r.author}`}>Google</a></figcaption>
   </figure>;
 }
-function Reviews({c,t}) {if(!c.reviews?.length)return null;return <section className="sk-reviews" id="reviews"><div className="sk-container"><SectionHeading title={t.reviewsTitle} desc={t.reviewsDescription}><Link href={c.googleReviewsUrl} quiet target="_blank" rel="noreferrer">{t.googleReviews}</Link></SectionHeading><div className="sk-review-grid">{c.reviews.map(r=><ReviewCard review={r} t={t} key={r.author}/>)}</div></div></section>;}
+// Reviews as a one-row carousel: three cards on desktop, one and a bit on phones. Native scroll with snap;
+// the arrow buttons move one card and disable at either end.
+function Reviews({c,t}) {
+  const track=useRef(null);const [edge,setEdge]=useState({start:true,end:false});
+  useEffect(()=>{const el=track.current;if(!el)return;const sync=()=>setEdge({start:el.scrollLeft<4,end:el.scrollLeft+el.clientWidth>=el.scrollWidth-4});sync();el.addEventListener('scroll',sync,{passive:true});window.addEventListener('resize',sync);return()=>{el.removeEventListener('scroll',sync);window.removeEventListener('resize',sync);};},[]);
+  if(!c.reviews?.length)return null;
+  const move=dir=>{const el=track.current;const card=el.querySelector('.sk-client-review');const step=card?card.getBoundingClientRect().width+parseFloat(getComputedStyle(el).columnGap||0):el.clientWidth;el.scrollBy({left:dir*step,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});};
+  return <section className="sk-reviews" id="reviews"><div className="sk-container">
+    <SectionHeading title={t.reviewsTitle} desc={t.reviewsDescription}><div className="sk-carousel-nav"><Link href={c.googleReviewsUrl} quiet target="_blank" rel="noreferrer">{t.googleReviews}</Link><button type="button" onClick={()=>move(-1)} disabled={edge.start} aria-label={t.prevReview}><ChevronLeft size={24}/></button><button type="button" onClick={()=>move(1)} disabled={edge.end} aria-label={t.nextReview}><ChevronRight size={24}/></button></div></SectionHeading>
+    <div className="sk-review-track" ref={track} tabIndex="0" role="region" aria-label={t.reviewsTitle}>{c.reviews.map(r=><ReviewCard review={r} t={t} key={r.author}/>)}</div>
+  </div></section>;
+}
 
 function About({c,t}) {const photo=c.aboutPhoto?.src;return <><Artist c={c} t={t}/><section className={`sk-about-detail sk-container ${photo?'':'sk-no-photo'}`}>{photo&&<PhotoPlaceholder photo={c.aboutPhoto}/>}<div><h2>{t.careTitle}</h2><p>{t.careDescription}</p><p>{t.careAppointment}</p><div className="sk-about-facts"><div><MapPin size={24} aria-hidden="true"/><div><strong>{c.locatedIn}</strong><address>{c.streetAddress}, {c.city}</address></div></div><div><Clock3 size={24} aria-hidden="true"/><div><strong>{t.hours}</strong><p>{t.sunday}</p></div></div></div><Link href="/services/" quiet>{t.treatmentPrices}</Link></div></section><Reviews c={c} t={t}/><Appointment t={t}/></>;}
 function Appointment({t}) {return <section className="sk-appointment"><div className="sk-container sk-appointment-grid"><div className="reveal"><h2>{t.appointmentTitle}</h2><p>{t.appointmentDesc}</p><Link href="/book/">{t.request}</Link></div><ol>{[1,2,3].map(n=><li key={n} className="reveal"><span aria-hidden="true">{n}</span><div><h3>{t[`step${n}`]}</h3><p>{t[`step${n}desc`]}</p></div></li>)}</ol></div></section>;}
