@@ -130,19 +130,19 @@ function Header({ c, t, language, onLanguage }) {
   </header>;
 }
 
-// Hero: direction C's layout. The right side is A's proof (the real before/after that wipes on its own and a
-// second real photo overlapping) set inside C's doorway arch. With reduced motion the wipe rests half and half.
+// Hero: direction C's layout. The right side is A's proof (the real before/after that wipes on its own) set
+// inside C's doorway arch. With reduced motion the wipe rests half and half.
 function Hero({ c,t }) {
   const ba=c.heroBeforeAfter;
   return <section className="sk-hero"><img className="sk-hero-shadow" src={IMG('florals-shadow')} alt="" width="1600" height="900"/><div className="sk-container sk-hero-grid">
     <div className="sk-hero-copy"><h1><span className="sk-h1-lead">{t.heroTitleLead}</span>{t.heroTitleScript&&<>{' '}<span className="sk-script">{t.heroTitleScript}</span></>}</h1><p className="sk-lede">{t.heroLine}</p>
-      <div className="sk-cta-row"><Book c={c} label={t.bookAppointment}/><Link href={`tel:${c.phone}`}>{t.orCall.replace('{phone}',c.phoneDisplay)}</Link></div>
+      <div className="sk-cta-row"><Book c={c} label={t.bookAppointment}/></div>
       <Rating c={c} t={t} href="#reviews"/></div>
     <figure className="sk-arch-wrap"><div className="sk-arch-stack"><div className="sk-arch"><div className="sk-ba-stage" role="img" aria-label={t.heroPhotoAlt}>
       <img className="sk-ba-after" src={ba.after} alt="" width={ba.width} height={ba.height} fetchpriority="high"/><span className="sk-tab sk-tab-r sk-tab-gold" aria-hidden="true">{t.after}</span>
       <div className="sk-ba-before" aria-hidden="true"><img src={ba.before} alt="" width={ba.width} height={ba.height}/><span className="sk-tab sk-tab-l">{t.before}</span></div>
       <span className="sk-ba-line" aria-hidden="true"/>
-    </div></div><Photo c={c} className="sk-hero-tile" src={IMG('brows-shading-1')} alt={t.galleryShading} width="740" height="740" eager/></div></figure>
+    </div></div></div></figure>
   </div><div className="sk-container sk-hero-bar"><ContactBar c={c} t={t}/></div></section>;
 }
 // C's espresso bar, reduced to where, when and the language spoken. The phone number lives in the header and the hero.
