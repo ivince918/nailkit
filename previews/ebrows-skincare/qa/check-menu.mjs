@@ -17,7 +17,7 @@ for(const width of [320,375,1123]){
 await page.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);await ready();await page.click('.sk-menu-button');assert.equal(await page.$eval('dialog',e=>getComputedStyle(e).animationName),'none');await page.keyboard.press('Escape');assert.equal(await page.$eval('dialog',e=>e.open),false);
 await page.setViewport({width:1440,height:900});await ready();
 const cards=await page.$$eval('.sk-treatment-image',es=>es.map(e=>({height:e.getBoundingClientRect().height,border:getComputedStyle(e).borderWidth})));assert.equal(cards[0].height,cards[1].height);assert.equal(cards[0].border,'0px');
-assert.ok(await page.$eval('.sk-hero .sk-button',e=>e.getBoundingClientRect().height>=56));
+assert.ok(await page.$eval('.sk-hero .sk-book',e=>e.getBoundingClientRect().height>=56));
 await page.$eval('.sk-treatments',e=>e.scrollIntoView({behavior:'instant'}));await sleep(200);await page.screenshot({path:'qa/clean-treatment-frames.png'});
 const header=await page.evaluate(()=>{const nav=document.querySelector('.sk-desktop-nav').getBoundingClientRect(),brand=document.querySelector('.sk-header>.sk-brand').getBoundingClientRect(),actions=document.querySelector('.sk-header-actions').getBoundingClientRect();return nav.right<=brand.left&&brand.right<=actions.left;});assert.ok(header);
 await ready('/about/');assert.ok(await page.$eval('.sk-appointment h3',e=>parseFloat(getComputedStyle(e).fontSize)>=28));assert.ok(await page.$eval('.sk-appointment li p',e=>parseFloat(getComputedStyle(e).fontSize)>=18));await page.$eval('.sk-appointment',e=>e.scrollIntoView({behavior:'instant'}));await sleep(200);await page.screenshot({path:'qa/larger-appointment-steps.png'});

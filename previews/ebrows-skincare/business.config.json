@@ -323,7 +323,8 @@
   },
   "appearance": {
     "direction": "calm-luminous",
-    "typography": "editorial-spa"
+    "typography": "editorial-spa",
+    "bookHover": "sweep"
   },
   "appointmentFaqs": [
     {
@@ -349,7 +350,12 @@
     "bio": "Ebrows Artistry is Truc Le’s studio on Bolsa Avenue. With 20 years of experience, Truc specializes in 3D hair-stroke brows, alongside eyeliner, lip color and advanced skincare. Call to talk through the shape and color that suit you.",
     "instagram": "https://www.instagram.com/trucle_3deyebrows/",
     "source": "Public Instagram bio @trucle_3deyebrows (\"20 years experience\"), checked 2026-11-30. Confirm with the studio before launch.",
-    "photo": null
+    "photo": {
+      "src": "/web/studio-treatment.webp",
+      "width": 750,
+      "height": 1000,
+      "source": "Yelp y18, studio upload: a treatment in progress."
+    }
   },
   "treatmentGallery": {
     "title": "A closer look.",
@@ -441,7 +447,8 @@
       "crescentColor": "#B8892E",
       "lettersColor": "#1F3A6B",
       "source": "Traced from the TL crescent logo on ebrowsusa.com (wp-content/uploads/2022/03/Trucle-Logo.png), 2026-12-06."
-    }
+    },
+    "subtitle": "Advanced Skincare"
   },
   "translations": {
     "en": {
@@ -552,7 +559,7 @@
       "helpTitle": "Not sure what to book?",
       "requestShort": "Request",
       "reviewsTitle": "Client reviews",
-      "reviewsDescription": "Rated 5.0 from 13 reviews on Google.",
+      "reviewsDescription": "5.0 stars on Google",
       "reviewRead": "View on Google Maps",
       "googleReviews": "View on Google Maps",
       "mapTitle": "Google Map: 9613 Bolsa Avenue, Westminster",
@@ -571,14 +578,14 @@
       "beforeAfterTitle": "Before and after",
       "beforeAfterDesc": "These photos of brows, lips and skin come from the studio’s own posts.",
       "seeGallery": "See the full gallery",
-      "ratingLine": "5.0 from 13 Google reviews",
+      "ratingLine": "5.0 on Google",
       "stepTreatment": "Choose a treatment",
       "stepDay": "Pick a preferred day",
       "stepDetails": "Your details",
       "moreDays": "Need a later day? Call the studio.",
       "callInstead": "Prefer to call?",
       "heroTitle": "Brows that look like your own.",
-      "heroLine": "Permanent makeup and advanced skincare by Truc Le, a licensed artist and esthetician with 20 years of experience.",
+      "heroLine": "Permanent makeup and advanced skincare in Westminster, CA. Truc Le has 20 years of experience with 3D hair-stroke brows, microblading, eyeliner, lip blush and facials, at Bolsa Mini Mall in Little Saigon.",
       "before": "Before",
       "after": "After",
       "heroPhotoAlt": "The same brows before and after a 3D brow treatment, shown as a slow wipe.",
@@ -606,10 +613,6 @@
         "powder": {
           "name": "Powder shading",
           "desc": "Tiny dots of color build a soft, filled-in brow that looks like brow powder."
-        },
-        "combo": {
-          "name": "Combination",
-          "desc": "Hair strokes at the front of the brow blend into soft shading toward the tail."
         }
       },
       "lipsTitle": "Lip liner or full lip",
@@ -637,7 +640,50 @@
         "texture": "Smoother texture",
         "oil": "Balances oil",
         "prevent": "Prevents breakouts"
-      }
+      },
+      "heroTitleLead": "Brows that look like",
+      "heroTitleScript": "your own.",
+      "bookAppointment": "Book an appointment",
+      "orCall": "or call {phone}",
+      "brandSubtitle": "Advanced Skincare",
+      "workTitle": "Our work",
+      "work": {
+        "brows": "Brows",
+        "lipBlush": "Lip blush",
+        "acne": "Acne treatment",
+        "lips": "Lips"
+      },
+      "googleReview": "Google review",
+      "meetFactYears": "20 years of permanent makeup and skincare",
+      "meetFactLicensed": "Licensed permanent makeup artist and esthetician",
+      "sealYears": "Years",
+      "studioCaption": "At the studio.",
+      "meetPhotoAlt": "A member of the studio in a white coat, in a treatment room",
+      "artistPhotoAlt": "A facial treatment in progress at the studio",
+      "labelAddress": "Address",
+      "labelHours": "Hours",
+      "labelPhone": "Phone",
+      "faceTitle": "What brings you in?",
+      "faceIntro": "Choose brows, eyes, lips or skin to see each treatment and its price.",
+      "zones": {
+        "brows": {
+          "name": "Brows",
+          "lead": "Each brow is shaped to your face first, then drawn in stroke by stroke."
+        },
+        "eyes": {
+          "name": "Eyes",
+          "lead": "Permanent eyeliner sits along the upper lash line, so it stays put through the day."
+        },
+        "lips": {
+          "name": "Lips",
+          "lead": "Choose a defined edge on its own, or a soft wash of color."
+        },
+        "skin": {
+          "name": "Skin",
+          "lead": "The skincare menu runs from a classic facial to microneedling. Call if you are unsure which one suits your skin."
+        }
+      },
+      "benefitsLabel": "What to expect"
     },
     "vi": {
       "home": "Trang chủ",
@@ -747,7 +793,7 @@
       "helpTitle": "Chưa biết nên chọn dịch vụ nào?",
       "requestShort": "Yêu cầu",
       "reviewsTitle": "Đánh giá của khách hàng",
-      "reviewsDescription": "Được chấm 5.0 sao từ 13 đánh giá trên Google.",
+      "reviewsDescription": "5.0 sao trên Google",
       "reviewRead": "Xem trên Google Maps",
       "googleReviews": "Xem trên Google Maps",
       "mapTitle": "Bản đồ Google: 9613 Bolsa Avenue, Westminster",
@@ -766,14 +812,14 @@
       "beforeAfterTitle": "Trước và sau",
       "beforeAfterDesc": "Những hình ảnh chân mày, môi và làn da này được lấy từ các bài đăng của studio.",
       "seeGallery": "Xem toàn bộ thư viện",
-      "ratingLine": "5.0 từ 13 đánh giá Google",
+      "ratingLine": "5.0 trên Google",
       "stepTreatment": "Chọn dịch vụ",
       "stepDay": "Chọn ngày mong muốn",
       "stepDetails": "Thông tin của bạn",
       "moreDays": "Cần ngày xa hơn? Hãy gọi studio.",
       "callInstead": "Muốn gọi điện?",
       "heroTitle": "Chân mày tự nhiên như của chính bạn.",
-      "heroLine": "Phun xăm thẩm mỹ và chăm sóc da chuyên sâu cùng Truc Le, chuyên viên có giấy phép hành nghề với 20 năm kinh nghiệm.",
+      "heroLine": "Phun xăm thẩm mỹ và chăm sóc da chuyên sâu tại Westminster, CA. Truc Le có 20 năm kinh nghiệm về điêu khắc chân mày sợi 3D, microblading, phun mí, phun môi và chăm sóc da mặt, tại Bolsa Mini Mall ở Little Saigon.",
       "before": "Trước",
       "after": "Sau",
       "heroPhotoAlt": "Cùng một đôi chân mày trước và sau khi điêu khắc 3D, chuyển cảnh chậm.",
@@ -801,10 +847,6 @@
         "powder": {
           "name": "Phun bột",
           "desc": "Những chấm màu li ti tạo dáng mày đầy đặn, mềm mại như được tán phấn."
-        },
-        "combo": {
-          "name": "Kết hợp",
-          "desc": "Sợi mày ở đầu mày chuyển dần sang phun bột mềm về phía đuôi mày."
         }
       },
       "lipsTitle": "Viền môi hay toàn môi",
@@ -832,7 +874,50 @@
         "texture": "Bề mặt mịn hơn",
         "oil": "Cân bằng dầu",
         "prevent": "Ngừa mụn"
-      }
+      },
+      "heroTitleLead": "Chân mày tự nhiên như",
+      "heroTitleScript": "của chính bạn.",
+      "bookAppointment": "Đặt lịch hẹn",
+      "orCall": "hoặc gọi {phone}",
+      "brandSubtitle": "Advanced Skincare",
+      "workTitle": "Tác phẩm của chúng tôi",
+      "work": {
+        "brows": "Chân mày",
+        "lipBlush": "Phun môi",
+        "acne": "Trị mụn",
+        "lips": "Môi"
+      },
+      "googleReview": "Đánh giá Google",
+      "meetFactYears": "20 năm phun xăm thẩm mỹ và chăm sóc da",
+      "meetFactLicensed": "Chuyên viên phun xăm thẩm mỹ và chăm sóc da có giấy phép hành nghề",
+      "sealYears": "Năm",
+      "studioCaption": "Tại studio.",
+      "meetPhotoAlt": "Một thành viên của studio mặc áo blouse trắng trong phòng dịch vụ",
+      "artistPhotoAlt": "Một buổi chăm sóc da đang diễn ra tại studio",
+      "labelAddress": "Địa chỉ",
+      "labelHours": "Giờ mở cửa",
+      "labelPhone": "Điện thoại",
+      "faceTitle": "Bạn muốn chăm sóc vùng nào?",
+      "faceIntro": "Chọn chân mày, mắt, môi hoặc da để xem từng dịch vụ và giá.",
+      "zones": {
+        "brows": {
+          "name": "Chân mày",
+          "lead": "Mỗi dáng mày được định hình theo khuôn mặt bạn trước, rồi mới đi từng sợi."
+        },
+        "eyes": {
+          "name": "Mắt",
+          "lead": "Đường phun mí nằm sát hàng mi trên nên giữ nét suốt cả ngày."
+        },
+        "lips": {
+          "name": "Môi",
+          "lead": "Bạn có thể chọn chỉ phun viền môi, hoặc phủ một lớp màu nhẹ trên toàn môi."
+        },
+        "skin": {
+          "name": "Da",
+          "lead": "Bảng dịch vụ chăm sóc da đi từ chăm sóc da cơ bản đến vi kim. Hãy gọi nếu bạn chưa chắc dịch vụ nào hợp với da mình."
+        }
+      },
+      "benefitsLabel": "Những điều bạn có thể mong đợi"
     }
   },
   "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.588036066535!2d-117.9614881!3d33.7454674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd27b7a2ab6975%3A0x3e31a657816fef24!2s9613%20Bolsa%20Ave%2C%20Westminster%2C%20CA%2092683!5e0!3m2!1sen!2sus!4v1796461469519!5m2!1sen!2sus",
@@ -940,9 +1025,158 @@
     "checkedOn": "2026-12-06"
   },
   "heroBeforeAfter": {
-    "before": "/client-photos/hero-brows-before.jpg",
-    "after": "/client-photos/hero-brows-after.jpg",
+    "before": "/web/hero-brows-before.webp",
+    "after": "/web/hero-brows-after.webp",
     "width": 888,
     "height": 370
+  },
+  "work": {
+    "source": "Studio uploads on the Ebrows Artistry Yelp page (y068, y083, y076 stacked pairs; y142, y127 single results), collected 2026-12-07, plus the lip blush and acne pairs from the studio's Google posts. Captions name the service only.",
+    "items": [
+      {
+        "id": "brows-1",
+        "label": "brows",
+        "layout": "stack",
+        "before": {
+          "src": "/web/work-brows-1-before.webp",
+          "width": 988,
+          "height": 488
+        },
+        "after": {
+          "src": "/web/work-brows-1-after.webp",
+          "width": 988,
+          "height": 487
+        }
+      },
+      {
+        "id": "lip-blush",
+        "label": "lipBlush",
+        "layout": "split",
+        "tone": "wine",
+        "before": {
+          "src": "/web/work-lip-before.webp",
+          "width": 370,
+          "height": 370
+        },
+        "after": {
+          "src": "/web/work-lip-after.webp",
+          "width": 370,
+          "height": 370
+        }
+      },
+      {
+        "id": "brows-2",
+        "label": "brows",
+        "layout": "stack",
+        "before": {
+          "src": "/web/work-brows-2-before.webp",
+          "width": 948,
+          "height": 468
+        },
+        "after": {
+          "src": "/web/work-brows-2-after.webp",
+          "width": 948,
+          "height": 468
+        }
+      },
+      {
+        "id": "acne",
+        "label": "acne",
+        "layout": "split",
+        "tone": "sage",
+        "before": {
+          "src": "/web/work-acne-before.webp",
+          "width": 506,
+          "height": 632
+        },
+        "after": {
+          "src": "/web/work-acne-after.webp",
+          "width": 506,
+          "height": 632
+        }
+      },
+      {
+        "id": "brows-4",
+        "label": "brows",
+        "layout": "single",
+        "photo": {
+          "src": "/web/work-brows-4.webp",
+          "width": 1000,
+          "height": 562
+        }
+      },
+      {
+        "id": "brows-3",
+        "label": "brows",
+        "layout": "stack",
+        "before": {
+          "src": "/web/work-brows-3-before.webp",
+          "width": 988,
+          "height": 488
+        },
+        "after": {
+          "src": "/web/work-brows-3-after.webp",
+          "width": 988,
+          "height": 487
+        }
+      },
+      {
+        "id": "lips",
+        "label": "lips",
+        "layout": "single",
+        "photo": {
+          "src": "/web/work-lips.webp",
+          "width": 1000,
+          "height": 562
+        }
+      },
+      {
+        "id": "brows-5",
+        "label": "brows",
+        "layout": "single",
+        "photo": {
+          "src": "/web/work-brows-5.webp",
+          "width": 988,
+          "height": 562
+        }
+      }
+    ]
+  },
+  "meetPhoto": {
+    "src": "/web/studio-portrait.webp",
+    "width": 960,
+    "height": 960,
+    "source": "Yelp y148, studio upload. Person not confirmed as Truc Le, so the caption says only \"At the studio.\""
+  },
+  "imagePlaceholders": {
+    "/web/botanical-band.webp": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAwCdASoUAAkAPtFWpUwoJKOiMAgBABoJYwCw7CHey5rD7t/ytAD+827DjAwCOqXr3LXWxxTXFY5FakCWBY4xCMAAAA==",
+    "/web/brows-shading-1.webp": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBQCdASoUABQAPtFcpk4oJKMiKAqpABoJQBdnKASkYI5cyvzZcRGC4eOU4Zj1mC2Z9WRAAN7czzp8Vwf3Q71T6cRTNehA2hzPFmF70qF7Rts1h7MEzCmMK5rarQRk34uIbkaI2cWJMMNRjP0gmX90TkxZVO4KXxwIpZdZZZwAtiUgAAA=",
+    "/web/facial-hands.webp": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwAwCdASoUAA0APtFUo0uoJKMhsAgBABoJQBOmUABtDUUJDnsRAAD+ZizMiNp3YCs6CNeFdMw3ImhY+xUlOg3LtXsov37QFnt7tTh8i/SUp9ulWXK7LlMKxPSS7es2mRtVR4n6NncMaMvoAAA=",
+    "/web/florals-shadow.webp": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABwAwCdASoUAAsAPtFWpEwoJKOiMAgBABoJYwCw7C0Rzg4z6AAA/u2Ci6fj1QV9RhCw2vLzAPfSXS5DHjdF5lHxrm2SXO5ByMsjceG10o1RxuvCoEgAAA==",
+    "/web/hero-brows-after.webp": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoUAAgAPtFUo0uoJKMhsAgBABoJYgCdMoADXzCtJLaZDIk1AAD+WJXaDX884zhrxvU/mYxGm5GgMzfigr63EMibUxtFZtjDq/zkbrgYeS15B8S4OKfKzu2130f6hTaFZ8+FvI3eZmsvgds432izYdGaJIRSJPhjGz/6EAAA",
+    "/web/hero-brows-before.webp": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoUAAgAPtFUpEuoJKOhsAgBABoJYgCdL1yByI7nKkmj3RrlQAD+VfsnJho3y7R7/d8pb/7wOUHrcQm4rcl092iUZllgKZ9PCJNaaT0GjGk8ndVenqbk02geO8OQWa75jaRYCsO7RoK7n/D0UZAKdIQ1hiAAAA==",
+    "/web/lip-pigment.webp": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBACdASoUAA8APtFUo0uoJKMhsAgBABoJQBOgBHpY5MW1GdPd9hdgoAD5+3w3gY2Q5cgFUW6LEdsMx5Za4KejsE3p1N3uoq87hHiPafQGQ04l//87DDsCPqC/4TQ+GxJXwWVGSZ85rWGEwTqVerzNNUKKEDdA6YtpyFemhVicSRGzdxh3p+cvl/+hDNTlNxwERmhFAAA=",
+    "/web/serum-glass.webp": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAACwBQCdASoUABkAPtFepE6oJSMiKAqpABoJYwCnGagSAwW68Oipxcel88/9sHv7dJ8fv+P8fwAA+naYbq1MNT5UwH4r4epULWAgOIvSY6ATgobFMS17JdBcMa/NgJoAB8KrAAwDu9kz83ddC8MbvWmNMux772RSfuogBBU3XJ/O4axVXURAuNvxh8P6kN57Mrvw53j91f+vsrRHZAx+81FnBG2BJEqjMdU5kI8m5DOjcCUrbgtt+CyHNtZ+cAfUhPXpqafKPRHU+JXUgAA=",
+    "/web/shadow-leaves.webp": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAwCdASoUAAsAPtFWpEwoJKOiMAgBABoJZwCw7Czk/W4AAP7w0gX4qMLGzhIL6N6azLUcx9fPCeNYua2IpUmDN2qscAAA",
+    "/web/sprig-eucalyptus.webp": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwBACdASoUABkAPtFcok2oJSMiKA1RABoJZQC7ABEc2nFiqP6PzKvBXPCAAAD+8cMXaDUWaK+oOngTtWfkJAyxy+rELw28ed2gDuKl5ijIJaG7/zD8WaHSvHQIxyWjqsFN2gAA",
+    "/web/studio-front-desk.webp": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAACwBQCdASoUABsAPtFUo0uoJKMhsAgBABoJZACdMxswtC34areoXpJI7qsLwIRku+fhXm53zAAA/t/BEb29/kjKAQawprvUXqHl0w8DksTeKMIART3V/abmboNwSxL6DHOphfD9lOSyPvntGB/3cUUq+E7gYFTXw6PzBkAyI/FYHQeSW3f7gcqY6UFlGqAex6A6MBKybPrA+Al5nhZxBMtnhejkz71YEHxxr994iYb2jGy/3RzvYDsgQ55ZNJnH6zbEIbeG8QgZiPDLInz2fhbgY53xWUpA96O+JxGlTaF+vdker2eYHKJcGs1beDTGrgviqTtB9TNOsKXrnRHoeHPySZSRs2vQUG5ynoAA",
+    "/web/studio-portrait.webp": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAADwBACdASoUABQAPtFgqU+oJSOiKAgBABoJYwCCSWUijcBhiBJe28dNHDJkmb5ROAAA/reD9cYkPBaZ+EjIPFjDkhIrKBUwlx9Kt5AAVQLgp+zMCqgJ3zYvSk8G73TAMf/3h7efa4fgPKO4YBUyaW+o0JdHi7aGpezdvHQTiOnKUSC5VoYrMTh8oyrZVe8nQKF3NJ5FjQGF1VVBH0dn9APwiZGyYRp/NhzcM+tq8gUjh15EEHiQV8wNsmyjYD790t2zb9teFSuWGrUYlgmL2f5rgAA=",
+    "/web/studio-treatment.webp": "data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAADQBQCdASoUABsAPtFaqU2oJSQiKAqpABoJbAC2ydwLfrKYVbpRzIjqFmypRBqLP/wxWpXRalOoAP7nVWrwa71TWwE6kpwTnmiZQ9YqpkFdy5fUlXeNzAKGZqGcR5qDux3r9SZM2Qj8UaSt+vM5Zl47zr1uCOYGPxRXIIzUGpNU8aX+/nSuL7ZInOF0ZKjXmhQnCYFrwx17ZVrFvg6zLlHNnVhs3N2aTJWWAoAFWzc/ogmcKRfn38sqnH9BJaGcEaV/EDxKFta02UZE0lD0/VkKs0eOl+oozQ4yexo7Ri/Fr8rs1MApwXmoLUSX/8qnJGm/Eboe0zkhnDijvcHfpzaJbK6jcKvkeaEfXsOOWi+6SndMqZCz+W9xdF0Ja1eBB/PKh8AA",
+    "/web/tex-linen.webp": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoUAAsAPtFUo0uoJKMhsAgBABoJZwCdAC0H4MlKIrwA/u9vaQVt0yVbO/1kA8jgD0ADeO3dobwNVseNne+Iq3PE49ycKfA/gnMDoAAA",
+    "/web/tex-paper.webp": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoUAAsAPtFUo0uoJKMhsAgBABoJZwC06DBsAAD+8JB+0Wmo7L6gAA==",
+    "/web/tools-tray.webp": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoUAA8APtFUo0uoJKMhsAgBABoJYwCdMoACTJP0r8KCkzhcmJAA/It9pbrecbW9r/64R0Taw46So0ZG1Mwaj1a+5Qogu9AlSUCITW2y+mGYPbuGjvl41zEt5BTJEFCBdK8ivHqMz6++Oh4e15CrdvxqdfHU6e8XvhObU3MAAAA=",
+    "/web/work-acne-after.webp": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBQCdASoUABkAPsFKoEunpCMht/qoAPAYCUATpnAQaOFpEf+8u4+2+r4a8vPediNK0BXAAP7v0FdsDuTeQLXJbPn/jn7WqpNn3axtbazmTSPvy9VfXBInNNfzQ4Y0UwMKRHj8538Bd3v9b1GcHQNwp0JVI8OQiWOyVyIgItiVzaBGJ9hxyyAgvTZSNXFgsucrkZByJJKwGljnAAA=",
+    "/web/work-acne-before.webp": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABQBQCdASoUABkAPtFYpUyoJSOiKA1RABoJQAAF2aGazAL14CnFj22bAr+KJVCLVAKYXAAA/uc3UJ7WbFSQOX8xgO9nifZVlV7/xHlR5VgyPrq7+kulyG/7pQYZ5IbnJLTTRuk/IUEO+Ho3dMZ0z9kX/rYh21ATLgIra4b+G2GrEKA/Nv0yAxXwlqyo3usALGxSidHWV9CxLH6x0WV8OgQaOv9S7UBKAAAAAA==",
+    "/web/work-brows-1-after.webp": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoUAAoAPtFUo0uoJKMhsAgBABoJYgCdABojNN2pVmJo/Ops7AAA/vM1ATC5vq6VYWPaAfgZKt+q/VMTf9niQYW0o6W7C/iS66iG8IkWo+64HvzwxGN4h0/DQ/enWcN40xtDAE+c6pvH48HvloTM8WGgTdVZFerqrTysKNVu85fyMGQAAAA=",
+    "/web/work-brows-1-before.webp": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoUAAoAPtFWo0uoJKMhsAgBABoJZACdMoACIkUb4yRjE8wAAP5fM8/xEFJ9UyAk/Jf332FBGPtHGkMf79S8NaEfKi0J/SJy1xLc6xSNBRKfm06/7Eq/P4HfZC1uNqtQNH/VnTjE2TN8GYY0GSZvVydL1iRDPIAA",
+    "/web/work-brows-2-after.webp": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoUAAoAPtFUo0uoJKMhsAgBABoJZgCdMoRwACinUMJnHD3/0QAA9pFTRaMnfBMXC36O3GqKzD6DOe+lZeUYtOovdb3aDlePFc7VXgS+AD1hyxdfrf9e/l0MFffl1YilGOI72dwihYk4lTnBObuS6Ma4CTONDvYhwAA=",
+    "/web/work-brows-2-before.webp": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQBACdASoUAAoAPtFWo0uoJKMhsAgBABoJQBOl4AArR1T7qre+GdokAroAAPw9oP2+vlkAnaRvYKiWu0qE5xKMx07FeXbt3pYzaOoBC/p04ld62Rr3JEM7lqBimaP+W/kZO8dkkvbkLhbgQpI9uZtYAZ/s+JOEs6rZUrEAAAA=",
+    "/web/work-brows-3-after.webp": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoUAAoAPtFUo0uoJKMhsAgBABoJQBOmUABRt3QUXJJhMG/zsWAA/q2KPg2J0K2M7N+/nA78ykP6hRU4HHvgXhMSG15KjZ8fvcxr1JdKYmyJPUMAq6H6T1lf/i+1raK1ji+P5grJ9H4Ld4Sic2JBzGcQJ5dSj4AA",
+    "/web/work-brows-3-before.webp": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoUAAoAPtFUo0uoJKMhsAgBABoJagCdLwABZ60D5Lt9PfDDegAA/sTzG6epLYidhUotwmwzkqgx9keHm6+B2/O4aqeeQ/FAHBlvbQk4nKFnZCBxkUT3xO8UUZ7NN/RYgArqNxVOMw5L+0fbYcQqUGCtQBKA0Dui/xgAAA==",
+    "/web/work-brows-4.webp": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQBACdASoUAAsAPtFUo0uoJKMhsAgBABoJQBYdhD0tW/CRFLuc7vjxkmgAANvCOrXT4fkix/xPImtQcRMgtx/Vgy4mkhkKLTPGi6K6Q5hm/gtRJTflWundcDpFPshVq3ofVmIsAAA=",
+    "/web/work-brows-5.webp": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoUAAsAPtFWo0uoJKMhsAgBABoJQBOmUABpoLtKMXZqIaNeDgAA+FszUiT7hU6PM7oEkiwNg/dedx0PKNWg9aWPetliU/WD79mKgzKGrKwhBSLmrmRew9BOpGSDWnoAAAA=",
+    "/web/work-lip-after.webp": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwBACdASoUABQAPtFaqE4oJSQiKAqpABoJYgC7AA8leBL7Z9cJyFXF/O2CHkvd0sAAzjH5jZpS/QvQ7Ta3VxPxy5okqw/FsEqSqUU1/suGkfxhNJOj/sF4/jp474/17g0OwitaC+QedAZbsBQKxhU3amK1vgJyNVJCxZcYMjCOAZqIv6j536RIAAA=",
+    "/web/work-lip-before.webp": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBQCdASoUABQAPtFgqk+oJaOiKAgBABoJQBOmXRAnNMHZ3NHfE0bAn3Qh+tOziiwAANviJi6ztLLJR78Oul/M44fiun0TUtL/24M9zkkuuNsXotaIeaevWkpFc26D9QfE2STMftf28N1nVhd4/TRFOzOKHFyx4RJyjBRsiSxnR+J1Co/HbJLH8QJEAA==",
+    "/web/work-lips.webp": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoUAAsAPtFUo0uoJKMhsAgBABoJbACdAB51ouHWuV812/CAAP6wmvQ+E0p719+VA3MhqdUtMOL8106mStJSLKC1NsYqxN8bm0Xfh6Xrr1UHxNXBOOPwFk5ui7S5fRVL71q0isSccEKPrL76RnXAAA=="
   }
 }

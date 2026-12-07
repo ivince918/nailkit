@@ -10,7 +10,7 @@ const dayNames={mon:'Monday',tue:'Tuesday',wed:'Wednesday',thu:'Thursday',fri:'F
 // schema.org BeautySalon: name, address, hours and the full priced menu, built from the same config the page renders.
 function structuredData(config,origin){
   const prices=config.services.map(s=>s.priceUsd);
-  const data={'@context':'https://schema.org','@type':'BeautySalon',name:config.shortName,alternateName:config.name,
+  const data={'@context':'https://schema.org','@type':'BeautySalon',name:config.shortName,alternateName:`${config.shortName} ${config.brand.subtitle}`,
     telephone:config.phone,priceRange:`$${Math.min(...prices)}–$${Math.max(...prices)}`,
     address:{'@type':'PostalAddress',streetAddress:config.streetAddress,addressLocality:config.city,addressRegion:config.region,postalCode:config.postalCode,addressCountry:'US'},
     hasMap:config.mapUrl,sameAs:[config.artist.instagram],founder:{'@type':'Person',name:config.artist.name},
@@ -46,10 +46,10 @@ try {
  // The shared public folder carries the older site's icons; this preview ships icons drawn from the client's own logo.
  await cp('client-photos','dist/client-photos',{recursive:true});
  await cp('fonts','dist/fonts',{recursive:true});
- // Direction A: web-optimised mood and photo copies, plus the line art the pages reference (crescent, brow techniques, lips).
+ // Web-optimised mood and photo copies, plus the line art the pages reference (crescent, the two brow techniques).
  await cp('web','dist/web',{recursive:true});
  await mkdir('dist/art',{recursive:true});
- for(const f of ['crescent','brow-hairstroke','brow-powder','brow-combo','lips-natural','lips-blush'])await copyFile(`art/${f}.svg`,`dist/art/${f}.svg`);
+ for(const f of ['crescent','brow-hairstroke','brow-powder'])await copyFile(`art/${f}.svg`,`dist/art/${f}.svg`);
  await copyFile('ebrows-mark.svg','dist/ebrows-mark.svg');
  await copyFile('ebrows-mark.svg','dist/favicon.svg');
  for(const [from,to] of [['favicon.ico','favicon.ico'],['favicon-16.png','favicon-16.png'],['favicon-32.png','favicon-32.png'],['icon-180.png','apple-touch-icon.png'],['icon-192.png','favicon-192.png']])await copyFile(`brand/${from}`,`dist/${to}`);
