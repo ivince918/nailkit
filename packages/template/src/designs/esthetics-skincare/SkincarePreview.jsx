@@ -1,6 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 const useIsoLayout=typeof window!=='undefined'?useLayoutEffect:useEffect;
-import { Plus, Menu, X, MapPin, Clock3, Star, Check, Phone, Languages, ArrowRight } from 'lucide-react';
+import { Plus, Menu, X, MapPin, Clock3, Star, Check, Phone, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '../../hooks/useScrollReveal.js';
 import { ICONS } from './icons.js';
 import { DIVIDER } from './linework.js';
@@ -145,9 +145,9 @@ function Hero({ c,t }) {
     </div></div></div></figure>
   </div><div className="sk-container sk-hero-bar"><ContactBar c={c} t={t}/></div></section>;
 }
-// C's espresso bar, reduced to where, when and the language spoken. The phone number lives in the header and the hero.
+// Where and when, as a light strip under the hero. The phone number lives in the header and the phone Call bar.
 function ContactBar({c,t}) {
-  return <div className="sk-contact-bar"><a href={c.mapUrl} target="_blank" rel="noreferrer"><MapPin size={22} aria-hidden="true"/><span>{c.address}</span></a><span><Clock3 size={22} aria-hidden="true"/><span>{t.hours}</span></span><span lang="vi"><Languages size={22} aria-hidden="true"/><span>{c.translations.vi.bandLanguage}</span></span></div>;
+  return <div className="sk-contact-bar"><a href={c.mapUrl} target="_blank" rel="noreferrer"><MapPin size={22} aria-hidden="true"/><span>{c.address}</span></a><span><Clock3 size={22} aria-hidden="true"/><span>{t.hours}</span></span></div>;
 }
 // A real pair shown the way C frames it: two photos, BEFORE and AFTER tabs, her mark on the seam. Singles are one frame.
 function Frames({c,t,item}) {

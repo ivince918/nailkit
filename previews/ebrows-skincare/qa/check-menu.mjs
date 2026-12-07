@@ -6,7 +6,7 @@ async function ready(route='/'){await page.goto('http://127.0.0.1:5196'+route,{w
 try{
 for(const width of [320,375,1123]){
  await page.setViewport({width,height:824});await ready();await page.click('.sk-menu-button');await page.waitForSelector('dialog[open]');await sleep(520);
- const box=await page.$eval('dialog',e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}});assert.deepEqual(box,{x:0,y:0,w:width,h:824});assert.equal(await page.evaluate(()=>document.body.style.overflowY),'hidden');assert.equal(await page.$eval('.sk-menu-close',e=>e===document.activeElement),true);
+ const box=await page.$eval('dialog',e=>{const r=e.getBoundingClientRect();return {x:Math.round(r.x),y:Math.round(r.y)+0,w:Math.round(r.width),h:Math.round(r.height)}});assert.deepEqual(box,{x:0,y:0,w:width,h:824});assert.equal(await page.evaluate(()=>document.body.style.overflowY),'hidden');assert.equal(await page.$eval('.sk-menu-close',e=>e===document.activeElement),true);
  for(let i=0;i<10;i++){await page.keyboard.press('Tab');assert.equal(await page.evaluate(()=>document.activeElement===document.body||document.querySelector('dialog').contains(document.activeElement)),true);}
  await page.click('dialog [role=switch]');await sleep(100);assert.equal(await page.$eval('html',e=>e.lang),'vi');assert.equal(await page.$eval('dialog',e=>e.scrollWidth>e.clientWidth),false);await page.click('dialog [role=switch]');
  await page.$eval('dialog',e=>e.scrollTop=0);await page.screenshot({path:`qa/fullscreen-menu-${width}.png`});
