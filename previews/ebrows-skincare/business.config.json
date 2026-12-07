@@ -456,7 +456,7 @@
       "treatments": "Treatments",
       "about": "About",
       "visit": "Visit",
-      "request": "Request an appointment",
+      "request": "Book an appointment",
       "skip": "Skip to content",
       "menu": "Menu",
       "close": "Close",
@@ -491,7 +491,7 @@
       "step2": "Choose a preferred day",
       "step2desc": "Any day from Monday to Saturday.",
       "step3": "We’ll confirm with you",
-      "step3desc": "Staff review requests before confirming an appointment.",
+      "step3desc": "Staff confirm every booking by phone.",
       "faqTitle": "Common questions",
       "servicesTitle": "Treatments and prices",
       "servicesDesc": "Every treatment is listed here with its price. Pick one, then choose a day that suits you.",
@@ -499,18 +499,18 @@
       "treatmentCount": "treatments",
       "choose": "Choose treatment",
       "priceNote": "Prices marked “From” vary by treatment. Call to discuss your options.",
-      "galleryTitle": "Before and after",
+      "galleryTitle": "Gallery",
       "galleryDesc": "Before-and-after photos from Ebrows Artistry’s own posts.",
-      "bookTitle": "Request an appointment",
-      "previewNotice": "Online requests open soon. Until then, call the studio to book your appointment.",
+      "bookTitle": "Book an appointment",
+      "previewNotice": "Online booking opens soon. Until then, call the studio to book:",
       "treatmentLabel": "Your treatment",
       "dateLabel": "Preferred day",
       "dateHelp": "Open Monday to Saturday. Staff will call to confirm a time.",
       "nameLabel": "Your name",
       "phoneLabel": "Phone number",
       "emailLabel": "Email (optional)",
-      "review": "Review your request",
-      "reviewTitle": "Your appointment request",
+      "review": "Review your booking",
+      "reviewTitle": "Your booking",
       "edit": "Edit details",
       "dateError": "Choose one of the days shown.",
       "requiredError": "Please choose a treatment and a day, and add your name and phone number.",
@@ -557,9 +557,9 @@
       "gallerySkin": "Skincare",
       "photoSoon": "Photo coming soon",
       "helpTitle": "Not sure what to book?",
-      "requestShort": "Request",
+      "requestShort": "Book",
       "reviewsTitle": "Client reviews",
-      "reviewsDescription": "5.0 stars on Google",
+      "reviewsDescription": "Client reviews",
       "reviewRead": "View on Google Maps",
       "googleReviews": "View on Google Maps",
       "mapTitle": "Google Map: 9613 Bolsa Avenue, Westminster",
@@ -578,7 +578,7 @@
       "beforeAfterTitle": "Before and after",
       "beforeAfterDesc": "These photos of brows, lips and skin come from the studio’s own posts.",
       "seeGallery": "See the full gallery",
-      "ratingLine": "5.0 on Google",
+      "ratingLine": "4.6 from over 30+ reviews on Google and Yelp",
       "stepTreatment": "Choose a treatment",
       "stepDay": "Pick a preferred day",
       "stepDetails": "Your details",
@@ -657,8 +657,8 @@
       "meetFactYears": "20 years of permanent makeup and skincare",
       "meetFactLicensed": "Licensed permanent makeup artist and esthetician",
       "sealYears": "Years",
-      "studioCaption": "At the studio.",
-      "meetPhotoAlt": "A member of the studio in a white coat, in a treatment room",
+      "studioCaption": "The Ebrows Artistry team at the front desk.",
+      "meetPhotoAlt": "The Ebrows Artistry team at the front desk, under the studio's crescent logo",
       "artistPhotoAlt": "A facial treatment in progress at the studio",
       "labelAddress": "Address",
       "labelHours": "Hours",
@@ -683,14 +683,25 @@
           "lead": "The skincare menu runs from a classic facial to microneedling. Call if you are unsure which one suits your skin."
         }
       },
-      "benefitsLabel": "What to expect"
+      "benefitsLabel": "What to expect",
+      "makeupCaps": "Permanent",
+      "makeupScript": "Makeup",
+      "skinCaps": "Advanced",
+      "skinScript": "Skincare",
+      "navWork": "Our work",
+      "navReviews": "Reviews",
+      "ratingSource": "Google reviews",
+      "navGallery": "Gallery",
+      "ratingCount": "Over 30+ reviews",
+      "yelpReviews": "Read reviews on Yelp",
+      "storefrontAlt": "The Ebrows Artistry storefront in Bolsa Mini Mall, with the Advanced Skincare sign"
     },
     "vi": {
       "home": "Trang chủ",
       "treatments": "Dịch vụ",
       "about": "Giới thiệu",
       "visit": "Địa chỉ",
-      "request": "Yêu cầu lịch hẹn",
+      "request": "Đặt lịch hẹn",
       "skip": "Chuyển đến nội dung",
       "menu": "Danh mục",
       "close": "Đóng",
@@ -733,10 +744,10 @@
       "treatmentCount": "dịch vụ",
       "choose": "Chọn dịch vụ",
       "priceNote": "Giá ghi “Từ” có thể thay đổi theo dịch vụ. Vui lòng gọi để trao đổi thêm.",
-      "galleryTitle": "Trước và sau",
+      "galleryTitle": "Thư viện ảnh",
       "galleryDesc": "Ảnh trước và sau từ các bài đăng của Ebrows Artistry.",
-      "bookTitle": "Yêu cầu lịch hẹn",
-      "previewNotice": "Đặt lịch trực tuyến sắp ra mắt. Trong lúc chờ, vui lòng gọi studio để đặt lịch hẹn.",
+      "bookTitle": "Đặt lịch hẹn",
+      "previewNotice": "Đặt lịch trực tuyến sắp ra mắt. Trong lúc chờ, vui lòng gọi studio:",
       "treatmentLabel": "Dịch vụ của bạn",
       "dateLabel": "Ngày mong muốn",
       "dateHelp": "Mở cửa thứ Hai đến thứ Bảy. Nhân viên sẽ gọi để xác nhận giờ hẹn.",
@@ -744,7 +755,7 @@
       "phoneLabel": "Số điện thoại",
       "emailLabel": "Email (không bắt buộc)",
       "review": "Xem lại yêu cầu",
-      "reviewTitle": "Yêu cầu lịch hẹn của bạn",
+      "reviewTitle": "Lịch hẹn của bạn",
       "edit": "Sửa thông tin",
       "dateError": "Vui lòng chọn một trong các ngày ở trên.",
       "requiredError": "Vui lòng chọn dịch vụ và ngày, rồi nhập họ tên và số điện thoại.",
@@ -791,9 +802,9 @@
       "gallerySkin": "Chăm sóc da",
       "photoSoon": "Ảnh sẽ được cập nhật",
       "helpTitle": "Chưa biết nên chọn dịch vụ nào?",
-      "requestShort": "Yêu cầu",
+      "requestShort": "Đặt lịch",
       "reviewsTitle": "Đánh giá của khách hàng",
-      "reviewsDescription": "5.0 sao trên Google",
+      "reviewsDescription": "Đánh giá của khách hàng",
       "reviewRead": "Xem trên Google Maps",
       "googleReviews": "Xem trên Google Maps",
       "mapTitle": "Bản đồ Google: 9613 Bolsa Avenue, Westminster",
@@ -811,8 +822,8 @@
       "galleryBrowEnhance": "Làm đẹp chân mày: trước và sau",
       "beforeAfterTitle": "Trước và sau",
       "beforeAfterDesc": "Những hình ảnh chân mày, môi và làn da này được lấy từ các bài đăng của studio.",
-      "seeGallery": "Xem toàn bộ thư viện",
-      "ratingLine": "5.0 trên Google",
+      "seeGallery": "Xem toàn bộ thư viện ảnh",
+      "ratingLine": "4.6 từ hơn 30 đánh giá trên Google và Yelp",
       "stepTreatment": "Chọn dịch vụ",
       "stepDay": "Chọn ngày mong muốn",
       "stepDetails": "Thông tin của bạn",
@@ -891,8 +902,8 @@
       "meetFactYears": "20 năm phun xăm thẩm mỹ và chăm sóc da",
       "meetFactLicensed": "Chuyên viên phun xăm thẩm mỹ và chăm sóc da có giấy phép hành nghề",
       "sealYears": "Năm",
-      "studioCaption": "Tại studio.",
-      "meetPhotoAlt": "Một thành viên của studio mặc áo blouse trắng trong phòng dịch vụ",
+      "studioCaption": "Đội ngũ Ebrows Artistry tại quầy lễ tân.",
+      "meetPhotoAlt": "Đội ngũ Ebrows Artistry tại quầy lễ tân, dưới logo trăng khuyết của studio",
       "artistPhotoAlt": "Một buổi chăm sóc da đang diễn ra tại studio",
       "labelAddress": "Địa chỉ",
       "labelHours": "Giờ mở cửa",
@@ -917,7 +928,18 @@
           "lead": "Bảng dịch vụ chăm sóc da đi từ chăm sóc da cơ bản đến vi kim. Hãy gọi nếu bạn chưa chắc dịch vụ nào hợp với da mình."
         }
       },
-      "benefitsLabel": "Những điều bạn có thể mong đợi"
+      "benefitsLabel": "Những điều bạn có thể mong đợi",
+      "makeupCaps": "Phun xăm",
+      "makeupScript": "thẩm mỹ",
+      "skinCaps": "Chăm sóc da",
+      "skinScript": "chuyên sâu",
+      "navWork": "Tác phẩm",
+      "navReviews": "Đánh giá",
+      "ratingSource": "đánh giá Google",
+      "navGallery": "Thư viện ảnh",
+      "ratingCount": "Hơn 30+ đánh giá",
+      "yelpReviews": "Xem đánh giá trên Yelp",
+      "storefrontAlt": "Mặt tiền Ebrows Artistry tại Bolsa Mini Mall, với bảng hiệu Advanced Skincare"
     }
   },
   "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.588036066535!2d-117.9614881!3d33.7454674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd27b7a2ab6975%3A0x3e31a657816fef24!2s9613%20Bolsa%20Ave%2C%20Westminster%2C%20CA%2092683!5e0!3m2!1sen!2sus!4v1796461469519!5m2!1sen!2sus",
@@ -998,7 +1020,7 @@
       "description": "Meet Truc Le, permanent makeup artist and skincare specialist at Ebrows Artistry in Bolsa Mini Mall, Westminster. Read client reviews."
     },
     "book": {
-      "title": "Request an Appointment | Ebrows Artistry",
+      "title": "Book an Appointment | Ebrows Artistry",
       "description": "Choose a treatment and a preferred day at Ebrows Artistry in Westminster. The studio confirms every appointment with you."
     },
     "contact": {
@@ -1012,6 +1034,10 @@
     "notfound": {
       "title": "Page Not Found | Ebrows Artistry",
       "description": "This page doesn’t exist. Browse treatments and prices at Ebrows Artistry in Westminster, CA."
+    },
+    "gallery": {
+      "title": "Gallery: brows, lips and skin | Ebrows Artistry, Westminster CA",
+      "description": "Before and after photos and healed results of permanent makeup brows, lip blush and skin treatments at Ebrows Artistry in Westminster, CA."
     }
   },
   "geo": {
@@ -1019,10 +1045,20 @@
     "longitude": -117.9614881
   },
   "reviewSummary": {
-    "rating": 5.0,
-    "count": 13,
-    "source": "Google Business Profile",
-    "checkedOn": "2026-12-06"
+    "rating": 4.6,
+    "count": 35,
+    "sources": {
+      "google": {
+        "rating": 5.0,
+        "count": 13
+      },
+      "yelp": {
+        "rating": 4.3,
+        "count": 22
+      }
+    },
+    "method": "Review-weighted average of Google (5.0 x 13) and Yelp (4.3 x 22) = 4.56, shown as 4.6. Yelp figures from Brian, 2026-12-07.",
+    "checkedOn": "2026-12-07"
   },
   "heroBeforeAfter": {
     "before": "/web/hero-brows-before.webp",
@@ -1143,10 +1179,10 @@
     ]
   },
   "meetPhoto": {
-    "src": "/web/studio-portrait.webp",
-    "width": 960,
-    "height": 960,
-    "source": "Yelp y148, studio upload. Person not confirmed as Truc Le, so the caption says only \"At the studio.\""
+    "src": "/web/studio-front-desk.webp",
+    "width": 1200,
+    "height": 1600,
+    "source": "Team front-desk photo (gbp-signed-in g03), as in direction C. Brian, 2026-12-07: keep this photo in Meet Truc Le."
   },
   "imagePlaceholders": {
     "/web/botanical-band.webp": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAwCdASoUAAkAPtFWpUwoJKOiMAgBABoJYwCw7CHey5rD7t/ytAD+827DjAwCOqXr3LXWxxTXFY5FakCWBY4xCMAAAA==",
@@ -1178,5 +1214,120 @@
     "/web/work-lip-after.webp": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwBACdASoUABQAPtFaqE4oJSQiKAqpABoJYgC7AA8leBL7Z9cJyFXF/O2CHkvd0sAAzjH5jZpS/QvQ7Ta3VxPxy5okqw/FsEqSqUU1/suGkfxhNJOj/sF4/jp474/17g0OwitaC+QedAZbsBQKxhU3amK1vgJyNVJCxZcYMjCOAZqIv6j536RIAAA=",
     "/web/work-lip-before.webp": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBQCdASoUABQAPtFgqk+oJaOiKAgBABoJQBOmXRAnNMHZ3NHfE0bAn3Qh+tOziiwAANviJi6ztLLJR78Oul/M44fiun0TUtL/24M9zkkuuNsXotaIeaevWkpFc26D9QfE2STMftf28N1nVhd4/TRFOzOKHFyx4RJyjBRsiSxnR+J1Co/HbJLH8QJEAA==",
     "/web/work-lips.webp": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoUAAsAPtFUo0uoJKMhsAgBABoJbACdAB51ouHWuV812/CAAP6wmvQ+E0p719+VA3MhqdUtMOL8106mStJSLKC1NsYqxN8bm0Xfh6Xrr1UHxNXBOOPwFk5ui7S5fRVL71q0isSccEKPrL76RnXAAA=="
-  }
+  },
+  "gallery": [
+    {
+      "id": "y099",
+      "src": "/web/gallery-y099.webp",
+      "width": 1000,
+      "height": 562,
+      "label": "brows",
+      "source": "Yelp y099, studio upload"
+    },
+    {
+      "id": "y110",
+      "src": "/web/gallery-y110.webp",
+      "width": 1000,
+      "height": 1000,
+      "label": "brows",
+      "source": "Yelp y110, studio upload"
+    },
+    {
+      "id": "y121",
+      "src": "/web/gallery-y121.webp",
+      "width": 1000,
+      "height": 824,
+      "label": "brows",
+      "source": "Yelp y121, studio upload"
+    },
+    {
+      "id": "y124",
+      "src": "/web/gallery-y124.webp",
+      "width": 1000,
+      "height": 812,
+      "label": "brows",
+      "source": "Yelp y124, studio upload"
+    },
+    {
+      "id": "y133",
+      "src": "/web/gallery-y133.webp",
+      "width": 1000,
+      "height": 750,
+      "label": "brows",
+      "source": "Yelp y133, studio upload"
+    },
+    {
+      "id": "y139",
+      "src": "/web/gallery-y139.webp",
+      "width": 1000,
+      "height": 750,
+      "label": "brows",
+      "source": "Yelp y139, studio upload"
+    },
+    {
+      "id": "y146",
+      "src": "/web/gallery-y146.webp",
+      "width": 959,
+      "height": 471,
+      "label": "brows",
+      "source": "Yelp y146, studio upload"
+    },
+    {
+      "id": "y167",
+      "src": "/web/gallery-y167.webp",
+      "width": 1000,
+      "height": 562,
+      "label": "brows",
+      "source": "Yelp y167, studio upload"
+    },
+    {
+      "id": "y177",
+      "src": "/web/gallery-y177.webp",
+      "width": 1000,
+      "height": 562,
+      "label": "brows",
+      "source": "Yelp y177, studio upload"
+    },
+    {
+      "id": "y180",
+      "src": "/web/gallery-y180.webp",
+      "width": 750,
+      "height": 1000,
+      "label": "brows",
+      "source": "Yelp y180, studio upload"
+    },
+    {
+      "id": "y202",
+      "src": "/web/gallery-y202.webp",
+      "width": 1000,
+      "height": 1000,
+      "label": "brows",
+      "source": "Yelp y202, studio upload"
+    },
+    {
+      "id": "y147",
+      "src": "/web/gallery-y147.webp",
+      "width": 1000,
+      "height": 586,
+      "label": "brows",
+      "source": "Yelp y147, studio upload"
+    },
+    {
+      "id": "y069",
+      "src": "/web/gallery-y069.webp",
+      "width": 1000,
+      "height": 562,
+      "label": "lips",
+      "source": "Yelp y069, studio upload"
+    },
+    {
+      "id": "y138",
+      "src": "/web/gallery-y138.webp",
+      "width": 1000,
+      "height": 750,
+      "label": "lips",
+      "source": "Yelp y138, studio upload"
+    }
+  ],
+  "yelpUrl": "https://www.yelp.com/biz/trucle-permanent-makeup-center-westminster-3"
 }

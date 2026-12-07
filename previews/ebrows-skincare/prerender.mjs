@@ -4,7 +4,7 @@ import { renderToString } from 'react-dom/server';
 import { readFile,writeFile,mkdir,copyFile,cp } from 'node:fs/promises';
 
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const routes={home:'/',services:'/services/',book:'/book/',about:'/about/',contact:'/contact/',privacy:'/privacy/'};
+const routes={home:'/',services:'/services/',gallery:'/gallery/',book:'/book/',about:'/about/',contact:'/contact/',privacy:'/privacy/'};
 const dayNames={mon:'Monday',tue:'Tuesday',wed:'Wednesday',thu:'Thursday',fri:'Friday',sat:'Saturday',sun:'Sunday'};
 
 // schema.org BeautySalon: name, address, hours and the full priced menu, built from the same config the page renders.
