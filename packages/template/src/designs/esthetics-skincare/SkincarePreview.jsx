@@ -217,7 +217,10 @@ function Reviews({c,t}) {
   useEffect(()=>{const el=strip.current;if(!el||still)return;let raf,last=performance.now(),pos=el.scrollLeft,paused=false,idle;
     const stop=()=>{paused=true;clearTimeout(idle);};const go=()=>{clearTimeout(idle);idle=setTimeout(()=>{paused=false;pos=el.scrollLeft;last=performance.now();},1200);};
     const wrap=()=>{const set=el.querySelector('.sk-rev-set');if(!set)return;const w=set.getBoundingClientRect().width+parseFloat(getComputedStyle(el.firstElementChild).columnGap||0);if(el.scrollLeft>=w)el.scrollLeft-=w;else if(el.scrollLeft<=0&&paused)el.scrollLeft+=w;};
-    const tick=t=>{const dt=Math.min(64,t-last);last=t;if(!paused&&!document.hidden){pos+=dt*0.035;el.scrollLeft=pos;wrap();pos=el.scrollLeft;}raf=requestAnimationFrame(tick);};
+    // The position is kept as an exact number: browsers round scrollLeft to whole pixels, and reading it back each
+    // frame at under a pixel per frame stalls the strip. It wraps by exactly one set, so the loop never ends.
+    const setWidth=()=>{const set=el.querySelector('.sk-rev-set');return set?set.getBoundingClientRect().width+parseFloat(getComputedStyle(el.firstElementChild).columnGap||0):0;};
+    const tick=t=>{const dt=Math.min(64,t-last);last=t;if(!paused&&!document.hidden){const w=setWidth();pos+=dt*0.035;if(w&&pos>=w)pos-=w;el.scrollLeft=pos;}raf=requestAnimationFrame(tick);};
     const onScroll=()=>{if(paused)wrap();};
     el.addEventListener('pointerenter',stop);el.addEventListener('pointerleave',go);el.addEventListener('focusin',stop);el.addEventListener('focusout',go);el.addEventListener('touchstart',stop,{passive:true});el.addEventListener('touchend',go);el.addEventListener('scroll',onScroll,{passive:true});
     raf=requestAnimationFrame(tick);
@@ -281,7 +284,7 @@ const HITS=[['skin',{left:'34%',top:'20.5%',width:'32%',height:'11%'}],['skin',{
 function Services({c,t,language}) {
   return <>
     <section className="sk-treatments sk-treatments-full"><img className="sk-treat-shadow" src={IMG('shadow-leaves')} alt="" width="1600" height="900" loading="lazy"/><div className="sk-container"><SecHead title={t.servicesTitle} center as="h1"/><MenuCards c={c} t={t} language={language} detail/>
-      <IconRow names={['natural','precise','lasting','custom']} t={t} className="sk-benefits reveal" label={t.benefitsLabel}/></div></section>
+</div></section>
     <FAQ c={c} t={t}/></>;
 }
 // Booking days: the next twelve open days (Monday to Saturday) in the studio's time zone.
@@ -320,13 +323,13 @@ function Booking({c,t,language}) {
 }
 export default function SkincarePreview({config:c,page='home'}) {
   const [language,setLanguage]=useState('en');const t=c.translations[language];
-  // One pass before the first paint after hydration: tag what should arrive on scroll, mark whatever is already on
-  // screen as arrived, then switch the entrance pre-states on. In this order nothing on screen ever blinks out.
+  // The entrance pre-state is on from the first paint (an inline script in index.html adds .sk-js, and the CSS hides
+  // these groups), so after hydration everything, including what is already on screen, arrives in sequence without
+  // ever being shown first and hidden again. The inline script drops .sk-js if this never runs.
   useIsoLayout(()=>{
     const groups=['.sk-sec-head','.sk-res-grid>*','.sk-res-more','.sk-treatment-pair>*','.sk-prices>li','.sk-menu-icons>li','.sk-styles>li','.sk-meet-grid>*','.sk-facts>li','.sk-visit-grid>*','.sk-storefront','.sk-gal-grid>*','.sk-rev-head','.sk-faq>*','.sk-faq details','.sk-about-detail>*','.sk-artist-grid>*','.sk-booking>*'];
-    groups.forEach(sel=>document.querySelectorAll(sel).forEach(el=>{if(el.closest('.sk-hero'))return;if(!el.classList.contains('reveal')){el.classList.add('reveal');const sib=[...el.parentElement.children].indexOf(el);el.style.setProperty('--i',Math.min(sib,8));}}));
-    const vh=innerHeight;document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<vh*.92)el.classList.add('is-in');});
-    document.documentElement.classList.add('sk-js');
+    groups.forEach(sel=>document.querySelectorAll(sel).forEach(el=>{if(el.closest('.sk-hero'))return;el.classList.add('reveal');if(!el.style.getPropertyValue('--i')){const sib=[...el.parentElement.children].indexOf(el);el.style.setProperty('--i',Math.min(sib,8));}}));
+    document.documentElement.classList.add('sk-js');window.__skReady=true;
   },[page]);
   useScrollReveal();
   useEffect(()=>{try{const stored=localStorage.getItem('ebrows-preview-language');if(stored==='vi')setLanguage('vi');}catch{}},[]);

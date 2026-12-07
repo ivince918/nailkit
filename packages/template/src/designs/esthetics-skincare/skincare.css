@@ -796,12 +796,11 @@ h1{overflow-wrap:normal;word-break:normal;hyphens:none}
 /* Both review links read and underline the same way */
 .sk-rev-actions .sk-text-link{border-bottom:0;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--color-gold-light);text-underline-offset:8px;background:none}
 
-/* Inner pages arrive in one calm move from the first paint (CSS only, so hydration cannot restart or blink it).
- * Home already has its hero entrance. */
-@keyframes sk-page-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.sk-site:not(.sk-page-home) main{animation:sk-page-in 700ms cubic-bezier(.2,.8,.2,1) both}
-@media(prefers-reduced-motion:reduce){.sk-site:not(.sk-page-home) main{animation:sk-fade-in 200ms linear both}}
-@keyframes sk-fade-in{from{opacity:0}to{opacity:1}}
+/* Every page arrives the way home does: heading, then cards, then photos, in sequence. These groups are hidden from
+ * the first paint (before JavaScript tags them .reveal), so nothing on screen is ever shown and then hidden again. */
+.sk-js :is(.sk-sec-head,.sk-res-grid>*,.sk-res-more,.sk-treatment-pair>*,.sk-prices>li,.sk-menu-icons>li,.sk-styles>li,.sk-meet-grid>*,.sk-facts>li,.sk-visit-grid>*,.sk-storefront,.sk-gal-grid>*,.sk-rev-head,.sk-faq>*,.sk-faq details,.sk-about-detail>*,.sk-artist-grid>*,.sk-booking>*):not(.is-in){opacity:0;transform:translateY(28px)}
+.sk-js .sk-prices>li:not(.is-in){transform:translateY(12px)}
+@media(prefers-reduced-motion:reduce){.sk-js :is(.sk-sec-head,.sk-res-grid>*,.sk-res-more,.sk-treatment-pair>*,.sk-prices>li,.sk-menu-icons>li,.sk-styles>li,.sk-meet-grid>*,.sk-facts>li,.sk-visit-grid>*,.sk-storefront,.sk-gal-grid>*,.sk-rev-head,.sk-faq>*,.sk-faq details,.sk-about-detail>*,.sk-artist-grid>*,.sk-booking>*):not(.is-in){transform:none}}
 
 /* ---------- Booking: treatment picker ----------
  * Her two menus as a segmented toggle, then the menu itself as rows (name, dotted leader, price), the way her
@@ -853,3 +852,12 @@ h1{overflow-wrap:normal;word-break:normal;hyphens:none}
 .sk-rev-photos-1 img{height:190px}
 @media(max-width:560px){.sk-rev-photos img{height:120px}.sk-rev-photos-1 img{height:160px}}
 .sk-rev-photos-1 img{width:100%;height:210px;object-position:center 40%}
+
+/* Audit fixes, 2026-12-07 */
+/* Phones: the header has no room for the language switch beside the wordmark; it lives in the menu panel there. */
+@media(max-width:480px){.sk-header-actions .sk-language{display:none}}
+/* One caption style for results everywhere: the gallery pairs match home's cards and the single photos. */
+.sk-res-cap{text-transform:none;letter-spacing:normal;font-family:var(--font-display);font-weight:500}
+.sk-gal-item figcaption{font-family:var(--font-display);font-size:20px;font-weight:500}
+/* Phones: gallery pairs one per row, so an odd stacked card never sits alone at half width. */
+@media(max-width:600px){.sk-gallery-page .sk-res-grid>*{grid-column:1/-1}}
