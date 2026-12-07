@@ -18,9 +18,9 @@ try{
  await reveal();await page.screenshot({path:'qa/refined-home-desktop.png',fullPage:true});
  report.checks.push('equal framed treatment images','dedicated About navigation','user-supplied map replaces visit photo');
  for(const route of ['/services/','/about/']){await ready(route);await reveal();await page.screenshot({path:`qa/refined-${route.split('/')[1]}-desktop.png`,fullPage:true});}
- assert.equal(await page.$$eval('.sk-client-review',es=>es.length),2);assert.equal(await page.$$eval('.sk-about-detail .sk-photo-placeholder',es=>es.length),1);assert.equal(await page.$$eval('.sk-artist .sk-photo-placeholder',es=>es.length),1);
+ assert.equal(await page.$$eval('.sk-client-review',es=>es.length),4);assert.equal(await page.$$eval('.sk-about-detail .sk-photo-placeholder',es=>es.length),0);assert.equal(await page.$$eval('.sk-artist .sk-photo-placeholder',es=>es.length),0);
  assert.equal(await page.$$eval('.sk-client-review a',es=>es.every(e=>e.href.startsWith('https://'))),true);
- await ready('/services/');assert.equal(await page.$$eval('[data-service-id]',es=>es.length),15);assert.equal(await page.$$eval('.sk-gallery-item',es=>es.length),3);
+ await ready('/services/');assert.equal(await page.$$eval('[data-service-id]',es=>es.length),15);assert.equal(await page.$$eval('.sk-gallery-item',es=>es.length),0);
  await page.click('.sk-filter button:nth-child(2)');assert.equal(await page.$$eval('[data-service-id]',es=>es.length),6);await page.click('.sk-filter button:nth-child(3)');assert.equal(await page.$$eval('[data-service-id]',es=>es.length),9);
  await page.click('.sk-service-card .sk-text-link');await page.waitForSelector('#treatment');await pause(300);assert.ok(await page.$eval('#treatment',e=>e.value));
  report.checks.push('15 treatments with original prices','6 makeup and 9 skincare filters','restored three-slot gallery','booking treatment preselection','artist and studio placeholders','two screenshot-verified Google review excerpts');

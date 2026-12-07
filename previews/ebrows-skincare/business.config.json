@@ -506,7 +506,7 @@
       "helpTitle": "Not sure where to start?",
       "requestShort": "Request",
       "reviewsTitle": "What clients say.",
-      "reviewsDescription": "Reviews from the studio’s Google listing.",
+      "reviewsDescription": "Rated 5.0 from 13 reviews on Google.",
       "reviewRead": "View on Google Maps",
       "googleReviews": "View on Google Maps",
       "mapTitle": "Google Map: 9613 Bolsa Avenue, Westminster",
@@ -627,7 +627,7 @@
       "helpTitle": "Bạn chưa biết nên chọn gì?",
       "requestShort": "Yêu cầu",
       "reviewsTitle": "Khách hàng nói gì.",
-      "reviewsDescription": "Đánh giá từ trang Google của studio.",
+      "reviewsDescription": "Được chấm 5.0 sao từ 13 đánh giá trên Google.",
       "reviewRead": "Xem trên Google Maps",
       "googleReviews": "Xem trên Google Maps",
       "mapTitle": "Bản đồ Google: 9613 Bolsa Avenue, Westminster",
@@ -644,17 +644,17 @@
   "aboutPhoto": null,
   "reviews": [
     {
-      "author": "Tiffany Phan",
-      "text": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve.",
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
       "sourceName": "Google Maps",
-      "sourceEvidence": "Screenshot 2026-12-05 at 1.21.13 AM.png",
-      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
-      "verifiedOn": "2026-12-05",
-      "excerpt": true,
       "originalLanguage": "en",
       "rating": 5,
-      "fullText": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve. It was so relaxing throughout and I loved how thorough Thuong cleansed and treated my skin with such care. I recommend her!!"
+      "sourceEvidence": "Google review screenshots supplied by Brian, 2026-12-06",
+      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
+      "verifiedOn": "2026-12-06",
+      "author": "Serena Wentzel",
+      "excerpt": true,
+      "text": "My eyebrows are naturally very sparse and now they are full and look very natural.",
+      "fullText": "I had an amazing experience getting microbladding done here! It was a very calm and relaxing process, and went very smoothly. My eyebrows are naturally very sparse and now they are full and look very natural. The microbladding blends in very naturally with my hairs. I’m so happy to have gotten this done."
     },
     {
       "author": "phuong to",
@@ -668,9 +668,35 @@
       "originalLanguage": "en",
       "rating": 5,
       "fullText": "It was amazing & pleasure experience to be a beauty client at EBrows Artistry. Mrs Truc was so professional with more than 20 years work experience. The result came out beautifully and definitely I would love to refer her to my community people. Also, there is good news for whoever elderly that have financial hardship, Mrs Truc will provide services free of charge and this is the best way for her to say thank you as the gift from the heart giving back to the her community🌸🌸🌸"
+    },
+    {
+      "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
+      "sourceName": "Google Maps",
+      "originalLanguage": "en",
+      "rating": 5,
+      "sourceEvidence": "Google review screenshots supplied by Brian, 2026-12-06",
+      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
+      "verifiedOn": "2026-12-06",
+      "author": "Jessica Pham",
+      "excerpt": false,
+      "text": "Love Truc.. She is so good with microblading, clean and very detailed.. Definitely recommend her. You will be pleased..",
+      "fullText": null
+    },
+    {
+      "author": "Tiffany Phan",
+      "text": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve.",
+      "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
+      "sourceName": "Google Maps",
+      "sourceEvidence": "Screenshot 2026-12-05 at 1.21.13 AM.png",
+      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
+      "verifiedOn": "2026-12-05",
+      "excerpt": true,
+      "originalLanguage": "en",
+      "rating": 5,
+      "fullText": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve. It was so relaxing throughout and I loved how thorough Thuong cleansed and treated my skin with such care. I recommend her!!"
     }
   ],
-  "reviewSourceNote": "Review text and five-star ratings transcribed from screenshots supplied by the user on 2026-12-05. Names and wording retained. Full text opens locally; Google links open the business listing, not individual review permalinks. Relative dates are omitted. These are client quotations, not independently verified studio policies or a live feed.",
+  "reviewSourceNote": "Review text and five-star ratings transcribed from screenshots supplied by the user on 2026-12-05. Names and wording retained. Full text opens locally; Google links open the business listing, not individual review permalinks. Relative dates are omitted. These are client quotations, not independently verified studio policies or a live feed. 2026-12-06: Serena Wentzel and Jessica Pham added from screenshots supplied by Brian; 5.0 from 13 Google reviews on that date. Not used: remy dang (student testimonial for her microblading classes), Julia Trieu (credits another artist), Miracle Wands (truncated).",
   "seo": {
     "home": {
       "title": "Ebrows Artistry | 3D Brows, Permanent Makeup & Facials in Westminster, CA",
@@ -704,5 +730,11 @@
   "geo": {
     "latitude": 33.7454674,
     "longitude": -117.9614881
+  },
+  "reviewSummary": {
+    "rating": 5.0,
+    "count": 13,
+    "source": "Google Business Profile",
+    "checkedOn": "2026-12-06"
   }
 }
