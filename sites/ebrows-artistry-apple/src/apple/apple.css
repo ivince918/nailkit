@@ -1,0 +1,143 @@
+/* Apple-design layer for the Ebrows copy. Everything is scoped to html.eb-apple,
+   which src/apple/fluid.js adds, and loads after the shared template styles.
+   Principles applied: instant press feedback, translucent chrome with scroll-edge
+   effects, materialising menus anchored to their trigger, size-specific type
+   tracking, and the three accessibility signals (motion, transparency, contrast). */
+
+.eb-apple{
+  --spring-ease:cubic-bezier(.2,.9,.25,1);      /* close match to a critically damped spring */
+  --material-light:rgba(245,240,231,.72);
+  --material-edge:rgba(255,255,255,.55);
+  --material-dark:rgba(40,29,22,.46);
+}
+
+/* ---------- Typography: tracking and leading change with size ---------- */
+.eb-apple .eb-site{font-feature-settings:'kern' 1;-webkit-font-smoothing:antialiased}
+.eb-apple .eb-site p{letter-spacing:.003em}
+.eb-apple .eb-editorial-hero .eb-editorial-copy h1{letter-spacing:-.035em;line-height:1.02}
+.eb-apple .eb-editorial-copy h1 em{letter-spacing:-.02em}
+.eb-apple .eb-calm:not(.eb-page-staff) h2{letter-spacing:-.03em;line-height:1.08}
+.eb-apple .eb-calm .eb-calm-service-card h3,
+.eb-apple .eb-editorial-menu-list h3{letter-spacing:-.022em}
+/* Small text: never below 14px, with a touch of positive tracking. */
+.eb-apple .eb-editorial-copy .eb-hero-location,
+.eb-apple .eb-hero-bottom>span,
+.eb-apple .eb-hero-bottom a,
+.eb-apple .eb-editorial-menu figcaption,
+.eb-apple .eb-editorial-menu-note,
+.eb-apple .eb-menu-index,
+.eb-apple .eb-footer-main p,
+.eb-apple .eb-footer-main a:not(.eb-brand),
+.eb-apple .eb-footer-main nav,
+.eb-apple .eb-footer-main h2,
+.eb-apple .eb-brand-specialties{font-size:.875rem!important;letter-spacing:.01em}
+.eb-apple .eb-footer-bottom{font-size:.8125rem;letter-spacing:.01em}
+.eb-apple .eb-hero-bottom a,.eb-apple .eb-hero-bottom>span{white-space:nowrap}
+@media(max-width:700px){
+  .eb-apple .eb-hero-bottom{gap:12px}
+  .eb-apple .eb-hero-bottom>span{font-size:.8125rem!important;padding:8px 11px;line-height:1.45}
+  .eb-apple .eb-hero-bottom a{font-size:.8125rem!important;gap:10px}
+}
+
+/* ---------- Materials: translucent, sticky header ---------- */
+.eb-apple .eb-calm.eb-site .eb-header{
+  position:sticky;top:0;z-index:40;
+  background:var(--material-light);
+  -webkit-backdrop-filter:blur(20px) saturate(180%);
+  backdrop-filter:blur(20px) saturate(180%);
+  border-bottom:1px solid transparent;
+  box-shadow:0 0 0 transparent;
+  transition:box-shadow .35s var(--spring-ease),border-color .35s var(--spring-ease);
+}
+.eb-apple .eb-calm.eb-site .eb-header nav{background:transparent}
+/* Scroll-edge effect: only once content actually passes beneath the bar. */
+.eb-apple.eb-scrolled .eb-calm.eb-site .eb-header{
+  border-bottom-color:rgba(109,72,53,.12);
+  box-shadow:0 10px 30px -18px rgba(48,37,31,.35);
+}
+
+/* Hero info chip: a dark material over the photograph. */
+.eb-apple .eb-hero-bottom>span{
+  background:var(--material-dark);
+  -webkit-backdrop-filter:blur(16px) saturate(160%);
+  backdrop-filter:blur(16px) saturate(160%);
+  border:1px solid rgba(255,245,232,.18);
+  border-radius:12px;padding:10px 14px;text-shadow:none;font-weight:500;
+}
+
+/* ---------- Response: feedback on press, at 100ms ---------- */
+.eb-apple .eb-site :is(.eb-button,.eb-text-link,.eb-header nav>a,.eb-filter-row button,.eb-faq-list summary,.eb-calm-service-card a,.eb-menu-toggle,.eb-hero-bottom a,.eb-editorial-menu-list>a){
+  transition:transform .32s var(--spring-ease),background-color .2s ease,border-color .2s ease,color .2s ease,opacity .2s ease;
+}
+.eb-apple .eb-site :is(.eb-button,.eb-filter-row button,.eb-menu-toggle):active{transform:scale(.97);transition-duration:.1s}
+.eb-apple .eb-site :is(.eb-text-link,.eb-header nav>a,.eb-calm-service-card a,.eb-hero-bottom a):active{opacity:.6;transition-duration:.1s}
+.eb-apple .eb-site .eb-faq-list summary:active{opacity:.65;transition-duration:.1s}
+.eb-apple .eb-site .eb-editorial-menu-list>a:active{transform:scale(.99);transition-duration:.1s}
+
+/* Buttons: softer continuous corners. */
+.eb-apple .eb-calm.eb-site .eb-button{border-radius:999px;padding-inline:24px}
+.eb-apple .eb-calm .eb-calm-service-card{border-radius:18px;transition:transform .45s var(--spring-ease),box-shadow .45s var(--spring-ease),border-color .2s}
+@media (hover:hover) and (pointer:fine){
+  .eb-apple .eb-calm .eb-calm-service-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -26px rgba(48,37,31,.45)}
+}
+.eb-apple .eb-calm .eb-address-panel,
+.eb-apple .eb-calm .eb-calm-menu-help,
+.eb-apple .eb-calm.eb-site .eb-book-form{border-radius:22px}
+.eb-apple .eb-editorial-menu figure img,
+.eb-apple .eb-calm .eb-about-portrait{border-radius:22px}
+
+/* ---------- Filter: segmented control with a travelling indicator ---------- */
+.eb-apple .eb-filter-row.has-indicator{position:relative;isolation:isolate}
+.eb-apple .eb-filter-indicator{
+  position:absolute;left:0;z-index:-1;pointer-events:none;
+  background:#e4d4c2;border:1px solid #87664b;border-radius:999px;box-sizing:border-box;
+}
+.eb-apple .eb-calm .eb-filter-row button{border-radius:999px}
+.eb-apple .eb-calm .eb-filter-row.has-indicator button.is-active{background:transparent;border-color:transparent}
+
+/* ---------- FAQ drawers (height is sprung in fluid.js) ---------- */
+.eb-apple .eb-faq-list details{will-change:auto}
+.eb-apple .eb-faq-list summary svg{transition:transform .4s var(--spring-ease)}
+.eb-apple .eb-faq-list details p{opacity:0;transform:translateY(-4px);transition:opacity .3s ease,transform .4s var(--spring-ease)}
+.eb-apple .eb-faq-list details.is-opening p,
+.eb-apple .eb-faq-list details[open]:not([style*='height']) p{opacity:1;transform:none}
+
+/* ---------- Mobile menu: materialise from the toggle, not from nowhere ---------- */
+@media(max-width:820px){
+  .eb-apple .eb-calm.eb-site .eb-header nav{
+    background:rgba(245,240,231,.86);
+    -webkit-backdrop-filter:blur(24px) saturate(180%);
+    backdrop-filter:blur(24px) saturate(180%);
+    border-radius:0 0 22px 22px;
+    box-shadow:0 24px 40px -22px rgba(48,37,31,.4);
+    transform-origin:top right;
+  }
+  .eb-apple .eb-calm.eb-site .eb-header nav.is-open{animation:eb-materialize .42s var(--spring-ease)}
+}
+@keyframes eb-materialize{
+  from{opacity:0;transform:scale(.96) translateY(-6px);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}
+  to{opacity:1;transform:none}
+}
+
+/* ---------- Reveals: shorter, smaller, never hiding the first screen ---------- */
+.eb-apple .eb-calm .reveal.is-in{animation-duration:.5s;animation-timing-function:var(--spring-ease)}
+.eb-apple .eb-page-heading,
+.eb-apple .eb-page-heading *{animation:none!important;opacity:1!important;transform:none!important}
+
+/* ---------- Accessibility signals ---------- */
+@media (prefers-reduced-motion:reduce){
+  .eb-apple .eb-site *{transition-property:opacity,background-color,border-color,color!important;transition-duration:.2s!important}
+  .eb-apple .eb-site :is(.eb-button,.eb-filter-row button,.eb-menu-toggle,.eb-editorial-menu-list>a):active{transform:none}
+  .eb-apple .eb-calm.eb-site .eb-header nav.is-open{animation:eb-fade .2s ease}
+}
+@keyframes eb-fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-transparency:reduce){
+  .eb-apple .eb-calm.eb-site .eb-header,
+  .eb-apple .eb-calm.eb-site .eb-header nav{background:#f5f0e7;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .eb-apple .eb-hero-bottom>span{background:#30251f;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media (prefers-contrast:more){
+  .eb-apple .eb-calm.eb-site .eb-header{background:#f5f0e7;border-bottom-color:#30251f}
+  .eb-apple .eb-hero-bottom>span{background:#20160f;border-color:#f5f0e7}
+  .eb-apple .eb-filter-indicator{border-color:#30251f}
+}

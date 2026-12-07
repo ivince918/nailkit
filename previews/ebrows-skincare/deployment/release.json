@@ -1,0 +1,11 @@
+{
+  "domain": "https://ebrows.buildtempest.com",
+  "worker": "ebrows-preview",
+  "previousVersion": "0cbdb758-5920-4312-a011-5a0b0b3db16a",
+  "source": "webdesign/previews/ebrows-skincare",
+  "booking": "Preview drafts only; existing API remains disabled",
+  "status": "published",
+  "version": "921d14a7-b6d1-4b45-99a3-f0459021f96b",
+  "publishedOn": "2026-12-05",
+  "change": "Readability pass: medium-weight descriptions, larger captions/prices/footer links, fuller headings, and legible mobile logo subtitle."
+}

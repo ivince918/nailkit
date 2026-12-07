@@ -13,7 +13,7 @@ const slug = process.argv[2]
 if (!slug) { console.error('Usage: npm run check -- <slug>'); process.exit(1) }
 
 const dir = path.join(sitesDir, slug)
-const cfgPath = path.join(dir, 'salon.config.json')
+const cfgPath = path.join(dir, 'business.config.json')
 if (!fs.existsSync(cfgPath)) { console.error(`No site "${slug}".`); process.exit(1) }
 const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'))
 
@@ -26,7 +26,7 @@ const SOURCE_NOTE = {
 }
 cfg.photoSource === 'owner'
   ? pass.push('Photos are owner-supplied')
-  : fail.push(`${SOURCE_NOTE[cfg.photoSource] || 'Photos are not owner-supplied.'} Replace sites/${slug}/public/photos/, then set "photoSource": "owner" in salon.config.json.`)
+  : fail.push(`${SOURCE_NOTE[cfg.photoSource] || 'Photos are not owner-supplied.'} Replace sites/${slug}/public/photos/, then set "photoSource": "owner" in business.config.json.`)
 
 cfg.photos?.length >= 6 ? pass.push(`${cfg.photos.length} photos`) : warn.push(`Only ${cfg.photos?.length ?? 0} photos — the gallery section stays hidden until there are 6+.`)
 

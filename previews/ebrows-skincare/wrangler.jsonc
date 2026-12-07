@@ -1,0 +1,19 @@
+{
+  "name": "ebrows-preview",
+  "account_id": "71f5bedc4017daa50ab53edc6fa04ea6",
+  "compatibility_date": "2026-12-03",
+  "main": "deployment/preview-worker.mjs",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "ebrows.buildtempest.com",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
+}

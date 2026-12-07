@@ -26,7 +26,7 @@ const server=http.createServer(async(req,res)=>{
     const url=new URL(req.url,`http://${host}`)
     if(req.method==='GET' && url.pathname==='/'){res.setHeader('Content-Type','text/html');return res.end(await fs.readFile(path.join(here,'index.html')))}
     if(req.method==='GET' && url.pathname==='/api/sites'){
-      const dirs=await fs.readdir(sitesDir);const sites=[];for(const slug of dirs){try{const c=JSON.parse(await fs.readFile(path.join(sitesDir,slug,'salon.config.json')));sites.push({slug,name:c.name})}catch{}}return json(res,200,sites)
+      const dirs=await fs.readdir(sitesDir);const sites=[];for(const slug of dirs){try{const c=JSON.parse(await fs.readFile(path.join(sitesDir,slug,'business.config.json')));sites.push({slug,name:c.name})}catch{}}return json(res,200,sites)
     }
     if(req.method==='GET' && url.pathname.startsWith('/api/jobs/'))return json(res,jobs.has(url.pathname.split('/').pop())?200:404,jobs.get(url.pathname.split('/').pop())||{error:'Job not found.'})
     if(req.method==='POST' && url.pathname==='/api/preview'){const data=await body(req);return json(res,200,{url:await servePreview(data.slug)})}
@@ -42,5 +42,5 @@ const server=http.createServer(async(req,res)=>{
     json(res,404,{error:'Not found.'})
   }catch(e){json(res,400,{error:e.message})}
 })
-const port=Number(process.env.NAILKIT_PORT||8892)
-server.listen(port,'127.0.0.1',()=>console.log(`NailKit Studio → http://127.0.0.1:${server.address().port}\nKeep this terminal running for local previews.`))
+const port=Number(process.env.WEBDESIGN_PORT||process.env.NAILKIT_PORT||8892)
+server.listen(port,'127.0.0.1',()=>console.log(`Webdesign Legacy Salon Studio → http://127.0.0.1:${server.address().port}\nKeep this terminal running for local previews.`))

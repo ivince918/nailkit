@@ -25,7 +25,7 @@ test('blank generation builds three pages without client imagery; repeated names
    const first=await createSalon(input);created.push(first.dir)
    const second=await createSalon(input);created.push(second.dir)
    assert.notEqual(first.slug,second.slug)
-   const c=JSON.parse(await fs.readFile(path.join(first.dir,'salon.config.json')))
+   const c=JSON.parse(await fs.readFile(path.join(first.dir,'business.config.json')))
    assert.deepEqual(c.photos,[]);assert.equal(c.heroImage,null);assert.deepEqual(c.reviews,[]);assert.equal(c.bookingDelivery,'preview');assert.equal(c.hours.length,1)
    for(const page of ['index.html','book/index.html','gallery/index.html']){const html=await fs.readFile(path.join(first.dir,'dist',page),'utf8');assert.match(html,/noindex/);assert.ok(!html.includes('Precious Nails'))}
  } finally {for(const dir of created){assert.ok(dir.startsWith(path.join(sitesDir,'builder-test-')));await fs.rm(dir,{recursive:true,force:true})}}
@@ -37,7 +37,7 @@ test('uploaded originals survive and requested hero leads the responsive image s
  let dir
  try{
    const result=await createSalon({listing:{name:`Builder Photo Test ${Date.now()}`,address:'123 Test Road, Test City, CA 90000',hours:{}},photos:[{data:'data:image/webp;base64,'+source.toString('base64'),alt:'Portrait'},{data:'data:image/webp;base64,'+hero.toString('base64'),hero:true,alt:'Chosen hero'}]});dir=result.dir
-   const c=JSON.parse(await fs.readFile(path.join(dir,'salon.config.json')))
+   const c=JSON.parse(await fs.readFile(path.join(dir,'business.config.json')))
    assert.equal(c.photos.length,2);assert.equal(c.heroImage.src,c.photos[0].src);assert.equal(c.photos[0].width,1672);assert.equal(c.photos[0].smallWidth,800)
    assert.deepEqual(await fs.readFile(path.join(dir,'source-images/01.webp')),hero)
  } finally {if(dir)await fs.rm(dir,{recursive:true,force:true})}

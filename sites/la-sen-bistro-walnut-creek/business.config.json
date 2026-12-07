@@ -1,0 +1,290 @@
+{
+  "name": "La Sen Bistro",
+  "design": "bistro",
+  "preview": true,
+  "address": {
+    "street": "1606 North Main Street",
+    "city": "Walnut Creek, CA 94596"
+  },
+  "phone": "(925) 448-8187",
+  "phoneRaw": "+19254488187",
+  "reservationPhone": "(925) 448-4147",
+  "reservationPhoneRaw": "+19254484147",
+  "email": "lasen.wc@gmail.com",
+  "bookingUrl": "https://www.opentable.com/restaurant/profile/729187",
+  "maps": "https://www.google.com/maps/search/?api=1&query=La+Sen+Bistro+1606+N+Main+St+Walnut+Creek",
+  "yelp": "https://www.yelp.com/biz/la-sen-bistro-walnut-creek",
+  "hours": {
+    "lunch": {
+      "days": "Wednesday–Sunday",
+      "time": "11:30 am–2:30 pm"
+    },
+    "dinner": {
+      "days": "Tuesday–Sunday",
+      "time": "5:00 pm–8:00 pm"
+    }
+  },
+  "story": "La Sen means “lotus leaves” in Vietnamese. Our cooking brings together French tradition, Vietnamese influences, and the diversity of the Bay Area. Here in Walnut Creek, that meeting of cultures finds a home at the table.",
+  "photos": [
+    {
+      "src": "/photos/duck.webp",
+      "small": "/photos/duck-sm.webp",
+      "width": 1536,
+      "title": "Magret de Canard Rôti",
+      "alt": "La Sen Bistro’s sliced roast duck breast with green beans, polenta and sauce",
+      "caption": "Roasted duck breast, bigarade sauce, polenta.",
+      "source": "https://www.lasenbistro.com/uploads/3/4/4/5/34451238/breassst_orig.jpeg"
+    },
+    {
+      "src": "/photos/onion-soup.webp",
+      "small": "/photos/onion-soup-sm.webp",
+      "width": 643,
+      "title": "Soupe à l’Oignon",
+      "alt": "La Sen Bistro’s French onion soup with a golden broiled cheese crust",
+      "caption": "A French classic, golden to the last spoonful.",
+      "source": "https://www.lasenbistro.com/uploads/3/4/4/5/34451238/fo_orig.jpeg"
+    },
+    {
+      "src": "/photos/scallops.webp",
+      "small": "/photos/scallops-sm.webp",
+      "width": 682,
+      "title": "Pan-seared Scallops",
+      "alt": "La Sen Bistro’s seared scallops with asparagus and mushroom cream sauce",
+      "caption": "Asparagus, morel cream, parsnip purée.",
+      "source": "https://www.lasenbistro.com/uploads/3/4/4/5/34451238/scallops_orig.jpeg"
+    }
+  ],
+  "menus": {
+    "dinner": [
+      {
+        "title": "Pour commencer",
+        "items": [
+          {
+            "name": "Beef Steak Tartare",
+            "price": 24,
+            "description": "Hand-cut beef ribeye, shallots, capers, anchovies, cognac, horseradish aioli, radishes, mustard seeds, parsley, quail egg, basil pesto & toast. Contains raw egg."
+          },
+          {
+            "name": "Pâté de Foie de Canard",
+            "price": 17,
+            "description": "Duck liver pâté with pistachio nuts, cornichons, toast & caramelized onion jam."
+          },
+          {
+            "name": "Escargot de Bourgogne",
+            "price": 16,
+            "description": "Escargot with garlic, butter & parsley."
+          },
+          {
+            "name": "Calamari Frits",
+            "price": 19,
+            "description": "Crispy calamari with garlic, red bell peppers, white onions & lemon anchovy sauce."
+          },
+          {
+            "name": "Soupe du Jour",
+            "price": 12,
+            "description": "Ask about today’s soup."
+          },
+          {
+            "name": "Soupe à l’Oignon",
+            "price": 14,
+            "description": "Traditional French onion soup with croutons & broiled Emmental cheese."
+          },
+          {
+            "name": "Salade de Confit de Canard",
+            "price": 18,
+            "description": "Mixed greens, duck confit, sliced apples, strawberries, pine nuts & balsamic vinaigrette."
+          },
+          {
+            "name": "Salade de Crabe",
+            "price": 18,
+            "description": "Mixed greens, sliced apples & Dungeness crab cake with lemon-caper tartar sauce."
+          },
+          {
+            "name": "Salade au Roquefort",
+            "price": 14,
+            "description": "Mixed greens, Roquefort, green apples, pistachios & champagne vinaigrette."
+          },
+          {
+            "name": "Salade de Poire",
+            "price": 14,
+            "description": "Mixed greens, pears, pine nuts, Parmesan & honey vinaigrette."
+          },
+          {
+            "name": "Salade de César",
+            "price": 14,
+            "description": "Romaine hearts, Parmesan, croutons & César dressing."
+          }
+        ]
+      },
+      {
+        "title": "Les plats",
+        "items": [
+          {
+            "name": "Confit de Canard",
+            "price": 34,
+            "description": "Duck confit, Porto demi-glace, mashed potatoes & seasonal vegetables."
+          },
+          {
+            "name": "Magret de Canard Rôti",
+            "price": 40,
+            "description": "Pan-roasted duck breast, bigarade sauce, polenta cake & seasonal vegetables."
+          },
+          {
+            "name": "Gâteau de Crabe",
+            "price": 34,
+            "description": "Dungeness crab cakes, mashed sweet potatoes, seasonal vegetables, tartar sauce & balsamic reduction."
+          },
+          {
+            "name": "Bœuf Bourguignon",
+            "price": 42,
+            "description": "Braised beef short ribs, red wine jus, potatoes, glazed pearl onion, button mushrooms, baby carrots & bacon."
+          },
+          {
+            "name": "Coq au Vin",
+            "price": 35,
+            "description": "Chicken leg marinated with red wine, bacon, carrots, mushrooms & potatoes."
+          },
+          {
+            "name": "Entrecôte",
+            "price": 59,
+            "description": "Grilled ribeye steak, Bordelaise sauce, mashed potatoes & seasonal vegetables."
+          },
+          {
+            "name": "Côtelettes d’Agneau Grillées",
+            "price": 57,
+            "description": "Roasted rack of lamb, tarragon lamb jus, roasted potatoes, pistachio salsa verde & seasonal vegetables."
+          },
+          {
+            "name": "Côtelettes de Porc",
+            "price": 35,
+            "description": "Grilled pork chop, Porto cherry demi-glace, polenta cake & seasonal vegetables."
+          },
+          {
+            "name": "Saumon Poêlé",
+            "price": 35,
+            "description": "Pan-seared salmon, olive tapenade, roasted garlic yogurt sauce, roasted potatoes & seasonal vegetables."
+          },
+          {
+            "name": "Scallops",
+            "price": 40,
+            "description": "Pan-seared scallops, asparagus, morel mushroom cream sauce & parsnip purée."
+          },
+          {
+            "name": "Vol-au-vent",
+            "price": 33,
+            "description": "Puff pastry with sautéed shrimp, flambéed with Pastis, mushroom cream sauce & sugar snap peas."
+          },
+          {
+            "name": "Moules Poulettes",
+            "price": 30,
+            "description": "Mussels in Pastis cream sauce with shallots, fennel & leek, served with garlic pommes frites."
+          },
+          {
+            "name": "Lasagnes au Bœuf",
+            "price": 29,
+            "description": "Ground beef & Gruyère lasagna, béchamel sauce & seasonal vegetables."
+          },
+          {
+            "name": "Ratatouille avec du gâteau polenta",
+            "price": 28,
+            "description": "Ratatouille, fried polenta cake, basil pesto, goat cheese, broccolini, roasted tomato sauce & balsamic reduction."
+          }
+        ]
+      }
+    ],
+    "lunch": [
+      {
+        "title": "Starters & salads",
+        "items": [
+          {
+            "name": "Pâté de Foie de Canard",
+            "price": 16,
+            "description": "Duck liver pâté, pistachios, cornichons, pear-fig mostarda & crostini."
+          },
+          {
+            "name": "Calamari Frits",
+            "price": 16,
+            "description": "Crispy calamari, garlic, red bell pepper, white onions & lemon anchovy sauce."
+          },
+          {
+            "name": "Escargot de Bourgogne",
+            "price": 16,
+            "description": "Escargot with garlic butter & parsley."
+          },
+          {
+            "name": "Soupe à l’Oignon",
+            "price": 12,
+            "description": "French onion soup, croutons & broiled Emmental cheese."
+          },
+          {
+            "name": "Soupe du Jour",
+            "price": 10,
+            "description": "Ask about today’s soup."
+          },
+          {
+            "name": "Salade de Poire",
+            "price": 12,
+            "description": "Mixed greens, pears, pine nuts, Parmesan & honey vinaigrette."
+          },
+          {
+            "name": "Salade au Roquefort",
+            "price": 12,
+            "description": "Mixed greens, Roquefort, green apples, pistachios & champagne vinaigrette."
+          },
+          {
+            "name": "Salade de Crabe",
+            "price": 16,
+            "description": "Mixed greens, apples & Dungeness crab cake with lemon-caper tartar sauce."
+          },
+          {
+            "name": "Salade de César",
+            "price": 12,
+            "description": "Romaine hearts, Parmesan, croutons & César dressing."
+          }
+        ]
+      },
+      {
+        "title": "Les plats",
+        "items": [
+          {
+            "name": "Confit de Canard",
+            "price": 28,
+            "description": "Duck confit, Porto demi-glace, sweet potatoes & seasonal vegetables."
+          },
+          {
+            "name": "Vol-au-vent",
+            "price": 28,
+            "description": "Puff pastry, sautéed shrimp, Pastis, mushroom cream sauce & sugar snap peas."
+          },
+          {
+            "name": "Poitrine de Poulet",
+            "price": 28,
+            "description": "Oven-roasted organic chicken breast, crisp skin, garlic pommes frites & mushroom cream sauce."
+          },
+          {
+            "name": "Moules Poulettes",
+            "price": 26,
+            "description": "Mussels in Pastis cream sauce with shallots, fennel & leek, served with garlic pommes frites."
+          },
+          {
+            "name": "Ratatouille",
+            "price": 24,
+            "description": "Ratatouille, fried polenta cake, basil pesto, goat cheese, broccolini, roasted tomato sauce & balsamic reduction."
+          },
+          {
+            "name": "Lasagnes au Bœuf",
+            "price": 24,
+            "description": "Ground beef & Gruyère lasagna, béchamel sauce & seasonal vegetables."
+          },
+          {
+            "name": "Steak Frites",
+            "price": 36,
+            "description": "Grilled flat iron steak, green peppercorn sauce, garlic fries & mixed green salad."
+          }
+        ]
+      }
+    ]
+  },
+  "industry": "restaurant",
+  "schemaType": "Restaurant"
+}

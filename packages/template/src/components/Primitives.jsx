@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useCallback } from 'react'
+import React, { useEffect, useState, useCallback, useRef } from 'react'
 import { Star, X, ChevronLeft, ChevronRight } from 'lucide-react'
 import { prefersReducedMotion } from '../hooks/useScrollReveal.js'
 
@@ -66,6 +66,14 @@ export function SectionHead({ title, blurb, center = true, className = '', as: T
 /** Full-screen photo viewer with keyboard nav. Mounted only while open. */
 export function Lightbox({ photos, index, onClose, onIndex }) {
   const reduce = prefersReducedMotion()
+  const dialog = useRef(null)
+  const closeButton = useRef(null)
+
+  useEffect(() => {
+    const previous = document.activeElement
+    closeButton.current?.focus({ preventScroll: true })
+    return () => previous?.focus({ preventScroll: true })
+  }, [])
 
   const step = useCallback(
     (dir) => onIndex((index + dir + photos.length) % photos.length),
@@ -74,6 +82,12 @@ export function Lightbox({ photos, index, onClose, onIndex }) {
 
   useEffect(() => {
     const onKey = (e) => {
+      if (e.key === 'Tab') {
+        const controls = [...dialog.current.querySelectorAll('button, a[href]')]
+        const first = controls[0], last = controls[controls.length - 1]
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus() }
+        if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus() }
+      }
       if (e.key === 'Escape') onClose()
       if (e.key === 'ArrowRight') step(1)
       if (e.key === 'ArrowLeft') step(-1)
@@ -91,13 +105,15 @@ export function Lightbox({ photos, index, onClose, onIndex }) {
 
   return (
     <div
-      className={`fixed inset-0 z-[90] flex items-center justify-center bg-black/92 p-4 ${reduce ? '' : 'lb-backdrop'}`}
+      ref={dialog}
+      className={`fixed inset-0 z-[90] flex items-center justify-center bg-black/[0.92] p-4 ${reduce ? '' : 'lb-backdrop'}`}
       role="dialog"
       aria-modal="true"
       aria-label="Photo viewer"
       onClick={onClose}
     >
       <button
+        ref={closeButton}
         onClick={onClose}
         aria-label="Close"
         className="absolute top-5 right-5 z-10 rounded-full bg-white/10 p-2.5 text-white hover:bg-white/20 transition"

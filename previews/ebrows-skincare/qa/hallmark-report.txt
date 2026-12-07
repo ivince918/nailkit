@@ -1,0 +1,11 @@
+render tier: 5 screenshots in /Users/vincentle/waterstorewebsite/nailkit/previews/ebrows-skincare/.hallmark/shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+/Users/vincentle/waterstorewebsite/nailkit/packages/template/src/designs/esthetics-skincare/skincare.css
+  REFLEX 24b :10 padding: 14px 20px (off the 4px scale) on .sk-button | fix: Use the 4px spacing scale
+  WARN 11 :12 image transforms on hover (.sk-treatment-feature:hover img) | fix: Imagery sits still; give the container the feedback
+  WARN F4 :13 2 filled primary-button recipes: .sk-button + .sk-filter button[aria-pressed=true] | fix: One filled primary per page; demote the rest to outline/quiet variants
+  WARN F15 :1 4 different column gaps across multi-column sections (24px, 48px, 80px, 96px) | fix: One column gap for every multi-column section
+  WARN F16 :1 browser surfaces unthemed: scrollbar-color | fix: Theme the parts you did not draw from the palette
+http://127.0.0.1:5196/
+  WAIVED 49b :1 [320px] link "9613 Bolsa Ave, Westminster, CA " wraps to 2 lines (a)
+  NOTE 58 :1 [1440px] 133 words on one screen (from y=3300) | fix: One idea per screen: cut to about 80 words, make the section an object
+sloplint: 0 FAIL, 1 REFLEX, 4 WARN, 1 WAIVED, 1 NOTE across 1 file(s) and 1 URL(s).

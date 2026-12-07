@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "equal framed treatment images",
+    "dedicated About navigation",
+    "user-supplied map replaces visit photo",
+    "15 treatments with original prices",
+    "6 makeup and 9 skincare filters",
+    "restored three-slot gallery",
+    "booking treatment preselection",
+    "artist and studio placeholders",
+    "three attributed review excerpts",
+    "no page overflow: 320, 375, 768, 1280, 1920 in EN and VI",
+    "language persistence on every updated route"
+  ],
+  "errors": [],
+  "passed": true
+}

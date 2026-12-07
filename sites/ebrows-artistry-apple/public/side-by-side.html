@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ebrows: original vs apple-design copy</title>
+<style>
+  :root{color-scheme:light;font-family:system-ui,sans-serif}
+  body{margin:0;background:#e9dfd1;color:#30251f;height:100vh;display:flex;flex-direction:column}
+  header{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:10px 16px;border-bottom:1px solid #d3c6b7;background:#f5f0e7}
+  header strong{font-weight:600;margin-right:auto}
+  nav{display:flex;flex-wrap:wrap;gap:6px}
+  button{font:inherit;font-size:13px;border:1px solid #a99079;background:#f5f0e7;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+  button[aria-pressed="true"]{background:#6d4835;color:#f5f0e7;border-color:#6d4835}
+  main{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;min-height:0}
+  section{display:flex;flex-direction:column;min-height:0;gap:6px}
+  h2{margin:0;font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px}
+  h2 img{width:18px;height:18px}
+  h2 a{font-weight:400;color:#6d4835;margin-left:auto}
+  .frame{flex:1;display:flex;justify-content:center;min-height:0;background:#d8cbbb;border-radius:10px;overflow:hidden}
+  iframe{border:0;background:#fff;height:100%;width:100%}
+  body.mobile iframe{width:390px;max-width:100%}
+</style>
+</head>
+<body>
+<header>
+  <strong>Ebrows: original vs apple-design copy</strong>
+  <nav aria-label="Page">
+    <button data-path="/" aria-pressed="true">Home</button>
+    <button data-path="/services/">Services</button>
+    <button data-path="/about/">About</button>
+    <button data-path="/contact/">Visit</button>
+    <button data-path="/book/">Book</button>
+  </nav>
+  <nav aria-label="Width">
+    <button data-mode="desktop" aria-pressed="true">Desktop</button>
+    <button data-mode="mobile">Phone</button>
+  </nav>
+</header>
+<main>
+  <section>
+    <h2><img src="http://127.0.0.1:5184/favicon.svg" alt="">Original · :5184<a id="la" href="http://127.0.0.1:5184/" target="_blank">open</a></h2>
+    <div class="frame"><iframe id="a" title="Original site" src="http://127.0.0.1:5184/"></iframe></div>
+  </section>
+  <section>
+    <h2><img src="/favicon.svg" alt="">Apple-design copy · :5186<a id="lb" href="http://127.0.0.1:5186/" target="_blank">open</a></h2>
+    <div class="frame"><iframe id="b" title="Apple-design copy" src="http://127.0.0.1:5186/"></iframe></div>
+  </section>
+</main>
+<script>
+  const A = 'http://127.0.0.1:5184', B = 'http://127.0.0.1:5186';
+  document.querySelectorAll('[data-path]').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-path]').forEach(b => b.setAttribute('aria-pressed', b === btn));
+    const p = btn.dataset.path;
+    a.src = A + p; b.src = B + p; la.href = A + p; lb.href = B + p;
+  }));
+  document.querySelectorAll('[data-mode]').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b === btn));
+    document.body.classList.toggle('mobile', btn.dataset.mode === 'mobile');
+  }));
+</script>
+</body>
+</html>

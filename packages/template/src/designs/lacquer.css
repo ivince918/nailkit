@@ -1,0 +1,218 @@
+/* The lacquer direction is opt-in; existing client designs retain their styles. */
+.salon-site[data-design="lacquer"] { padding-bottom:0; }
+.salon-site[data-design="lacquer"] .lacquer-hero { padding:0; }
+.lacquer-site { color:var(--ink); background:var(--bg); font-family:var(--font-body); --lacquer-plum:#9f303c; --lacquer-pink:#f2bdca; --lacquer-sage:#d5caea; --band:var(--bg); --surface:#fff9ea; }
+.lacquer-site h1,.lacquer-site h2,.lacquer-site h3,.lacquer-wordmark { font-family:var(--font-display); font-weight:700; letter-spacing:-.045em; }
+.lacquer-site h2 { font-size:clamp(42px,5vw,72px); line-height:1.02; }
+.lacquer-site em { font-weight:inherit; font-style:normal; }
+.lacquer-site p { text-wrap:pretty; }
+.lacquer-site img { display:block; }
+.lacquer-site a,.lacquer-site button { -webkit-tap-highlight-color:transparent; }
+.lacquer-site a:focus-visible,.lacquer-site button:focus-visible,.lacquer-site summary:focus-visible { outline:2px solid #802734; outline-offset:5px; }
+.lacquer-site button { cursor:pointer; }
+.lacquer-site section[id] { scroll-margin-top:25px; }
+.lacquer-eyebrow { font-family:var(--font-body); font-size:10px; line-height:1.5; font-weight:600; letter-spacing:.15em; text-transform:uppercase; }
+.lacquer-topline { display:flex; justify-content:space-between; padding:10px 4.5%; background:var(--bg); color:var(--ink); border-bottom:1px solid var(--line); font-size:9px; letter-spacing:.09em; }
+.lacquer-topline a { display:flex; align-items:center; gap:7px; }
+.lacquer-header { display:flex; justify-content:space-between; align-items:center; gap:28px; padding:22px 4.5%; border-bottom:1px solid var(--line); position:relative; z-index:20; box-shadow:none!important; }
+.lacquer-wordmark { display:inline-flex; flex-direction:column; font-size:28px; line-height:.92; flex-shrink:0; }
+.lacquer-wordmark span:last-child { margin-left:13px; }
+.lacquer-wordmark i { font-size:20px; font-weight:600; }
+.lacquer-nav { display:flex; gap:32px; align-items:center; }
+.lacquer-nav a { font-size:12px; padding:8px 0; position:relative; }
+.lacquer-nav a::after { content:''; position:absolute; bottom:2px; left:0; width:0; height:1px; background:currentColor; transition:width .25s; }
+.lacquer-nav a:hover::after,.lacquer-nav a[aria-current]::after { width:100%; }
+.lacquer-button { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; background:var(--lacquer-plum); color:var(--bg); padding:16px 23px; font-size:12px; font-weight:600; border-radius:999px; transition:background .2s,transform .2s; }
+.lacquer-button:hover { background:#802734; transform:translateY(-2px); }
+.lacquer-header-cta { padding:13px 18px; font-size:11px; gap:25px; }
+.lacquer-text-link { display:inline-flex; align-items:center; gap:16px; font-size:12px; border-bottom:1px solid var(--line); padding-bottom:5px; }
+.lacquer-text-link:hover { border-color:currentColor; }
+.lacquer-menu-toggle { display:none; }
+.lacquer-hero { display:grid; grid-template-columns:50% 50%; margin:auto; overflow:hidden; min-height:660px; background:var(--bg); }
+.lacquer-hero-copy { padding:50px 6% 38px 9%; position:relative; z-index:2; }
+.lacquer-hero h1 { font-size:clamp(65px,6.9vw,107px); line-height:.98; margin:25px -15px 0 0; letter-spacing:-.04em; font-weight:700; }
+.lacquer-hero h1 em { color:var(--ink); font-style:normal; }
+.lacquer-hero-sub { font-size:15px; line-height:1.65; max-width:330px; margin-top:25px; color:var(--muted); }
+.lacquer-hero-actions { margin-top:25px; display:flex; align-items:center; flex-wrap:wrap; gap:24px; }
+.lacquer-swatch-picker { margin-top:30px; }
+.lacquer-swatch-picker>.lacquer-eyebrow { font-size:9px; letter-spacing:.12em; }
+.lacquer-swatches { display:flex; gap:13px; margin:22px 0 0 6px; align-items:flex-end; }
+.lacquer-swatches button { width:53px; height:103px; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; gap:10px; padding:6px 4px 11px; background:#fff9e9; border-radius:26px 26px 10px 10px; border:1px solid #b49c7130; box-shadow:inset 1px 1px 0 #fff,4px 9px 9px #70462822; transform:rotate(-13deg); transform-origin:50% 90%; transition:transform .4s,box-shadow .4s; }
+.lacquer-swatches button:nth-child(2) { transform:rotate(-6deg); }.lacquer-swatches button:nth-child(3) { transform:rotate(0deg); }.lacquer-swatches button:nth-child(4) { transform:rotate(6deg); }.lacquer-swatches button:nth-child(5) { transform:rotate(13deg); }
+.lacquer-nail-swatch { display:block; width:40px; height:63px; flex-shrink:0; background:var(--swatch); border-radius:50% 50% 38% 38%; border:1px solid #56314822; box-shadow:inset 5px 2px 7px #ffffff88,inset -5px -3px 6px #34203030,0 3px 2px #62443525; position:relative; }
+.lacquer-nail-swatch::before { content:''; position:absolute; width:5px; height:26px; left:8px; top:10px; border-radius:50%; background:#ffffffbb; filter:blur(.5px); }
+.lacquer-swatches button:hover { transform:translateY(-9px) rotate(0); box-shadow:6px 15px 12px #70462825; }
+.lacquer-swatches button.is-active { transform:translateY(-8px) rotate(-3deg); outline:1.5px solid var(--ink); outline-offset:4px; }
+.lacquer-swatch-number { font-size:8px; font-weight:700; letter-spacing:.12em; }
+.lacquer-selected-shade { display:block; font-size:11px; margin-top:22px; }
+.lacquer-selected-shade>span { color:var(--muted); }
+.lacquer-hero-art { position:relative; min-height:660px; isolation:isolate; background:var(--mood-surface); transition:background .6s; }
+.lacquer-counter-backdrop { position:absolute; width:100%; height:100%; object-fit:cover; object-position:center; inset:0; z-index:-2; filter:grayscale(1); mix-blend-mode:luminosity; opacity:.65; }
+.lacquer-counter-wash { position:absolute; inset:0; z-index:-1; background:var(--mood-surface); opacity:1; mix-blend-mode:color; transition:background .6s; }
+.lacquer-hero-art[data-counter-tint="none"] { background:var(--bg); }
+.lacquer-hero-art[data-counter-tint="none"] .lacquer-counter-backdrop { filter:none; mix-blend-mode:normal; opacity:1; }
+.lacquer-counter-label { position:absolute; left:25px; top:23px; color:#4b2944; }
+.lacquer-counter-label>span { display:block; font-size:8px; letter-spacing:.17em; }
+.lacquer-counter-label>strong { display:block; font-family:var(--font-display); font-size:14px; margin-top:3px; font-weight:600; }
+.lacquer-photo-index { position:absolute; top:25px; right:25px; font-size:8px; letter-spacing:.1em; color:#4b2944; }
+.lacquer-photo-index>span:first-child { display:none; }
+.lacquer-main-photo { position:absolute; z-index:2; top:85px; left:17%; width:60%; padding:10px 10px 0; margin:0; background:#fff6e4; transform:rotate(7deg); box-shadow:12px 18px 25px #3d1d4438; animation:lacquer-photo-float 9s ease-in-out infinite; }
+.lacquer-main-photo>button { display:block; width:100%; position:relative; overflow:hidden; background:var(--lacquer-pink); }
+.lacquer-main-photo img { width:100%; aspect-ratio:4/5; object-fit:cover; animation:lacquer-photo-in .65s ease-out both; }
+.lacquer-photo-open { position:absolute; bottom:10px; right:10px; width:31px; height:31px; display:grid; place-items:center; background:var(--bg); border-radius:50%; transition:transform .3s; }
+.lacquer-main-photo button:hover .lacquer-photo-open { transform:rotate(45deg); }
+.lacquer-main-photo figcaption { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:14px 2px 16px; }
+.lacquer-main-photo figcaption span:first-child { font-family:var(--font-display); font-size:17px; font-weight:700; letter-spacing:-.04em; }
+.lacquer-main-photo figcaption span:last-child { font-size:7px; color:var(--muted); text-align:right; max-width:80px; }
+
+
+
+
+.lacquer-vertical-note { position:absolute; left:25px; bottom:20px; font-size:8px; letter-spacing:.12em; color:#4b2944; }
+.lacquer-counter-seal { position:absolute; z-index:4; right:8%; top:49%; width:112px; height:112px; background:var(--bg); border-radius:50%; color:var(--ink); border:1px solid currentColor; outline:5px solid var(--bg); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; transform:rotate(13deg); box-shadow:5px 8px 16px #41223025; }
+.lacquer-counter-seal>span { font-size:7px; letter-spacing:.07em; }.lacquer-counter-seal>strong { font:700 24px var(--font-display); letter-spacing:-.06em; }
+@keyframes lacquer-photo-float { 0%,100% { transform:translateY(0) rotate(7deg); } 50% { transform:translateY(-8px) rotate(5deg); } }
+.lacquer-enter { animation:lacquer-enter .9s ease-out both; }
+.lacquer-enter:nth-child(2) { animation-delay:.09s; }.lacquer-enter:nth-child(3) { animation-delay:.16s; }.lacquer-enter:nth-child(4) { animation-delay:.23s; }.lacquer-enter:nth-child(5) { animation-delay:.3s; }
+.lacquer-manifesto { padding:30px 4.5%; display:flex; align-items:center; justify-content:space-between; gap:30px; border-block:1px solid var(--line); background:var(--bg); color:var(--ink); }
+.lacquer-manifesto>span { font-size:9px; letter-spacing:.12em; flex-shrink:0; }
+.lacquer-manifesto>p { font-family:var(--font-display); font-size:29px; font-weight:700; line-height:1.2; letter-spacing:-.05em; }
+.lacquer-manifesto>a { flex-shrink:0; padding:8px; }
+.salon-site[data-design="lacquer"] .lacquer-section { padding:85px 4.5%; }
+.lacquer-section-heading { display:flex; justify-content:space-between; align-items:flex-end; gap:40px; margin-bottom:40px; }
+.lacquer-section-heading h2 { margin-top:17px; }
+.lacquer-section-aside { max-width:270px; padding-bottom:5px; }
+.lacquer-section-aside>p { font-size:13px; line-height:1.8; color:var(--muted); }
+.lacquer-section-aside .lacquer-text-link { margin-top:17px; }
+.lacquer-photo-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px; align-items:start; }
+.lacquer-photo-grid figure { background:#fff9ea; padding:9px 9px 15px; box-shadow:5px 9px 14px #77432b16; transform:rotate(-2deg); }
+.lacquer-photo-grid figure:nth-child(even) { margin-top:45px; transform:rotate(3deg); }
+.lacquer-photo-grid button { display:block; width:100%; overflow:hidden; position:relative; }
+.lacquer-photo-grid img { width:100%; height:auto; transition:transform .8s; }
+.lacquer-photo-grid button:hover img { transform:scale(1.03); }
+.lacquer-gallery-open { position:absolute; right:12px; bottom:12px; background:var(--bg); width:33px; height:33px; border-radius:50%; display:grid; place-items:center; opacity:0; transition:opacity .2s; }
+.lacquer-photo-grid button:hover .lacquer-gallery-open,.lacquer-photo-grid button:focus-visible .lacquer-gallery-open { opacity:1; }
+.lacquer-photo-grid figcaption { display:flex; flex-direction:column; gap:6px; padding-top:14px; }
+.lacquer-photo-grid figcaption>span:first-child { font-size:11px; }.lacquer-photo-grid figcaption>span:last-child { font-size:9px; color:var(--muted); }
+.lacquer-treatments { display:grid; grid-template-columns:1fr 1.2fr; gap:8%; background:var(--bg); border-top:1px solid var(--line); }
+.lacquer-treatment-intro h2 { margin-top:20px; font-size:clamp(44px,5vw,70px); }
+.lacquer-treatment-intro>p:not(.lacquer-eyebrow) { font-size:13px; line-height:1.8; max-width:330px; margin-top:23px; color:var(--muted); }
+.lacquer-location-tabs { display:flex; margin-top:30px; border-bottom:1px solid var(--line); }
+.lacquer-location-tabs button { text-align:left; padding:14px 15px 14px 0; width:50%; border-bottom:2px solid transparent; opacity:.6; }
+.lacquer-location-tabs button[aria-pressed=true] { opacity:1; border-bottom-color:var(--ink); }
+.lacquer-location-tabs button>span { font-size:12px; display:block; }.lacquer-location-tabs small { font-size:9px; display:block; margin-top:5px; }
+.lacquer-treatment-intro>.lacquer-price-note { font-size:10px!important; margin-top:17px!important; }
+.lacquer-menu-list { padding:25px 30px; background:var(--bg); box-shadow:9px 11px 0 #b7677526; border-radius:5px; }
+.lacquer-menu-row { border-top:1px solid var(--line); }.lacquer-menu-row:last-child { border-bottom:1px solid var(--line); }
+.lacquer-menu-row h3>button { font-weight:600; width:100%; padding:25px 0; display:flex; align-items:center; gap:23px; text-align:left; font-size:28px; letter-spacing:-.04em; }
+.lacquer-menu-number { font:9px var(--font-body); align-self:center; color:var(--muted); }
+.lacquer-menu-row h3 svg { margin-left:auto; flex-shrink:0; }
+.lacquer-menu-row ul { margin:0 0 0 38px; list-style:none; padding:0; }
+.lacquer-menu-row li a { display:flex; gap:20px; justify-content:space-between; font-size:13px; line-height:1.6; padding:12px 0; color:var(--muted); }
+.lacquer-menu-row li a svg { flex-shrink:0; margin-top:3px; }.lacquer-menu-row li a:hover { color:var(--ink); }
+.lacquer-menu-book { display:flex; align-items:center; gap:17px; font-size:11px; margin:20px 0 27px 38px; }
+.lacquer-location-intro { max-width:280px; color:var(--muted); font-size:13px; line-height:1.8; padding-bottom:5px; }
+.lacquer-locations { background:var(--bg); border-top:1px solid var(--line); }
+.lacquer-address-grid { display:grid; grid-template-columns:1fr 1fr; gap:8%; }
+.lacquer-address { border-top:2px solid var(--ink); padding-top:24px; }
+.lacquer-address-top { display:flex; align-items:center; justify-content:space-between; }
+.lacquer-address-number { font:italic 35px var(--font-display); color:var(--ink); }.lacquer-address-top .lacquer-eyebrow { font-size:9px; }
+.lacquer-address h3 { font-size:40px; margin-top:25px; }
+.lacquer-street { display:block; font-size:13px; line-height:1.8; color:var(--muted); margin-top:18px; }.lacquer-street svg { display:inline; margin-left:9px; }
+.lacquer-phone { display:inline-block; font-size:13px; margin-top:16px; border-bottom:1px solid var(--line); }
+.lacquer-hours { margin-top:25px; border-block:1px solid var(--line); }
+.lacquer-hours summary { display:flex; justify-content:space-between; padding:18px 0; font-size:11px; cursor:pointer; list-style:none; }.lacquer-hours summary::-webkit-details-marker { display:none; }
+.lacquer-hours[open] summary>svg { transform:rotate(45deg); }
+.lacquer-hours dl { padding-bottom:17px; }.lacquer-hours dl>div { display:flex; justify-content:space-between; padding:6px 0; font-size:11px; color:var(--muted); }
+.lacquer-address-actions { display:flex; align-items:center; gap:24px; margin-top:27px; flex-wrap:wrap; }
+.salon-site[data-design="lacquer"] .lacquer-closing { background:var(--bg); color:var(--ink); border-block:1px solid var(--line); position:relative; overflow:hidden; text-align:center; padding:65px 24px 75px; }
+.lacquer-closing h2 { font-size:clamp(58px,7.5vw,108px); margin:20px 0 30px; position:relative; z-index:1; }
+.lacquer-closing .lacquer-button { background:var(--ink); color:var(--bg); position:relative; z-index:1; }
+.lacquer-closing-mark { position:absolute; font:italic 500px/.8 var(--font-display); opacity:.06; left:-30px; bottom:-65px; pointer-events:none; }
+.lacquer-footer { padding:42px 4.5% 24px; }
+.lacquer-footer-main { display:flex; justify-content:space-between; align-items:center; gap:30px; padding-bottom:35px; }
+.lacquer-footer-main p { font-size:12px; color:var(--muted); }.lacquer-footer-main>div { display:flex; gap:25px; font-size:11px; }
+.lacquer-footer-bottom { display:flex; justify-content:space-between; gap:25px; border-top:1px solid var(--line); padding-top:22px; font-size:9px; color:var(--muted); }
+/* Page-wide cream grounds the shared color-counter details. */
+.lacquer-site #gallery { background:var(--bg); padding:65px 4.5% 80px; }
+.lacquer-page-intro { display:flex; align-items:center; justify-content:space-between; gap:50px; }
+.lacquer-page-intro>div:first-child { max-width:740px; }
+.lacquer-page-intro h1 { font-size:clamp(52px,6.8vw,90px); line-height:1.02; margin-top:18px; max-width:650px; }
+.lacquer-page-description { color:var(--muted); max-width:480px; font-size:15px; line-height:1.8; margin-top:24px; }
+.lacquer-palette-mark { display:flex; gap:13px; padding:20px; flex-shrink:0; }
+.lacquer-palette-mark .lacquer-nail-swatch { transform:rotate(-14deg); width:33px; height:55px; }
+.lacquer-palette-mark .lacquer-nail-swatch:nth-child(2) { transform:translateY(-8px) rotate(-7deg); }
+.lacquer-palette-mark .lacquer-nail-swatch:nth-child(3) { transform:translateY(-12px); }
+.lacquer-palette-mark .lacquer-nail-swatch:nth-child(4) { transform:translateY(-8px) rotate(7deg); }
+.lacquer-palette-mark .lacquer-nail-swatch:nth-child(5) { transform:rotate(14deg); }
+.lacquer-gallery-toolbar { display:flex; align-items:center; justify-content:space-between; gap:20px; border-block:1px solid var(--line); margin:45px 0 35px; padding:20px 0; }
+.lacquer-site .gallery-filters { margin:0; justify-content:flex-start; }
+.lacquer-site .chip { border-radius:999px; padding:12px 19px; transition:background .2s,transform .2s; }
+.lacquer-site .chip:hover { transform:translateY(-2px); }
+.lacquer-site .chip-on,.lacquer-site .chip-accent { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+.lacquer-gallery-prints { columns:3; column-gap:30px; padding:10px 5px; }
+.lacquer-gallery-print { display:inline-block; width:100%; margin-bottom:30px; background:var(--surface); padding:10px 10px 18px; box-shadow:4px 7px 16px #77432b20; border:1px solid #9f303c12; animation:lacquer-enter .65s both; }
+.lacquer-gallery-print>button { display:block; width:100%; overflow:hidden; position:relative; }
+.lacquer-gallery-print img { width:100%; height:auto; transition:transform .6s; }
+.lacquer-gallery-print>button:hover img { transform:scale(1.035); }
+.lacquer-gallery-print .lacquer-gallery-open { opacity:1; }
+.lacquer-gallery-print figcaption { padding:15px 3px 0; display:flex; flex-direction:column; gap:5px; font-size:12px; }
+.lacquer-gallery-print figcaption>span:last-child { font-size:10px; color:var(--muted); }
+.lacquer-book-page { position:relative; padding-top:40px; }
+.lacquer-book-page>.lacquer-palette-mark { justify-content:center; padding-bottom:5px; }
+.lacquer-site .location-book-heading { padding:15px 4.5% 36px; max-width:1100px; }
+.lacquer-site .location-book-heading h1 { font-size:clamp(48px,6.2vw,80px); line-height:1.02; max-width:780px; margin:20px auto 0; }
+.lacquer-site .location-book-heading .eyebrow { font-size:10px; letter-spacing:.15em; }
+.lacquer-site .location-picker { max-width:800px; gap:24px; margin-top:35px; }
+.lacquer-site .location-picker button { background:var(--surface); border-radius:8px; padding:25px 42px 25px 25px; box-shadow:4px 6px 0 #9f303c12; transition:transform .25s,box-shadow .25s; }
+.lacquer-site .location-picker button:hover { transform:translateY(-3px); }
+.lacquer-site .location-picker button[aria-pressed=true] { border-color:var(--ink); box-shadow:4px 6px 0 #9f303c30; }
+.lacquer-site .location-picker strong { font-size:29px; font-weight:700; letter-spacing:-.045em; }
+.lacquer-site .location-picker button[aria-pressed=true]::before { content:''; width:8px; height:8px; background:var(--ink); border-radius:50%; position:absolute; right:17px; top:15px; }
+.lacquer-site #booking { background:var(--bg)!important; padding:40px 4.5% 70px; border-top:1px solid var(--line); }
+.lacquer-site #booking h2 { font-size:clamp(36px,4.2vw,56px); line-height:1.08; }
+.lacquer-site .booking-form { margin-top:35px; }
+.lacquer-site .booking-form>.card { background:var(--surface); border-radius:10px; border:1px solid var(--line); box-shadow:8px 12px 0 #9f303c12; }
+.lacquer-site .booking-form legend { font-family:var(--font-display); font-size:23px; font-weight:700; letter-spacing:-.025em; text-transform:none; color:var(--ink); }
+.lacquer-site .booking-summary { border-radius:6px; border:1px solid var(--line); background:var(--surface); }
+.lacquer-site .booking-summary strong { font-weight:700; }
+.lacquer-site .input { border-radius:6px; }
+.lacquer-site .input:focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+.lacquer-site .booking-days button { border-radius:20px 20px 7px 7px; }
+.lacquer-site .btn { border-radius:999px; }
+.lacquer-site .external-booking { background:var(--surface); border-radius:10px; border:1px solid var(--line); box-shadow:8px 12px 0 #9f303c12; }
+.lacquer-site .preview-note { background:transparent; border-color:var(--line); color:var(--muted); }
+@keyframes lacquer-enter { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+@keyframes lacquer-photo-in { from { opacity:.2; transform:scale(1.025); } to { opacity:1; transform:scale(1); } }
+@media(min-width:1500px) { .lacquer-hero-copy { padding-top:70px; }.lacquer-hero,.lacquer-hero-art { min-height:740px; }.lacquer-main-photo { width:50%; left:20%; }.salon-site[data-design="lacquer"] .lacquer-section { padding-inline:max(4.5%,calc((100vw - 1456px)/2)); } }
+@media(max-width:1100px) { .lacquer-nav { gap:20px; }.lacquer-hero-copy { padding-top:42px; padding-left:9%; }.lacquer-hero h1 { font-size:7.1vw; }.lacquer-hero-sub { font-size:14px; }.lacquer-hero-actions { gap:18px; }.lacquer-hero-actions .lacquer-button { padding:14px 18px; gap:16px; }.lacquer-hero-actions .lacquer-text-link { font-size:11px; }.lacquer-main-photo { width:65%; left:12%; top:94px; }.lacquer-counter-seal { right:6%; top:54%; width:100px; height:100px; }.lacquer-swatches { gap:10px; }.lacquer-swatches button { width:47px; }.lacquer-nail-swatch { width:36px; }.lacquer-manifesto>p { font-size:26px; }.salon-site[data-design="lacquer"] .lacquer-section { padding-block:65px; }.lacquer-treatments { gap:6%; }.lacquer-menu-list { padding:20px; }.lacquer-address h3 { font-size:34px; }.lacquer-footer-main>div { gap:18px; } }
+@media(max-width:760px) {
+  .lacquer-topline { padding:9px 5%; font-size:7px; letter-spacing:.06em; }.lacquer-topline a { font-size:7px; }
+  .lacquer-header { padding:18px 5%; gap:15px; flex-wrap:wrap; }.lacquer-wordmark { font-size:24px; }.lacquer-wordmark i { font-size:18px; }
+  .lacquer-header-cta { margin-left:auto; padding:11px 13px; font-size:10px; gap:14px; }.lacquer-menu-toggle { display:flex; padding:7px; }
+  .lacquer-nav { display:none; order:4; flex-basis:100%; flex-direction:column; align-items:flex-start; gap:0; padding-top:15px; border-top:1px solid var(--line); }.lacquer-nav.is-open { display:flex; }.lacquer-nav a { width:100%; padding:12px 0; }
+  .lacquer-hero { display:flex; flex-direction:column; }.lacquer-hero-copy { padding:34px 6% 30px; }.lacquer-hero h1 { font-size:clamp(59px,12.2vw,88px); margin:20px 0 0; line-height:.98; }.lacquer-hero-copy>.lacquer-eyebrow { font-size:8px; }.lacquer-hero-sub { font-size:13px; max-width:315px; margin-top:20px; }.lacquer-hero-actions { margin-top:22px; gap:22px; }.lacquer-swatch-picker { margin-top:28px; }.lacquer-swatches { gap:12px; margin-top:21px; }.lacquer-swatches button { width:47px; height:94px; }.lacquer-nail-swatch { width:36px; height:55px; }.lacquer-swatch-number { font-size:7px; }.lacquer-selected-shade { font-size:10px; margin-top:20px; }
+  .lacquer-hero-art { min-height:580px; padding:0; }.lacquer-main-photo { top:75px; left:21%; width:50%; max-width:290px; }.lacquer-counter-backdrop { object-position:center 65%; }.lacquer-photo-index { font-size:7px; top:22px; right:20px; }.lacquer-counter-label { top:20px; left:20px; }.lacquer-counter-label>span { font-size:7px; }.lacquer-counter-label>strong { font-size:13px; }.lacquer-main-photo figcaption>span:first-child { font-size:15px; }.lacquer-main-photo figcaption>span:last-child { font-size:6px; max-width:63px; }.lacquer-main-photo figcaption { padding:11px 0 13px; }.lacquer-counter-seal { width:98px; height:98px; right:8%; top:47%; }.lacquer-counter-seal>strong { font-size:23px; }.lacquer-counter-seal>span { font-size:6px; }.lacquer-vertical-note { font-size:7px; left:20px; bottom:20px; }
+  .lacquer-manifesto { padding:23px 6%; gap:13px; flex-wrap:wrap; }.lacquer-manifesto>span { width:100%; font-size:7px; }.lacquer-manifesto>p { font-size:27px; max-width:82%; line-height:1.1; }.lacquer-manifesto>a { margin-left:auto; }
+  .salon-site[data-design="lacquer"] .lacquer-section { padding:49px 6%; }.lacquer-section-heading { display:block; margin-bottom:30px; }.lacquer-section-heading h2 { font-size:43px; margin-top:14px; line-height:1.02; }.lacquer-section-aside { margin-top:20px; max-width:100%; }.lacquer-section-aside>p { font-size:12px; max-width:300px; }.lacquer-section-aside .lacquer-text-link { font-size:11px; }.lacquer-section .lacquer-eyebrow { font-size:8px; }
+  .lacquer-photo-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:25px 15px; }.lacquer-photo-grid figure { padding:6px 6px 12px; }.lacquer-photo-grid figure:nth-child(even) { margin-top:32px; }.lacquer-photo-grid figcaption { gap:4px; padding-top:10px; }.lacquer-photo-grid figcaption>span:first-child { font-size:9px; }.lacquer-photo-grid figcaption>span:last-child { font-size:8px; }.lacquer-gallery-open { opacity:1; width:26px; height:26px; right:8px; bottom:8px; }.lacquer-gallery-open svg { width:14px; }
+  .lacquer-treatments { grid-template-columns:1fr; gap:35px; }.lacquer-treatment-intro h2 { font-size:49px; }.lacquer-treatment-intro>p:not(.lacquer-eyebrow) { font-size:12px; }.lacquer-location-tabs { max-width:440px; }.lacquer-menu-row h3>button { font-size:25px; padding:21px 0; gap:15px; }.lacquer-menu-row li a { font-size:12px; }.lacquer-menu-list { padding:8px 20px; }.lacquer-menu-row:first-child { border-top:0; }.lacquer-menu-row:last-child { border-bottom:0; }.lacquer-menu-row ul { margin-left:28px; }
+  .lacquer-location-intro { margin-top:20px; font-size:12px; }.lacquer-address-grid { grid-template-columns:1fr; gap:43px; }.lacquer-address h3 { font-size:34px; margin-top:18px; }.lacquer-address-top .lacquer-eyebrow { font-size:8px; }.lacquer-address-actions { gap:22px; }.lacquer-address-actions .lacquer-button { font-size:11px; padding:15px 18px; }.lacquer-address-actions .lacquer-text-link { font-size:11px; }
+  .salon-site[data-design="lacquer"] .lacquer-closing { padding:45px 6% 50px; }.lacquer-closing>.lacquer-eyebrow { font-size:8px; }.lacquer-closing h2 { font-size:55px; line-height:1; }.lacquer-closing .lacquer-button { font-size:11px; }.lacquer-closing-mark { font-size:320px; left:-70px; }
+  .lacquer-footer { padding:32px 6% 22px; }.lacquer-footer-main { flex-wrap:wrap; gap:25px; padding-bottom:26px; }.lacquer-footer-main>p { font-size:10px; max-width:145px; margin-left:auto; text-align:right; }.lacquer-footer-main>div { width:100%; justify-content:space-between; font-size:10px; }.lacquer-footer-bottom { flex-wrap:wrap; gap:15px; font-size:8px; }.lacquer-footer-bottom>span:nth-child(2) { order:3; width:100%; }.lacquer-footer-bottom>a { margin-left:auto; }
+  .lacquer-site #gallery { padding:40px 6%; }.lacquer-site .masonry { column-gap:12px; }.lacquer-site .masonry-item { margin-bottom:12px; }.lacquer-site .gallery-filters { gap:6px; }.lacquer-site .gallery-filters .chip { font-size:10px; padding:9px 10px; }.lacquer-site .gallery-location-label { font-size:7px; left:7px; bottom:7px; padding:5px 7px; }
+  .lacquer-site .location-book-heading { padding:40px 6% 25px; }.lacquer-site .location-book-heading h1 { font-size:46px; }.lacquer-site .location-picker strong { font-size:19px; }.lacquer-site .location-book-heading>p:not(.eyebrow) { font-size:13px; }.lacquer-site .external-booking .display { font-size:31px; }
+}
+@media(max-width:370px) { .lacquer-header { gap:8px; }.lacquer-wordmark { font-size:21px; }.lacquer-header-cta { font-size:9px; gap:7px; padding:10px; }.lacquer-hero h1 { font-size:54px; }.lacquer-hero-actions { gap:15px; }.lacquer-swatches { gap:9px; }.lacquer-swatches button { width:44px; }.lacquer-hero-art { min-height:510px; }.lacquer-main-photo { width:57%; left:17%; }.lacquer-counter-seal { top:48%; width:86px; height:86px; }.lacquer-counter-seal>strong { font-size:21px; }.lacquer-closing h2 { font-size:48px; } }
+@media(max-width:900px) {
+  .lacquer-page-intro { gap:20px; }.lacquer-page-intro>.lacquer-palette-mark { gap:7px; padding:0; }.lacquer-page-intro .lacquer-nail-swatch { width:25px; height:43px; }.lacquer-page-intro .lacquer-nail-swatch::before { left:5px; width:3px; height:18px; }
+  .lacquer-gallery-toolbar { align-items:flex-start; flex-direction:column; }.lacquer-gallery-prints { column-gap:20px; }.lacquer-site .location-picker strong { font-size:25px; }
+}
+@media(max-width:600px) {
+  .lacquer-page-intro { flex-direction:column-reverse; align-items:flex-start; gap:20px; }.lacquer-page-intro>.lacquer-palette-mark { padding:10px 0; }.lacquer-page-intro h1 { font-size:52px; }.lacquer-page-description { font-size:13px; margin-top:20px; }
+  .lacquer-gallery-toolbar { margin-top:30px; gap:15px; }.lacquer-gallery-toolbar>.lacquer-eyebrow { font-size:8px; }.lacquer-site .gallery-filters { flex-wrap:wrap; gap:8px; }.lacquer-site .gallery-filters .chip { padding:10px 12px; font-size:11px; }
+  .lacquer-gallery-prints { columns:2; column-gap:15px; padding:0; }.lacquer-gallery-print { padding:6px 6px 12px; margin-bottom:18px; }.lacquer-gallery-print figcaption { font-size:10px; padding:12px 1px 0; }.lacquer-gallery-print figcaption>span:last-child { font-size:8px; }
+  .lacquer-book-page { padding-top:30px; }.lacquer-site .location-book-heading { padding:15px 6% 30px; }.lacquer-site .location-book-heading h1 { font-size:49px; }.lacquer-site .location-picker { gap:12px; }.lacquer-site .location-picker button { padding:20px 12px; }.lacquer-site .location-picker strong { font-size:23px; line-height:1.1; display:block; }.lacquer-site .location-picker button>span { font-size:8px; letter-spacing:.08em; }
+  .lacquer-site #booking { padding:35px 6% 50px; }.lacquer-site #booking h2 { font-size:36px; }.lacquer-site #booking .max-w-2xl>p { font-size:13px; }.lacquer-site .booking-form>.card { box-shadow:5px 7px 0 #9f303c12; }.lacquer-site .booking-form legend { font-size:22px; }.lacquer-site .booking-form .chip { font-size:12px; padding:10px 13px; }
+}
+@media(prefers-reduced-motion:reduce) { .lacquer-site *,.lacquer-site *::before,.lacquer-site *::after { animation:none!important; transition:none!important; }.lacquer-enter { opacity:1; }.lacquer-photo-grid button:hover img { transform:none; } }

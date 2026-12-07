@@ -11,7 +11,8 @@ const PageContext = createContext({ page: 'home', links: {} })
 export function linksFor(config, page = 'home') {
   const base = page === 'home' ? '' : '/'
   const pages = config.pages || {}
-  const book = config.bookingUrl || pages.book || `${base}#booking`
+  const localBook = pages.book && config.locationId ? `${pages.book}?location=${encodeURIComponent(config.locationId)}` : pages.book
+  const book = config.bookingUrl || localBook || `${base}#booking`
   return {
     home: page === 'home' ? '#top' : '/',
     services: `${base}#services`,
@@ -23,7 +24,7 @@ export function linksFor(config, page = 'home') {
     /** Deep link that preselects one service on the request form. */
     bookService: (label) =>
       config.bookingUrl ? config.bookingUrl
-      : pages.book ? `${pages.book}?service=${encodeURIComponent(label)}`
+      : localBook ? `${localBook}${localBook.includes('?') ? '&' : '?'}service=${encodeURIComponent(label)}`
       : `${base}#booking`,
   }
 }

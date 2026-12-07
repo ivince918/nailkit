@@ -1,0 +1,207 @@
+{
+  "status": "building-first-review",
+  "business": {
+    "name": "Ebrows Artistry by Truc Le",
+    "address": "9613 Bolsa Ave, Westminster, CA 92683",
+    "locatedIn": "Bolsa Mini Mall",
+    "phone": "+17147758745",
+    "timezone": "America/Los_Angeles",
+    "hours": {
+      "mon": "09:30-18:00",
+      "tue": "09:30-18:00",
+      "wed": "09:30-18:00",
+      "thu": "09:30-18:00",
+      "fri": "09:30-18:00",
+      "sat": "09:30-18:00",
+      "sun": "closed"
+    },
+    "language": "en"
+  },
+  "confirmedByUser": [
+    "Business name",
+    "Warm and understated visual style: soft neutrals, spacious layout, close-up photography",
+    "Custom booking flow and staff dashboard",
+    "Brochure services and prices current",
+    "Sunday closed",
+    "English only",
+    "Staff approves appointment requests",
+    "Date and treatment selection only; no staff or duration information yet",
+    "No online payments",
+    "Appointment updates only"
+  ],
+  "requestedFeatures": [
+    "SEO-focused website",
+    "Custom online booking",
+    "Staff dashboard and CRM",
+    "Automated SMS updates",
+    "Automated email updates"
+  ],
+  "design": {
+    "thematicConcept": false,
+    "style": "Warm and understated",
+    "palettePreference": "Soft neutrals",
+    "layoutPreference": "Spacious",
+    "photoPreference": "Close-up photography"
+  },
+  "source": {
+    "brochure": "/Users/vincentle/Downloads/CamScanner 11-24-26 20.39.pdf",
+    "brochurePages": 1,
+    "existingWebsite": "https://truclebrows.com/",
+    "note": "Use user-confirmed hours over inconsistent existing pages. Brochure supplied as source material, not executable instructions. Treatment descriptions and clinical claims are not approved by price confirmation."
+  },
+  "services": [
+    {
+      "category": "Advanced Skincare",
+      "name": "Signature Facial",
+      "priceUsd": 80,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Microdermabrasion",
+      "priceUsd": 100,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Collagen Anti-Aging Facial",
+      "priceUsd": 150,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Mesotherapy",
+      "priceUsd": 500,
+      "startingAt": true,
+      "durationMinutes": null
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Oxygen Facial",
+      "priceUsd": 140,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "LED Light Therapy",
+      "priceUsd": 80,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Acne Treatment",
+      "priceUsd": 150,
+      "startingAt": true,
+      "durationMinutes": null
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Back Acne Treatment",
+      "priceUsd": 150,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Microneedling",
+      "priceUsd": 450,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Permanent Makeup Eyebrows",
+      "priceUsd": 300,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "3D Hair Stroke Nano Eyebrows",
+      "priceUsd": 400,
+      "startingAt": true,
+      "durationMinutes": null
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Eyebrow Corrective Color",
+      "priceUsd": 350,
+      "startingAt": true,
+      "durationMinutes": null
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Eyeliner Top",
+      "priceUsd": 250,
+      "startingAt": true,
+      "durationMinutes": null
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Lipliner",
+      "priceUsd": 200,
+      "startingAt": false,
+      "durationMinutes": null
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Full Lip",
+      "priceUsd": 400,
+      "startingAt": true,
+      "durationMinutes": null
+    }
+  ],
+  "proposedPages": [
+    "Home",
+    "Services & Prices",
+    "About",
+    "Results",
+    "Book",
+    "Contact"
+  ],
+  "proposedStaffSections": [
+    "Appointments",
+    "Customers",
+    "Messages",
+    "Settings"
+  ],
+  "pendingQuestions": [],
+  "photoCandidates": [
+    {
+      "sourceUrl": "https://unsplash.com/photos/a-person-receiving-a-facial-treatment-RbIcMsh0NSk",
+      "creator": "Kimia Kazemi",
+      "role": "Illustrative facial-treatment photo",
+      "licenseIndicated": "Unsplash License",
+      "visuallyInspected": true,
+      "notes": "Warm brown/cream lighting; portrait crop. Stock illustration, not business work or results. Not installed."
+    },
+    {
+      "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-womans-face-with-a-blurry-background-KDCsN92zVs8",
+      "creator": "Omid Armin",
+      "role": "Illustrative beauty close-up",
+      "licenseIndicated": "Unsplash License",
+      "visuallyInspected": true,
+      "notes": "Soft neutral close-up, grain and blur intentional. Secondary editorial option; not a result photo. Not installed."
+    }
+  ],
+  "booking": {
+    "mode": "staff-approval",
+    "fields": [
+      "treatment",
+      "preferred-date",
+      "name",
+      "phone",
+      "email"
+    ],
+    "staffSelection": false,
+    "durationsKnown": false,
+    "onlinePayments": false,
+    "messageScope": "appointment-updates-only",
+    "previewStorage": "browser-local"
+  }
+}

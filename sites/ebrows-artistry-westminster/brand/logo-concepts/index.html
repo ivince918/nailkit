@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ebrows logo concepts</title>
+<style>
+  @font-face{font-family:Newsreader;src:url(../../public/fonts/newsreader.ttf)}
+  @font-face{font-family:'DM Sans';src:url(../../public/fonts/dm-sans.ttf)}
+  :root{--ink:#30251f;--brown:#6d4835;--cream:#f5f0e7;--line:#d8cbbb}
+  body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 'DM Sans',system-ui,sans-serif}
+  main{max-width:1080px;margin:0 auto;padding:32px 16px 64px}
+  h1{font:400 34px/1.1 Newsreader,serif;letter-spacing:-.02em;margin:0 0 8px}
+  .lede{max-width:62ch;margin:0 0 40px;color:#5b4a3f}
+  article{border-top:1px solid var(--line);padding:32px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px}
+  h2{font:400 26px/1.15 Newsreader,serif;margin:0 0 6px;letter-spacing:-.015em}
+  .tag{font-size:13px;color:#7a6556;margin:0 0 12px}
+  .tag b{color:var(--brown)}
+  p{margin:0 0 10px;max-width:56ch}
+  .board{display:grid;gap:12px}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .tile{border-radius:14px;display:grid;place-items:center;aspect-ratio:1}
+  .light{background:var(--cream)} .dark{background:var(--brown)}
+  .tile img{width:78%}
+  .lock{border-radius:14px;padding:18px 20px}
+  .lock img{width:100%;display:block}
+  .sizes{display:flex;align-items:flex-end;gap:18px;padding:14px 4px;flex-wrap:wrap}
+  .sizes figure{margin:0;text-align:center;font-size:12px;color:#7a6556}
+  .sizes img{display:block;margin:0 auto 6px;border-radius:22%}
+  .tab{display:inline-flex;align-items:center;gap:8px;background:#ececec;border-radius:9px 9px 0 0;padding:7px 14px 7px 10px;font-size:13px}
+  .tab img{width:16px;height:16px;border-radius:3px}
+  .wm{border-radius:14px;padding:44px 8%;display:grid;place-items:center}
+  .wm img{width:100%;max-width:620px}
+  .photo{background:url(../../public/photos/facial.webp) center 40%/cover;position:relative;padding:72px 8%}
+  .photo::before{content:"";position:absolute;inset:0;background:rgba(48,37,31,.28);border-radius:14px}
+  .photo img{position:relative}
+  .credit{font-size:12px;color:#7a6556;margin:6px 0 0}
+  .wms{display:grid;gap:12px;margin:0 0 8px}
+  @media(max-width:760px){article{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Ebrows Artistry: three logo directions</h1>
+  <p class="lede">The usual brow-studio logo is one smooth arch over a letter. These start from what Truc actually does: nano strokes that follow the direction hair grows, drawn to measured lines.</p>
+
+  <section style="border-top:1px solid var(--line);padding:32px 0">
+    <h2>Wordmarks</h2>
+    <p class="tag"><b>New:</b> type-led, like your two references</p>
+    <p>"Ebrows" set large in a display serif, with "Artistry by Truc Le" tracked out in Jost underneath. Each has one detail drawn by hand on top of the font, the way the references have the droplet and the swash.</p>
+    <h3 style="font:400 20px Newsreader,serif;margin:28px 0 4px">Bodoni Moda, with a brow growing from the b</h3>
+    <p>High-contrast and fashion-y, like Arvela. The b's stem grows a brow: thickest at the head, arching over "rows" and thinning to a single hair above the s.</p>
+    <div class="wms">
+      <div class="wm light"><img src="wordmark-bodoni/on-light.svg" alt="Ebrows wordmark in Bodoni Moda, dark on cream"></div>
+      <div class="pair"><div class="wm dark"><img src="wordmark-bodoni/on-dark.svg" alt="Ebrows wordmark in Bodoni Moda, cream on brown"></div><div class="wm photo"><img src="wordmark-bodoni/on-dark.svg" alt="Ebrows wordmark over a facial photograph"></div></div>
+    </div>
+    <h3 style="font:400 20px Newsreader,serif;margin:28px 0 4px">Italiana, with a joined e and one hair stroke</h3>
+    <p>Lighter and airier, like the "beauty" mark. The e's crossbar runs on into the b, and the b's stem ends in one tapered nano hair stroke instead of a plain top.</p>
+    <div class="wms">
+      <div class="wm light"><img src="wordmark-italiana/on-light.svg" alt="Ebrows wordmark in Italiana, dark on cream"></div>
+      <div class="pair"><div class="wm dark"><img src="wordmark-italiana/on-dark.svg" alt="Ebrows wordmark in Italiana, cream on brown"></div><div class="wm photo"><img src="wordmark-italiana/on-dark.svg" alt="Ebrows wordmark over a facial photograph"></div></div>
+    </div>
+    <p class="credit">Photo: Kimia Kazemi on Unsplash, the illustrative image already used on the site. Fonts: Bodoni Moda, Italiana and Jost, all under the SIL Open Font License, so they are free to use in a logo.</p>
+  </section>
+
+  <article>
+    <div>
+      <h2>Hair growth</h2>
+      <p class="tag"><b>Recommended</b></p>
+      <p>A real brow isn't one arch. The hairs at the inner end stand up, the middle ones lean up and out in two layers, and the tail hairs fall away. The mark is that pattern, drawn in individual tapered strokes, which is exactly what a 3D hair-stroke nano brow is.</p>
+      <p>Only this studio's specialty explains it. At 16px it softens into a brow-shaped band, but by 32px you can see the separate strokes.</p>
+    </div>
+    <div class="board">
+      <div class="pair"><div class="tile light"><img src="hair-growth/mark-on-light.svg" alt="Hair growth mark, dark on cream"></div><div class="tile dark"><img src="hair-growth/mark-on-dark.svg" alt="Hair growth mark, cream on brown"></div></div>
+      <div class="lock light"><img src="hair-growth/lockup-on-light.svg" alt="Hair growth lockup on cream"></div>
+      <div class="lock dark"><img src="hair-growth/lockup-on-dark.svg" alt="Hair growth lockup on brown"></div>
+      <div class="sizes"><figure><img src="hair-growth/icon.svg" width="16" height="16" alt="">16</figure><figure><img src="hair-growth/icon.svg" width="32" height="32" alt="">32</figure><figure><img src="hair-growth/icon.svg" width="64" height="64" alt="">64</figure><figure><img src="hair-growth/icon.svg" width="120" height="120" alt="">App icon</figure><span class="tab"><img src="hair-growth/icon.svg" alt="">Ebrows Artistry</span></div>
+    </div>
+  </article>
+
+  <article>
+    <div>
+      <h2>Mapping</h2>
+      <p class="tag">The precision option</p>
+      <p>Before any pigment goes in, a brow is measured: guide lines from the side of the nose to the head, the arch and the tail, between a top and a bottom rail. The mark is that pre-draw, the outline plus the measured points.</p>
+      <p>It says "measured to your face". The guide lines drop out at small sizes. Watch out: at 16px the solid brow comes close to a well-known sportswear swoosh.</p>
+    </div>
+    <div class="board">
+      <div class="pair"><div class="tile light"><img src="mapping/mark-on-light.svg" alt="Mapping mark, dark on cream"></div><div class="tile dark"><img src="mapping/mark-on-dark.svg" alt="Mapping mark, cream on brown"></div></div>
+      <div class="lock light"><img src="mapping/lockup-on-light.svg" alt="Mapping lockup on cream"></div>
+      <div class="lock dark"><img src="mapping/lockup-on-dark.svg" alt="Mapping lockup on brown"></div>
+      <div class="sizes"><figure><img src="mapping/icon.svg" width="16" height="16" alt="">16</figure><figure><img src="mapping/icon.svg" width="32" height="32" alt="">32</figure><figure><img src="mapping/icon.svg" width="64" height="64" alt="">64</figure><figure><img src="mapping/icon.svg" width="120" height="120" alt="">App icon</figure><span class="tab"><img src="mapping/icon.svg" alt="">Ebrows Artistry</span></div>
+    </div>
+  </article>
+
+  <article>
+    <div>
+      <h2>One pass</h2>
+      <p class="tag">The safe option, close to today's mark</p>
+      <p>A lowercase e with a single tapered stroke above it. It is the current brow-over-e idea, cleaned up. It is the clearest at favicon size and the most familiar, which is also its weakness: it could belong to any brow bar.</p>
+    </div>
+    <div class="board">
+      <div class="pair"><div class="tile light"><img src="one-pass/mark-on-light.svg" alt="One pass mark, dark on cream"></div><div class="tile dark"><img src="one-pass/mark-on-dark.svg" alt="One pass mark, cream on brown"></div></div>
+      <div class="lock light"><img src="one-pass/lockup-on-light.svg" alt="One pass lockup on cream"></div>
+      <div class="lock dark"><img src="one-pass/lockup-on-dark.svg" alt="One pass lockup on brown"></div>
+      <div class="sizes"><figure><img src="one-pass/icon.svg" width="16" height="16" alt="">16</figure><figure><img src="one-pass/icon.svg" width="32" height="32" alt="">32</figure><figure><img src="one-pass/icon.svg" width="64" height="64" alt="">64</figure><figure><img src="one-pass/icon.svg" width="120" height="120" alt="">App icon</figure><span class="tab"><img src="one-pass/icon.svg" alt="">Ebrows Artistry</span></div>
+    </div>
+  </article>
+</main>
+</body>
+</html>

@@ -5,7 +5,7 @@ import {
   CalendarCheck, Star, Wind, Eye, Zap, Accessibility, CreditCard, Car, Wifi,
 } from 'lucide-react'
 
-/** String keys in salon.config.json map to real components here. */
+/** String keys in business.config.json map to real components here. */
 export const ICONS = {
   sparkles: Sparkles, hand: Hand, footprints: Footprints, palette: Palette,
   heart: Heart, leaf: Leaf, shield: ShieldCheck, clock: Clock, award: Award,

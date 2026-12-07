@@ -46,7 +46,7 @@ export function SalonIntro({ config, phase, onSkip }) {
       <div className="intro-stage">
         <div className="intro-emblem" aria-hidden="true">
           <span className="intro-orbit" /><span className="intro-orbit orbit-two" />
-          <svg viewBox="0 0 100 140" className="intro-nail"><defs><linearGradient id="polish" x1="0" x2="1"><stop stopColor="#bb8467"/><stop offset=".5" stopColor="#f4d9bd"/><stop offset="1" stopColor="#c08f76"/></linearGradient></defs><path className="nail-outline" d="M15 110V47C15 0 85 0 85 47V110Q50 134 15 110Z"/><path className="nail-fill" d="M15 110V47C15 0 85 0 85 47V110Q50 134 15 110Z"/><path className="nail-shine" d="M29 82V47Q29 26 44 24"/></svg>
+          <svg viewBox="0 0 100 140" className="intro-nail"><defs><linearGradient id="polish" x1="0" x2="1"><stop style={{stopColor:'var(--polish-a,#bb8467)'}}/><stop offset=".5" style={{stopColor:'var(--polish-b,#f4d9bd)'}}/><stop offset="1" style={{stopColor:'var(--polish-a,#c08f76)'}}/></linearGradient></defs><path className="nail-outline" d="M15 110V47C15 0 85 0 85 47V110Q50 134 15 110Z"/><path className="nail-fill" d="M15 110V47C15 0 85 0 85 47V110Q50 134 15 110Z"/><path className="nail-shine" d="M29 82V47Q29 26 44 24"/></svg>
           <span className="intro-initial">{initialsFor(config.name)}</span><span className="intro-sparkle">✧</span>
         </div>
         <h2 className="intro-name">{config.name.split(' ').map((word,i)=><span key={i} style={{'--i':i}}>{word} </span>)}</h2>

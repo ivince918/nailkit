@@ -47,6 +47,8 @@ function Frame({ theme }) {
       return <polygon points="24,1.6 45,13 45,35 24,46.4 3,35 3,13" {...stroke} strokeWidth={1.4} />
     case 'terracotta-warm': // arch, like a shopfront doorway
       return <path d="M4 46V22a20 20 0 0 1 40 0v24" {...stroke} strokeLinecap="round" />
+    case 'juniper-blush': // tall oval, like a salon mirror
+      return <ellipse cx="24" cy="24" rx="19" ry="22.4" {...stroke} strokeWidth={1} />
     default: // pearl-clean — circle with a fine baseline rule
       return (
         <>
@@ -67,7 +69,7 @@ export function Monogram({ config, size = 38, className = '' }) {
       width={size}
       height={size}
       className={`shrink-0 ${className}`}
-      style={{ color: 'var(--accent)' }}
+      style={{ color: 'var(--detail, var(--accent))' }}
       role="img"
       aria-label={`${config.name} monogram`}
     >
@@ -98,7 +100,7 @@ export function Monogram({ config, size = 38, className = '' }) {
 export function Masthead({ config, variant = 'nav', className = '' }) {
   const { name, address } = config
   const { links } = usePage()
-  const locality = [address?.city, address?.state].filter(Boolean).join(', ')
+  const locality = config.locations?.length > 1 ? config.locations.map(l => l.address.city).join(' · ') : [address?.city, address?.state].filter(Boolean).join(', ')
 
   if (variant === 'stacked') {
     return (

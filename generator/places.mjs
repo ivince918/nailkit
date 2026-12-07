@@ -26,7 +26,7 @@ function requireKey() {
       'GOOGLE_MAPS_API_KEY is not set.\n' +
       '  1. console.cloud.google.com -> enable "Places API (New)"\n' +
       '  2. Credentials -> Create API key\n' +
-      '  3. echo "GOOGLE_MAPS_API_KEY=..." >> nailkit/.env\n' +
+      '  3. echo "GOOGLE_MAPS_API_KEY=..." >> webdesign/.env\n' +
       'Or run with --manual to skip the API entirely.'
     )
   }

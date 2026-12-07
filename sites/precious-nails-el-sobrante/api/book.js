@@ -1,4 +1,4 @@
-import config from '../salon.config.json' with { type: 'json' }
+import config from '../business.config.json' with { type: 'json' }
 
 /*
  * Booking request -> SMS to the salon.

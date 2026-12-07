@@ -1,0 +1,13 @@
+{
+  "originalUrl": "http://127.0.0.1:5174/",
+  "eyebrow": "A FRESH SET. A FEELING.",
+  "headline": ["A little color.", "A lot of you."],
+  "intro": "The soft pink you always come back to. The bold set you finally try. A little time for whatever feels like you.",
+  "shades": [
+    {"name":"Red hot", "detail":"A little bold goes a long way.", "color":"#ba303d", "tint":"#f1d2c4", "filter":"none", "photo":"/photos/08.webp", "short":"Red"},
+    {"name":"Soft spot", "detail":"Soft pink. A favorite for a reason.", "color":"#df9cae", "tint":"#f3dce0", "filter":"saturate(.35) brightness(1.55)", "photo":"/photos/02.webp", "short":"Pink"},
+    {"name":"Blue mood", "detail":"A softer shade of statement.", "color":"#8eafca", "tint":"#dbe5e7", "filter":"hue-rotate(185deg) saturate(.38) brightness(1.35)", "photo":"/photos/04.webp", "short":"Blue"},
+    {"name":"After hours", "detail":"A little drama, down to the details.", "color":"#8e4e9f", "tint":"#e5d7e7", "filter":"hue-rotate(285deg) saturate(.58)", "photo":"/photos/03.webp", "short":"Violet"},
+    {"name":"French affair", "detail":"A familiar classic. Your own little twist.", "color":"#e4d4bb", "tint":"#eee2ce", "filter":"saturate(.08) sepia(.25) brightness(1.9)", "photo":"/photos/01.webp", "short":"French"}
+  ]
+}

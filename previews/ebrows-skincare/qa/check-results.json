@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "concurrentChanges": [
+    "sites/ebrows-artistry-westminster/business.config.json",
+    "sites/ebrows-artistry-westminster/README.md",
+    "packages/template/src/designs/esthetics/CalmDesign.jsx",
+    "packages/template/src/designs/esthetics/EstheticsSite.jsx",
+    "packages/template/src/designs/esthetics/requests.mjs"
+  ],
+  "viewportWidths": [
+    320,
+    375,
+    1280,
+    1920
+  ],
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "routes": 6,
+  "services": 15,
+  "checks": [
+    "category filters",
+    "treatment preselection",
+    "draft validation",
+    "Sunday rejection",
+    "language persistence",
+    "form survives language change",
+    "translated draft",
+    "mobile keyboard menu and Escape focus restoration",
+    "keyboard language toggle",
+    "reduced motion",
+    "no-JS content",
+    "original-file changes reported separately",
+    "no browser errors"
+  ]
+}

@@ -6,7 +6,7 @@ export default {
   content: [
     './index.html',
     './src/**/*.{js,jsx}',
-    './salon.config.json',
+    './business.config.json',
     '../../packages/template/src/**/*.{js,jsx}',
   ],
 }

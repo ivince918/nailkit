@@ -1,0 +1,4 @@
+/Users/vincentle/waterstorewebsite/nailkit/packages/template/src/designs/esthetics-skincare/skincare.css
+  ANSWERED F4 :16 2 filled primary-button recipes: .sk-button + .sk-filter button[aria-pressed=true]
+  ANSWERED F15 :1 4 different column gaps across multi-column sections (24px, 48px, 80px, 96px)
+sloplint: 0 FAIL, 0 WARN, 2 ANSWERED across 1 file(s).

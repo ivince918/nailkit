@@ -1,0 +1,49 @@
+{
+  "domain": "https://ebrows.buildtempest.com",
+  "version": "324df0c6-9cdd-4a9a-b461-927a965e2507",
+  "passed": true,
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "approvedBundle": true
+    },
+    {
+      "path": "/services/",
+      "status": 200,
+      "approvedBundle": true
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "approvedBundle": true
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "approvedBundle": true
+    },
+    {
+      "path": "/book/",
+      "status": 200,
+      "approvedBundle": true
+    },
+    {
+      "path": "/privacy/",
+      "status": 200,
+      "approvedBundle": true
+    }
+  ],
+  "checks": [
+    "approved CSS/JS/logo served",
+    "matching cream treatment cards",
+    "homepage order",
+    "15 treatments and filter",
+    "Real reviews and five-star ratings",
+    "Vietnamese translation persists",
+    "mobile fullscreen menu and Escape",
+    "no mobile overflow",
+    "booking API remains disabled",
+    "no browser runtime errors"
+  ]
+}

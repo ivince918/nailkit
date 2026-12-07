@@ -122,9 +122,9 @@ export async function scaffoldSite(config, photoBuffers = []) {
     config.photos = await savePhotos(path.join(dir, 'public', 'photos'), photoBuffers, config.name)
   }
 
-  await w(path.join(dir, 'salon.config.json'), JSON.stringify(config, null, 2) + '\n')
+  await w(path.join(dir, 'business.config.json'), JSON.stringify(config, null, 2) + '\n')
   await w(path.join(dir, 'index.html'), indexHtml(config))
-  await w(path.join(dir, 'api', 'book.js'), bookApiSource)
+  if (config.design !== 'blank') await w(path.join(dir, 'api', 'book.js'), bookApiSource)
 
   await w(path.join(dir, 'package.json'), JSON.stringify({
     name: `site-${config.slug}`,
@@ -133,7 +133,7 @@ export async function scaffoldSite(config, photoBuffers = []) {
     type: 'module',
     scripts: { dev: 'vite', build: 'vite build', preview: 'vite preview' },
     dependencies: {
-      '@nailkit/template': '*',
+      '@webdesign/template': '*',
       react: '^18.3.1',
       'react-dom': '^18.3.1',
     },
@@ -153,7 +153,7 @@ export default defineConfig({
   plugins: [react()],
   // The shared template is a workspace symlink — keep it as source so Vite
   // transforms its JSX instead of trying to pre-bundle it.
-  optimizeDeps: { exclude: ['@nailkit/template'] },
+  optimizeDeps: { exclude: ['@webdesign/template'] },
   build: { target: 'es2020', rollupOptions: { input: ${JSON.stringify(Object.fromEntries([['main','index.html'], ...(config.pages?.gallery ? [['gallery','gallery/index.html']] : []), ...(config.pages?.book ? [['book','book/index.html']] : [])]))} } },
 })
 `)
@@ -166,7 +166,7 @@ export default {
   content: [
     './index.html',
     './src/**/*.{js,jsx}',
-    './salon.config.json',
+    './business.config.json',
     '../../packages/template/src/**/*.{js,jsx}',
   ],
 }
@@ -176,13 +176,13 @@ export default {
 
   await w(path.join(dir, 'src', 'main.jsx'), `import React from 'react'
 import { createRoot } from 'react-dom/client'
-import SalonSite from '@nailkit/template'
-import '@nailkit/template/styles.css'
-import config from '../salon.config.json'
+import Site from '${config.design === 'blank' ? '@webdesign/template/starter' : '@webdesign/template'}'
+import '@webdesign/template/styles.css'
+import config from '../business.config.json'
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <SalonSite config={config} />
+    <Site config={config} />
   </React.StrictMode>
 )
 `)
@@ -192,10 +192,10 @@ createRoot(document.getElementById('root')).render(
     await w(path.join(dir, page, 'index.html'), indexHtml(config).replace('/src/main.jsx', `/src/${page}.jsx`).replace('href="/"', `href="/${page}/"`))
     await w(path.join(dir, 'src', `${page}.jsx`), `import React from 'react'
 import { createRoot } from 'react-dom/client'
-import SalonSite from '@nailkit/template'
-import '@nailkit/template/styles.css'
-import config from '../salon.config.json'
-createRoot(document.getElementById('root')).render(<SalonSite config={config} page="${page}" />)
+import Site from '@webdesign/template'
+import '@webdesign/template/styles.css'
+import config from '../business.config.json'
+createRoot(document.getElementById('root')).render(<Site config={config} page="${page}" />)
 `)
   }
 

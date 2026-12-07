@@ -1,0 +1,661 @@
+{
+  "name": "Ebrows Artistry by Truc Le",
+  "address": "9613 Bolsa Ave, Westminster, CA 92683",
+  "locatedIn": "Bolsa Mini Mall",
+  "phone": "+17147758745",
+  "timezone": "America/Los_Angeles",
+  "hours": {
+    "mon": "09:30-18:00",
+    "tue": "09:30-18:00",
+    "wed": "09:30-18:00",
+    "thu": "09:30-18:00",
+    "fri": "09:30-18:00",
+    "sat": "09:30-18:00",
+    "sun": "closed"
+  },
+  "language": "en",
+  "slug": "ebrows-artistry-westminster",
+  "shortName": "Ebrows Artistry",
+  "byline": "by Truc Le",
+  "phoneDisplay": "(714) 775-8745",
+  "city": "Westminster",
+  "region": "CA",
+  "postalCode": "92683",
+  "streetAddress": "9613 Bolsa Ave",
+  "hoursDisplay": "Monday–Saturday, 9:30 AM–6 PM",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=9613+Bolsa+Ave+Westminster+CA+92683",
+  "preview": true,
+  "canonicalOrigin": null,
+  "booking": {
+    "mode": "staff-approval",
+    "fields": [
+      "treatment",
+      "preferred-date",
+      "name",
+      "phone",
+      "email"
+    ],
+    "staffSelection": false,
+    "durationsKnown": false,
+    "onlinePayments": false,
+    "messageScope": "appointment-updates-only",
+    "previewStorage": "server-sqlite"
+  },
+  "services": [
+    {
+      "category": "Advanced Skincare",
+      "name": "Signature Facial",
+      "priceUsd": 80,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-1",
+      "description": "A classic facial: deep cleanse, exfoliation, steam and extractions to clear pores and refresh the skin.",
+      "vi": {
+        "name": "Chăm sóc da cơ bản",
+        "description": "Làm sạch sâu, tẩy tế bào chết, xông hơi và lấy nhân mụn giúp làm sạch lỗ chân lông và làm mới làn da."
+      }
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Microdermabrasion",
+      "priceUsd": 100,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-2",
+      "description": "Gentle exfoliation that buffs away dull surface skin for a smoother, brighter look.",
+      "vi": {
+        "name": "Siêu mài da",
+        "description": "Tẩy tế bào chết nhẹ nhàng, loại bỏ lớp da xỉn màu trên bề mặt để da trông mịn và sáng hơn."
+      }
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Collagen Anti-Aging Facial",
+      "priceUsd": 150,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-3",
+      "description": "A facial finished with collagen serum and a collagen mask to hydrate tired-looking skin.",
+      "vi": {
+        "name": "Chăm sóc da collagen chống lão hóa",
+        "description": "Liệu trình kết hợp tinh chất và mặt nạ collagen, giúp cấp ẩm cho làn da thiếu sức sống."
+      }
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Mesotherapy",
+      "priceUsd": 500,
+      "startingAt": true,
+      "durationMinutes": null,
+      "id": "treatment-4",
+      "description": "Micro-injections of skin-nourishing actives. Call first to discuss whether it suits your skin.",
+      "vi": {
+        "name": "Mesotherapy",
+        "description": "Vi tiêm các hoạt chất nuôi dưỡng da. Vui lòng gọi trước để trao đổi về mức độ phù hợp với làn da của bạn."
+      }
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Oxygen Facial",
+      "priceUsd": 140,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-5",
+      "description": "Oxygen-infused serums misted onto the skin to hydrate and give an instant glow.",
+      "vi": {
+        "name": "Chăm sóc da bằng oxy",
+        "description": "Phun tinh chất kết hợp oxy lên da để cấp ẩm và giúp da trông rạng rỡ hơn."
+      }
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "LED Light Therapy",
+      "priceUsd": 80,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-6",
+      "description": "Non-invasive light therapy to calm the skin and support a clearer, more even complexion.",
+      "vi": {
+        "name": "Liệu pháp ánh sáng LED",
+        "description": "Liệu pháp ánh sáng không xâm lấn giúp làm dịu da, hỗ trợ làn da đều màu và thông thoáng hơn."
+      }
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Acne Treatment",
+      "priceUsd": 150,
+      "startingAt": true,
+      "durationMinutes": null,
+      "id": "treatment-7",
+      "description": "A deep-cleansing facial for breakout-prone skin, with extractions and calming care.",
+      "vi": {
+        "name": "Chăm sóc da mụn",
+        "description": "Làm sạch sâu cho da dễ nổi mụn, kết hợp lấy nhân mụn và chăm sóc làm dịu da."
+      }
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Back Acne Treatment",
+      "priceUsd": 150,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-8",
+      "description": "Cleansing, exfoliation and extractions for breakouts on the back.",
+      "vi": {
+        "name": "Chăm sóc mụn lưng",
+        "description": "Làm sạch, tẩy tế bào chết và lấy nhân mụn vùng lưng."
+      }
+    },
+    {
+      "category": "Advanced Skincare",
+      "name": "Microneedling",
+      "priceUsd": 450,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-9",
+      "description": "Fine needles encourage skin renewal for texture and scarring concerns. Call to discuss preparation.",
+      "vi": {
+        "name": "Vi kim",
+        "description": "Sử dụng kim nhỏ để hỗ trợ tái tạo da, cải thiện bề mặt da và sẹo. Vui lòng gọi để được hướng dẫn chuẩn bị."
+      }
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Permanent Makeup Eyebrows",
+      "priceUsd": 300,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-10",
+      "description": "Long-lasting color shaped to your face, for defined brows without a daily pencil.",
+      "vi": {
+        "name": "Phun xăm chân mày",
+        "description": "Tạo dáng và màu chân mày lâu dài phù hợp với khuôn mặt, giảm nhu cầu kẻ mày mỗi ngày."
+      }
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "3D Hair Stroke Nano Eyebrows",
+      "priceUsd": 400,
+      "startingAt": true,
+      "durationMinutes": null,
+      "id": "treatment-11",
+      "description": "Truc’s specialty: fine individual strokes drawn to look like real brow hairs.",
+      "vi": {
+        "name": "Điêu khắc chân mày Nano 3D",
+        "description": "Chuyên môn của Truc: tạo từng sợi mày thanh mảnh, mô phỏng sợi chân mày tự nhiên."
+      }
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Eyebrow Corrective Color",
+      "priceUsd": 350,
+      "startingAt": true,
+      "durationMinutes": null,
+      "id": "treatment-12",
+      "description": "Corrects faded, warm or uneven color left by older brow tattoos.",
+      "vi": {
+        "name": "Chỉnh sửa màu chân mày",
+        "description": "Điều chỉnh màu chân mày cũ bị phai, ngả màu ấm hoặc không đều."
+      }
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Eyeliner Top",
+      "priceUsd": 250,
+      "startingAt": true,
+      "durationMinutes": null,
+      "id": "treatment-13",
+      "description": "A defined line along the upper lashes that makes eyes look fuller, with no smudging.",
+      "vi": {
+        "name": "Phun mí trên",
+        "description": "Tạo đường nét dọc hàng mi trên, giúp đôi mắt trông rõ nét hơn mà không bị lem."
+      }
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Lipliner",
+      "priceUsd": 200,
+      "startingAt": false,
+      "durationMinutes": null,
+      "id": "treatment-14",
+      "description": "Defines and balances the edge of the lips for a crisp, even shape.",
+      "vi": {
+        "name": "Phun viền môi",
+        "description": "Định hình và cân đối đường viền môi để tạo dáng môi rõ nét, đều đặn."
+      }
+    },
+    {
+      "category": "Permanent Makeup",
+      "name": "Full Lip",
+      "priceUsd": 400,
+      "startingAt": true,
+      "durationMinutes": null,
+      "id": "treatment-15",
+      "description": "Soft, lasting color across the whole lip.",
+      "vi": {
+        "name": "Phun màu toàn môi",
+        "description": "Phủ màu nhẹ nhàng, lâu dài trên toàn bộ môi."
+      }
+    }
+  ],
+  "photos": {
+    "facial": {
+      "src": "/photos/facial.webp",
+      "small": "/photos/facial-sm.webp",
+      "width": 2000,
+      "height": 3000,
+      "alt": "Illustrative photograph of a facial treatment in warm light",
+      "creator": "Kimia Kazemi",
+      "sourceUrl": "https://unsplash.com/photos/a-person-receiving-a-facial-treatment-RbIcMsh0NSk"
+    },
+    "skin": {
+      "src": "/photos/skin.webp",
+      "small": "/photos/skin-sm.webp",
+      "width": 2000,
+      "height": 2748,
+      "alt": "Illustrative close-up of natural skin and lips in soft light",
+      "creator": "Omid Armin",
+      "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-womans-face-with-a-blurry-background-KDCsN92zVs8"
+    },
+    "portrait": {
+      "src": "/photos/portrait.webp",
+      "small": "/photos/portrait-sm.webp",
+      "width": 2000,
+      "height": 3002,
+      "alt": "Illustrative portrait with eyes closed in warm sunlight",
+      "creator": "JR Clavant",
+      "sourceUrl": "https://unsplash.com/photos/close-up-profile-of-a-woman-with-eyes-closed-gK26zeBuW48"
+    },
+    "brows": {
+      "src": "/photos/brows.webp",
+      "small": "/photos/brows-sm.webp",
+      "width": 2000,
+      "height": 3000,
+      "alt": "Illustrative close-up of an eye and eyebrow",
+      "creator": "Selma DA SILVA",
+      "sourceUrl": "https://unsplash.com/photos/close-up-of-a-womans-eye-and-face-zUgh9W_F8Zk"
+    },
+    "hero": {
+      "src": "/photos/hero-natural-brows.webp",
+      "small": "/photos/hero-natural-brows-sm.webp",
+      "width": 2000,
+      "height": 1406,
+      "alt": "Illustrative close-up of natural brows and freckled skin",
+      "creator": "Joceline Painho",
+      "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-woman-with-freckles-on-her-face-fEhkhCbIdLQ"
+    },
+    "sunlitPortrait": {
+      "src": "/photos/hero-sunlit.webp",
+      "small": "/photos/hero-sunlit-sm.webp",
+      "width": 1600,
+      "height": 2400,
+      "alt": "Illustrative close-up portrait of a woman with closed eyes in warm sunlight",
+      "creator": "Daria",
+      "sourceUrl": "https://www.pexels.com/photo/close-up-view-of-woman-face-with-eyes-closed-10187257/",
+      "type": "illustrative-stock",
+      "license": "https://www.pexels.com/license/",
+      "licenseLabel": "Pexels License",
+      "notClientResults": true,
+      "verified": "2026-11-30"
+    }
+  },
+  "clientResults": [],
+  "homepage": {
+    "heroPhoto": "sunlitPortrait",
+    "eyebrow": "Skincare & permanent makeup · Westminster",
+    "headline": [
+      "Care for your skin.",
+      "Define your brows."
+    ],
+    "description": "Facials, advanced skincare and permanent makeup. Find your treatment at Bolsa Mini Mall.",
+    "treatmentsHeading": "What brings you in?",
+    "studioHeading": "Your studio on Bolsa Avenue.",
+    "studioDescription": "Skincare and permanent makeup, together in one place. Visit us at Bolsa Mini Mall, Monday through Saturday, from 9:30 AM to 6 PM.",
+    "visualEnhancements": true,
+    "ambientVideo": {
+      "src": "/media/water-light.mp4",
+      "poster": "/media/water-light.webp",
+      "sourceUrl": "https://mixkit.co/free-stock-video/close-up-of-sunlit-water-ripple-101192/",
+      "license": "https://mixkit.co/license/#videoFree",
+      "label": "Sunlit water",
+      "provider": "Mixkit"
+    }
+  },
+  "appearance": {
+    "direction": "calm-luminous",
+    "typography": "editorial-spa"
+  },
+  "appointmentFaqs": [
+    {
+      "question": "Is my appointment confirmed when I submit a request?",
+      "answer": "Not yet. Choose a treatment and preferred day, and staff will contact you to arrange a time and confirm your appointment."
+    },
+    {
+      "question": "Do I need to pay online?",
+      "answer": "No. There is no online payment or deposit in this version of the booking flow."
+    },
+    {
+      "question": "What if I’m unsure which treatment to choose?",
+      "answer": "Call (714) 775-8745 during opening hours to talk through the treatment options."
+    },
+    {
+      "question": "When can I visit?",
+      "answer": "Monday through Saturday, 9:30 AM–6:00 PM. The studio is closed on Sunday. Requested dates are preferences, not confirmed availability."
+    }
+  ],
+  "artist": {
+    "name": "Truc Le",
+    "yearsExperience": 20,
+    "bio": "Ebrows Artistry is Truc Le’s studio on Bolsa Avenue. With 20 years of experience, Truc specializes in 3D hair-stroke brows, alongside eyeliner, lip color and advanced skincare. Call to talk through the shape and color that suit you.",
+    "instagram": "https://www.instagram.com/trucle_3deyebrows/",
+    "source": "Public Instagram bio @trucle_3deyebrows (\"20 years experience\"), checked 2026-11-30. Confirm with the studio before launch.",
+    "photo": null
+  },
+  "treatmentGallery": {
+    "title": "A closer look.",
+    "description": "Client photos haven’t been added yet. This gallery will feature brows, permanent makeup and skincare.",
+    "items": [
+      {
+        "id": "brows",
+        "label": "Brows",
+        "tone": "clay",
+        "photo": null
+      },
+      {
+        "id": "permanent-makeup",
+        "label": "Lips & eyeliner",
+        "tone": "sand",
+        "photo": null
+      },
+      {
+        "id": "skincare",
+        "label": "Skincare",
+        "tone": "sage",
+        "photo": null
+      }
+    ]
+  },
+  "brand": {
+    "wordmark": "ebrows",
+    "descriptor": "Skin & brow artistry",
+    "signature": "by Truc Le",
+    "mark": "/skincare-mark.svg",
+    "markLight": "/brand/ebrows-mark-cream.svg",
+    "specialties": [
+      "Brow artistry",
+      "Advanced skincare"
+    ]
+  },
+  "translations": {
+    "en": {
+      "home": "Home",
+      "treatments": "Treatments",
+      "about": "About",
+      "visit": "Visit",
+      "request": "Request an appointment",
+      "skip": "Skip to content",
+      "menu": "Menu",
+      "close": "Close",
+      "hero1": "Brow artistry.",
+      "hero2": "Skin care.",
+      "heroDescription": "3D hair-stroke brows, permanent makeup and facials by Truc Le.",
+      "treatmentPrices": "Treatments & prices",
+      "location": "Westminster, California",
+      "whatBrings": "What brings you in?",
+      "allTreatments": "View all treatments",
+      "makeup": "Permanent makeup",
+      "skin": "Advanced skincare",
+      "makeupDesc": "3D hair-stroke brows, eyeliner & lip color",
+      "skinDesc": "Facials, exfoliation & skin treatments",
+      "from": "From",
+      "viewMenu": "Explore the menu",
+      "artistTitle": "Meet your artist.",
+      "artistBio": "Ebrows Artistry is Truc Le’s studio on Bolsa Avenue. With 20 years of experience, Truc specializes in 3D hair-stroke brows, alongside eyeliner, lip color and advanced skincare. Call to talk through the shape and color that suit you.",
+      "meetArtist": "Meet Truc Le",
+      "instagram": "See recent work on Instagram",
+      "studioTitle": "Your studio on Bolsa Avenue.",
+      "studioDescription": "Skincare and permanent makeup, together in one place. Visit us at Bolsa Mini Mall.",
+      "directions": "Get directions",
+      "hours": "Monday–Saturday, 9:30 AM–6 PM",
+      "sunday": "Sunday: closed",
+      "call": "Call",
+      "inside": "Inside Bolsa Mini Mall",
+      "appointmentTitle": "A treatment. A day that suits you.",
+      "appointmentDesc": "Choose a treatment and a preferred day. Staff will arrange a time and confirm your appointment.",
+      "step1": "Find your treatment",
+      "step1desc": "Browse the full menu, with prices listed.",
+      "step2": "Choose a preferred day",
+      "step2desc": "Monday through Saturday. No online payment.",
+      "step3": "We’ll confirm with you",
+      "step3desc": "Staff review requests before confirming an appointment.",
+      "faqTitle": "Before your appointment.",
+      "servicesTitle": "Find your treatment.",
+      "servicesDesc": "Brows, eyeliner, lip color and skincare. Browse the menu, then choose a day that suits you.",
+      "all": "All treatments",
+      "treatmentCount": "treatments",
+      "choose": "Choose treatment",
+      "priceNote": "Prices marked “From” vary by treatment. Call to discuss your options.",
+      "galleryTitle": "A closer look.",
+      "galleryDesc": "Client photos haven’t been added yet. Ask Truc to see examples of brows, permanent makeup and skincare.",
+      "bookTitle": "Let’s plan your visit.",
+      "previewNotice": "Design preview only. No request is sent. Call the studio to arrange an appointment.",
+      "treatmentLabel": "Your treatment",
+      "dateLabel": "Preferred day",
+      "dateHelp": "Closed Sundays. Your preferred date is not confirmed availability.",
+      "nameLabel": "Your name",
+      "phoneLabel": "Phone number",
+      "emailLabel": "Email (optional)",
+      "review": "Review your request",
+      "reviewTitle": "Your appointment draft",
+      "edit": "Edit details",
+      "dateError": "Choose a future day, Monday through Saturday.",
+      "requiredError": "Please complete your treatment, preferred day, name and phone number.",
+      "emailError": "Enter a valid email address or leave this field empty.",
+      "footerLine": "Brows, permanent makeup and skincare in Westminster, California.",
+      "photoDisclaimer": "Editorial photographs, not client results.",
+      "photoCredits": "Photography credits",
+      "privacy": "Privacy",
+      "privacyText": "This design preview does not send appointment information. Details entered in the form stay in this browser tab and are cleared when you reload. Your language preference is saved on this device. External links follow their own privacy policies. The embedded map connects to Google when loaded and follows Google’s privacy policy.",
+      "languageStatus": "Website language: English",
+      "brandDescriptor": "Skin & brow artistry",
+      "signature": "by Truc Le",
+      "photoHero": "Illustrative sunlit portrait, not a client result",
+      "photoBrows": "Illustrative close-up of natural brows",
+      "photoFacial": "Illustrative facial treatment",
+      "photoSkin": "Illustrative detail of skin in soft light",
+      "faqs": [
+        {
+          "question": "Is my appointment confirmed when I submit a request?",
+          "answer": "Not yet. Choose a treatment and preferred day, and staff will contact you to arrange a time and confirm your appointment."
+        },
+        {
+          "question": "Do I need to pay online?",
+          "answer": "No. There is no online payment or deposit in this version of the booking flow."
+        },
+        {
+          "question": "What if I’m unsure which treatment to choose?",
+          "answer": "Call (714) 775-8745 during opening hours to talk through the treatment options."
+        },
+        {
+          "question": "When can I visit?",
+          "answer": "Monday through Saturday, 9:30 AM–6:00 PM. The studio is closed on Sunday. Requested dates are preferences, not confirmed availability."
+        }
+      ],
+      "artistPlaceholder": "Portrait of Truc Le",
+      "photoPlaceholder": "Photo placeholder",
+      "aboutTitle": "Meet Truc Le.",
+      "aboutIntro": "Brow artistry, permanent makeup and advanced skincare at Bolsa Mini Mall in Westminster.",
+      "careTitle": "Care for brows, lips and skin.",
+      "careDescription": "Permanent makeup for brows, eyeliner and lips, alongside facials, microdermabrasion, LED light therapy and other skincare treatments.",
+      "careAppointment": "Choose a treatment and a preferred day. Staff will contact you to agree on a time before confirming your appointment.",
+      "studioPhoto": "Studio photo placeholder",
+      "galleryJump": "Photo gallery",
+      "galleryBrows": "Brows",
+      "galleryMakeup": "Lips & eyeliner",
+      "gallerySkin": "Skincare",
+      "photoSoon": "Photo coming soon",
+      "helpTitle": "Not sure where to start?",
+      "requestShort": "Request",
+      "reviewsTitle": "Real reviews",
+      "reviewsDescription": "A few words from clients about their experience.",
+      "reviewRead": "View on Google Maps",
+      "googleReviews": "View on Google Maps",
+      "mapTitle": "Google Map: 9613 Bolsa Avenue, Westminster",
+      "mapHelp": "Open the map in Google Maps",
+      "reviewRating": "{rating} out of 5 stars",
+      "reviewFull": "Read full review",
+      "reviewLess": "Show less"
+    },
+    "vi": {
+      "home": "Trang chủ",
+      "treatments": "Dịch vụ",
+      "about": "Giới thiệu",
+      "visit": "Địa chỉ",
+      "request": "Yêu cầu lịch hẹn",
+      "skip": "Chuyển đến nội dung",
+      "menu": "Danh mục",
+      "close": "Đóng",
+      "hero1": "Nghệ thuật chân mày.",
+      "hero2": "Chăm sóc da.",
+      "heroDescription": "Điêu khắc chân mày 3D, phun xăm thẩm mỹ và chăm sóc da cùng Truc Le.",
+      "treatmentPrices": "Dịch vụ & bảng giá",
+      "location": "Westminster, California",
+      "whatBrings": "Bạn muốn chăm sóc gì?",
+      "allTreatments": "Xem tất cả dịch vụ",
+      "makeup": "Phun xăm thẩm mỹ",
+      "skin": "Chăm sóc da chuyên sâu",
+      "makeupDesc": "Điêu khắc chân mày 3D, phun mí và phun môi",
+      "skinDesc": "Chăm sóc da mặt, tẩy tế bào chết và các liệu trình da",
+      "from": "Từ",
+      "viewMenu": "Khám phá dịch vụ",
+      "artistTitle": "Gặp nghệ nhân của bạn.",
+      "artistBio": "Ebrows Artistry là studio của Truc Le trên đại lộ Bolsa. Với 20 năm kinh nghiệm, Truc chuyên điêu khắc chân mày 3D, phun mí, phun môi và chăm sóc da chuyên sâu. Hãy gọi để trao đổi về dáng và màu phù hợp với bạn.",
+      "meetArtist": "Gặp Truc Le",
+      "instagram": "Xem tác phẩm mới trên Instagram",
+      "studioTitle": "Studio của bạn trên đại lộ Bolsa.",
+      "studioDescription": "Chăm sóc da và phun xăm thẩm mỹ tại cùng một địa điểm. Ghé thăm chúng tôi tại Bolsa Mini Mall.",
+      "directions": "Chỉ đường",
+      "hours": "Thứ Hai–Thứ Bảy, 9:30–18:00",
+      "sunday": "Chủ Nhật: nghỉ",
+      "call": "Gọi",
+      "inside": "Tại Bolsa Mini Mall",
+      "appointmentTitle": "Dịch vụ bạn muốn. Ngày bạn thuận tiện.",
+      "appointmentDesc": "Chọn dịch vụ và ngày bạn mong muốn. Nhân viên sẽ sắp xếp giờ và xác nhận lịch hẹn với bạn.",
+      "step1": "Chọn dịch vụ",
+      "step1desc": "Xem toàn bộ dịch vụ và bảng giá.",
+      "step2": "Chọn ngày mong muốn",
+      "step2desc": "Từ thứ Hai đến thứ Bảy. Không thanh toán trực tuyến.",
+      "step3": "Chúng tôi sẽ xác nhận với bạn",
+      "step3desc": "Nhân viên xem xét yêu cầu trước khi xác nhận lịch hẹn.",
+      "faqTitle": "Trước buổi hẹn của bạn.",
+      "servicesTitle": "Chọn dịch vụ của bạn.",
+      "servicesDesc": "Chân mày, mí mắt, môi và chăm sóc da. Xem bảng dịch vụ rồi chọn ngày thuận tiện cho bạn.",
+      "all": "Tất cả dịch vụ",
+      "treatmentCount": "dịch vụ",
+      "choose": "Chọn dịch vụ",
+      "priceNote": "Giá ghi “Từ” có thể thay đổi theo dịch vụ. Vui lòng gọi để trao đổi thêm.",
+      "galleryTitle": "Cận cảnh vẻ đẹp.",
+      "galleryDesc": "Hình ảnh khách hàng chưa được đăng tải. Bạn có thể hỏi Truc để xem mẫu chân mày, phun xăm và chăm sóc da.",
+      "bookTitle": "Cùng lên lịch ghé thăm.",
+      "previewNotice": "Đây là bản xem thử. Không có yêu cầu nào được gửi. Vui lòng gọi studio để đặt lịch.",
+      "treatmentLabel": "Dịch vụ của bạn",
+      "dateLabel": "Ngày mong muốn",
+      "dateHelp": "Nghỉ Chủ Nhật. Ngày bạn chọn chưa phải lịch trống được xác nhận.",
+      "nameLabel": "Họ và tên",
+      "phoneLabel": "Số điện thoại",
+      "emailLabel": "Email (không bắt buộc)",
+      "review": "Xem lại yêu cầu",
+      "reviewTitle": "Bản nháp lịch hẹn",
+      "edit": "Sửa thông tin",
+      "dateError": "Chọn một ngày từ thứ Hai đến thứ Bảy, kể từ hôm nay.",
+      "requiredError": "Vui lòng chọn dịch vụ, ngày mong muốn, nhập họ tên và số điện thoại.",
+      "emailError": "Nhập địa chỉ email hợp lệ hoặc để trống ô này.",
+      "footerLine": "Chân mày, phun xăm thẩm mỹ và chăm sóc da tại Westminster, California.",
+      "photoDisclaimer": "Ảnh minh họa, không phải kết quả của khách hàng.",
+      "photoCredits": "Nguồn ảnh",
+      "privacy": "Quyền riêng tư",
+      "privacyText": "Bản xem thử này không gửi thông tin lịch hẹn. Thông tin trong biểu mẫu chỉ tồn tại trong thẻ trình duyệt này và được xóa khi tải lại trang. Lựa chọn ngôn ngữ được lưu trên thiết bị. Các liên kết bên ngoài có chính sách riêng tư riêng. Bản đồ nhúng kết nối với Google khi tải và tuân theo chính sách quyền riêng tư của Google.",
+      "languageStatus": "Ngôn ngữ trang web: Tiếng Việt",
+      "brandDescriptor": "Chăm sóc da & chân mày",
+      "signature": "bởi Truc Le",
+      "photoHero": "Chân dung minh họa dưới nắng, không phải kết quả khách hàng",
+      "photoBrows": "Ảnh minh họa cận cảnh chân mày tự nhiên",
+      "photoFacial": "Ảnh minh họa chăm sóc da mặt",
+      "photoSkin": "Ảnh minh họa làn da trong ánh sáng dịu",
+      "faqs": [
+        {
+          "question": "Lịch hẹn đã được xác nhận khi tôi gửi yêu cầu chưa?",
+          "answer": "Chưa. Sau khi bạn chọn dịch vụ và ngày mong muốn, nhân viên sẽ liên hệ để sắp xếp giờ và xác nhận lịch hẹn."
+        },
+        {
+          "question": "Tôi có cần thanh toán trực tuyến không?",
+          "answer": "Không. Quy trình yêu cầu lịch hẹn này không có thanh toán hoặc đặt cọc trực tuyến."
+        },
+        {
+          "question": "Nếu tôi chưa biết nên chọn dịch vụ nào thì sao?",
+          "answer": "Hãy gọi (714) 775-8745 trong giờ mở cửa để trao đổi về các dịch vụ."
+        },
+        {
+          "question": "Tôi có thể ghé vào lúc nào?",
+          "answer": "Từ thứ Hai đến thứ Bảy, 9:30–18:00. Studio nghỉ Chủ Nhật. Ngày bạn yêu cầu là nguyện vọng, chưa phải lịch hẹn được xác nhận."
+        }
+      ],
+      "artistPlaceholder": "Ảnh chân dung Truc Le",
+      "photoPlaceholder": "Ảnh chờ bổ sung",
+      "aboutTitle": "Gặp Truc Le.",
+      "aboutIntro": "Nghệ thuật chân mày, phun xăm thẩm mỹ và chăm sóc da chuyên sâu tại Bolsa Mini Mall, Westminster.",
+      "careTitle": "Chăm sóc chân mày, môi và làn da.",
+      "careDescription": "Phun xăm chân mày, mí mắt và môi, cùng chăm sóc da mặt, siêu mài da, liệu pháp ánh sáng LED và các dịch vụ chăm sóc da khác.",
+      "careAppointment": "Chọn dịch vụ và ngày mong muốn. Nhân viên sẽ liên hệ để thống nhất giờ trước khi xác nhận lịch hẹn.",
+      "studioPhoto": "Ảnh studio chờ bổ sung",
+      "galleryJump": "Thư viện ảnh",
+      "galleryBrows": "Chân mày",
+      "galleryMakeup": "Môi & mí mắt",
+      "gallerySkin": "Chăm sóc da",
+      "photoSoon": "Ảnh sẽ được cập nhật",
+      "helpTitle": "Bạn chưa biết nên chọn gì?",
+      "requestShort": "Yêu cầu",
+      "reviewsTitle": "Đánh giá thực tế",
+      "reviewsDescription": "Một vài chia sẻ của khách hàng về trải nghiệm của họ.",
+      "reviewRead": "Xem trên Google Maps",
+      "googleReviews": "Xem trên Google Maps",
+      "mapTitle": "Bản đồ Google: 9613 Bolsa Avenue, Westminster",
+      "mapHelp": "Mở bản đồ trong Google Maps",
+      "reviewRating": "{rating} trên 5 sao",
+      "reviewFull": "Đọc toàn bộ đánh giá",
+      "reviewLess": "Thu gọn"
+    }
+  },
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.588036066535!2d-117.9614881!3d33.7454674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd27b7a2ab6975%3A0x3e31a657816fef24!2s9613%20Bolsa%20Ave%2C%20Westminster%2C%20CA%2092683!5e0!3m2!1sen!2sus!4v1796461469519!5m2!1sen!2sus",
+  "googleReviewsUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
+  "aboutPhoto": null,
+  "reviews": [
+    {
+      "author": "Tiffany Phan",
+      "text": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve.",
+      "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
+      "sourceName": "Google Maps",
+      "sourceEvidence": "Screenshot 2026-12-05 at 1.21.13 AM.png",
+      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
+      "verifiedOn": "2026-12-05",
+      "excerpt": true,
+      "originalLanguage": "en",
+      "rating": 5,
+      "fullText": "Amazing first time collagen facial experience with Thuong! My skin was so glowy and it felt like that glass skin look I’ve always wanted to achieve. It was so relaxing throughout and I loved how thorough Thuong cleansed and treated my skin with such care. I recommend her!!"
+    },
+    {
+      "author": "phuong to",
+      "text": "It was amazing & pleasure experience to be a beauty client at EBrows Artistry. Mrs Truc was so professional with more than 20 years work experience.",
+      "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
+      "sourceName": "Google Maps",
+      "sourceEvidence": "Screenshot 2026-12-05 at 1.21.22 AM.png",
+      "verificationMethod": "User-supplied Google review screenshot; not fetched directly from Google",
+      "verifiedOn": "2026-12-05",
+      "excerpt": true,
+      "originalLanguage": "en",
+      "rating": 5,
+      "fullText": "It was amazing & pleasure experience to be a beauty client at EBrows Artistry. Mrs Truc was so professional with more than 20 years work experience. The result came out beautifully and definitely I would love to refer her to my community people. Also, there is good news for whoever elderly that have financial hardship, Mrs Truc will provide services free of charge and this is the best way for her to say thank you as the gift from the heart giving back to the her community🌸🌸🌸"
+    }
+  ],
+  "reviewSourceNote": "Review text and five-star ratings transcribed from screenshots supplied by the user on 2026-12-05. Names and wording retained. Full text opens locally; Google links open the business listing, not individual review permalinks. Relative dates are omitted. These are client quotations, not independently verified studio policies or a live feed."
+}

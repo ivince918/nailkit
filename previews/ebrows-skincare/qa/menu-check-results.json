@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "full viewport menu at 320, 375, 1123",
+    "keyboard focus containment and Escape return",
+    "body scroll lock and restoration",
+    "Vietnamese menu fits",
+    "same-page Visit navigation closes menu",
+    "reduced-motion disables slide",
+    "single treatment frame with equal image heights",
+    "larger step headings and body text",
+    "larger appointment buttons",
+    "desktop header does not overlap"
+  ],
+  "errors": []
+}

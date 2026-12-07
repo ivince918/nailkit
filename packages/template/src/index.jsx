@@ -12,7 +12,9 @@ import { Reviews } from './sections/Reviews.jsx'
 import { Booking } from './sections/Booking.jsx'
 import { Visit, BookCTA } from './sections/Visit.jsx'
 import { Footer } from './sections/Footer.jsx'
+import { Locations, LocationBooking, LocationServices } from './sections/Locations.jsx'
 import { PageProvider, linksFor } from './page.jsx'
+import { LacquerSite } from './designs/LacquerSite.jsx'
 
 export { THEMES, THEME_IDS, pickTheme, hashString, themeStyle } from './themes.js'
 export { buildJsonLd } from './seo.js'
@@ -25,10 +27,11 @@ export { linksFor } from './page.jsx'
  */
 export default function SalonSite({ config, page = 'home' }) {
   useScrollReveal()
-  const [introPhase, skipIntro] = useSalonIntro(config.slug || config.name, page === 'home')
+  const [introPhase, skipIntro] = useSalonIntro(config.slug || config.name, page === 'home' && config.design !== 'lacquer')
 
   const theme = THEMES[config.theme] ? config.theme : 'pearl-clean'
   const pages = config.pages || {}
+  const multi = config.locations?.length > 1
 
   useEffect(() => {
     // Static index.html already carries these; this keeps dev/preview honest
@@ -45,9 +48,17 @@ export default function SalonSite({ config, page = 'home' }) {
 
   const links = linksFor(config, page)
 
+  if (config.design === 'lacquer') return (
+    <PageProvider config={config} page={page}>
+      <div style={themeStyle(theme)} className="font-body salon-site" data-design="lacquer">
+        <LacquerSite config={config} page={page} />
+      </div>
+    </PageProvider>
+  )
+
   return (
     <PageProvider config={config} page={page}>
-    <div style={themeStyle(theme)} className="font-body salon-site" data-intro={introPhase}>
+    <div style={themeStyle(theme)} className="font-body salon-site" data-intro={introPhase} data-design={config.design}>
       {introPhase !== 'done' && <SalonIntro config={config} phase={introPhase} onSkip={skipIntro} />}
       <div className="salon-content" inert={introPhase !== 'done' ? '' : undefined}>
       <a className="skip-link" href="#main-content">Skip to content</a>
@@ -63,8 +74,8 @@ export default function SalonSite({ config, page = 'home' }) {
         )}
         {page === 'book' && (
           <>
-            <Booking config={config} heading="h1" />
-            <Visit config={config} />
+            {multi ? <LocationBooking config={config} /> : <Booking config={config} heading="h1" />}
+            {multi ? <Locations config={config} /> : <Visit config={config} />}
           </>
         )}
         {page === 'home' && (
@@ -73,10 +84,10 @@ export default function SalonSite({ config, page = 'home' }) {
             <Story config={config} />
             <WhyUs config={config} />
             <Gallery config={config} full={!pages.gallery} />
-            <Services config={config} />
+            {multi ? <LocationServices config={config} /> : <Services config={config} />}
             <Reviews config={config} />
             {!pages.book && <Booking config={config} />}
-            <Visit config={config} />
+            {multi ? <Locations config={config} /> : <Visit config={config} />}
             <BookCTA config={config} />
           </>
         )}
@@ -84,8 +95,8 @@ export default function SalonSite({ config, page = 'home' }) {
       <Footer config={config} />
       {page !== 'book' && (
         <div className="mobile-booking-bar">
-          <a href={`tel:${config.phone}`}>Call the salon</a>
-          <a className="btn btn-primary" href={links.book}>Request a time <span aria-hidden="true">↗</span></a>
+          <a href={multi ? links.visit : `tel:${config.phone}`}>{multi ? 'Our locations' : 'Call the salon'}</a>
+          <a className="btn btn-primary" href={links.book}>{multi ? 'Choose a salon' : 'Request a time'} <span aria-hidden="true">↗</span></a>
         </div>
       )}
       </div>

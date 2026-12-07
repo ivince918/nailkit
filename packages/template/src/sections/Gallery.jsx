@@ -26,15 +26,18 @@ export function Gallery({ config, full = false }) {
   const { photos = [], name } = config
   const { page, links } = usePage()
   const [open, setOpen] = useState(null)
+  const [location, setLocation] = useState('all')
   if (!hasGallery(config)) return null
 
-  const shown = full ? photos.slice(0, 48) : photos.slice(0, TEASER)
-  const rest = photos.length - shown.length
+  const filtered = location === 'all' ? photos : photos.filter(photo => photo.locationId === location)
+  const shown = full ? filtered.slice(0, 48) : filtered.slice(0, TEASER)
+  const rest = filtered.length - shown.length
   const blanks = config.placeholderImages ? Math.max(0, 6 - shown.length) : 0
 
   return (
     <Section id="gallery" band>
-      <SectionHead as={page === 'gallery' ? 'h1' : 'h2'} title="Recent work" />
+      <SectionHead as={page === 'gallery' ? 'h1' : 'h2'} title={config.galleryTitle || 'Recent work'} blurb={config.galleryBlurb} />
+      {config.locations?.length > 1 && <div className="gallery-filters" role="group" aria-label="Gallery location">{[{id:'all', name:'Both salons'}, ...config.locations].map(item => <button key={item.id} className={`chip ${location === item.id ? 'chip-on' : ''}`} aria-pressed={location === item.id} onClick={() => {setLocation(item.id); setOpen(null)}}>{item.name}</button>)}</div>}
 
       <div className="masonry mt-12">
         {shown.map((p, i) => (
@@ -57,6 +60,7 @@ export function Gallery({ config, full = false }) {
               className="block h-auto w-full transition-transform duration-[900ms] ease-out group-hover:scale-[1.03]"
             />
             <span className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/20" />
+            {p.locationId && <span className="gallery-location-label">{config.locations?.find(l => l.id === p.locationId)?.address.city}</span>}
             <span className="absolute bottom-3 right-3 grid h-8 w-8 place-items-center rounded-full bg-white/90 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
               <Expand size={14} className="text-black" />
             </span>
@@ -64,7 +68,7 @@ export function Gallery({ config, full = false }) {
         ))}
         {Array.from({length:blanks},(_,i)=><div key={`blank-${i}`} className="masonry-item blank-photo reveal" style={{aspectRatio:i%2?'4/5':'3/4'}}><span>0{shown.length+i+1}</span><p>Image placeholder</p></div>)}
       </div>
-      {shown.some(p=>p.sourceUrl) && <div className="photo-credits">{shown.filter(p=>p.sourceUrl).map((p,i)=><a key={p.src} href={p.sourceUrl} target="_blank" rel="noopener noreferrer">Photo {i+1}: {p.attribution || 'Google Maps'}</a>)}</div>}
+      {config.showGalleryCredits !== false && shown.some(p=>p.sourceUrl) && <div className="photo-credits">{shown.filter(p=>p.sourceUrl).map((p,i)=><a key={p.src} href={p.sourceUrl} target="_blank" rel="noopener noreferrer">Photo {i+1}: {p.attribution || 'Google Maps'}</a>)}</div>}
 
       {rest > 0 && (
         <div className="reveal mt-10 text-center">

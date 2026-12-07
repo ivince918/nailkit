@@ -17,7 +17,7 @@ export function pickThemeForCity(city, seed, ownSlug) {
   if (fs.existsSync(sitesDir)) {
     for (const dir of fs.readdirSync(sitesDir)) {
       if (dir === ownSlug) continue
-      const cfgPath = path.join(sitesDir, dir, 'salon.config.json')
+      const cfgPath = path.join(sitesDir, dir, 'business.config.json')
       if (!fs.existsSync(cfgPath)) continue
       try {
         const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'))

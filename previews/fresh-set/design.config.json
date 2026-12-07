@@ -1,0 +1,8 @@
+{
+  "headline": ["Clock out.", "Color in."],
+  "description": "A fresh set. A little time for yourself. Nail care and art in Vallejo & American Canyon.",
+  "heroPhotos": ["/photos/02.webp", "/photos/04.webp"],
+  "palette": {"cream":"#fff5de", "cherry":"#8f2639", "ink":"#263f38", "mint":"#c5dbbd", "pink":"#ecc2c7"},
+  "sampleTitle": ["A shade for", "your kind of day."],
+  "closing": ["See you", "at the nail table."]
+}

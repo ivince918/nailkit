@@ -8,10 +8,10 @@ export default defineConfig({
   plugins: [react()],
   // The shared template is a workspace symlink — keep it as source so Vite
   // transforms its JSX instead of trying to pre-bundle it.
-  optimizeDeps: { exclude: ['@nailkit/template'] },
+  optimizeDeps: { exclude: ['@webdesign/template'] },
   build: {
     target: 'es2020',
-    // Real pages for the gallery and the request form (salon.config.json "pages").
+    // Real pages for the gallery and the request form (business.config.json "pages").
     rollupOptions: {
       input: {
         main: here('index.html'),

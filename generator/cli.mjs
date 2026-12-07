@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /*
- * nailkit — Google Maps listing to a finished nail salon site.
+ * webdesign — Google Maps listing to a finished nail salon site.
  *
- *   npm run new -- "https://maps.app.goo.gl/xxxxx"
- *   npm run new -- "Heavenly Nail Spa, Palo Alto CA" --api
- *   npm run new -- "<url>" --theme=sage-minimal --booking=https://...
- *   npm run new -- --manual
+ *   npm run new:salon -- "https://maps.app.goo.gl/xxxxx"
+ *   npm run new:salon -- "Heavenly Nail Spa, Palo Alto CA" --api
+ *   npm run new:salon -- "<url>" --theme=sage-minimal --booking=https://...
+ *   npm run new:salon -- --manual
  */
 
 import fs from 'node:fs'
@@ -82,11 +82,11 @@ async function manualFlow() {
 async function main() {
   if (flags.help || (!input && !flags.manual && !flags.demo && !flags.from && !flags.blank)) {
     console.log(`
-${c.b('nailkit')} — generate a nail salon site from a Google Maps listing
+${c.b('webdesign')} — generate a nail salon site from a Google Maps listing
 
-  ${c.b('npm run new --')} "https://maps.app.goo.gl/xxxx"
-  ${c.b('npm run new --')} "Heavenly Nail Spa, Palo Alto CA" --api
-  ${c.b('npm run new --')} --manual
+  ${c.b('npm run new:salon --')} "https://maps.app.goo.gl/xxxx"
+  ${c.b('npm run new:salon --')} "Heavenly Nail Spa, Palo Alto CA" --api
+  ${c.b('npm run new:salon --')} --manual
 
 Flags
   --blank            create the animated template with empty image slots
@@ -210,7 +210,7 @@ ${c.ok('Done.')} ${c.b(`sites/${config.slug}`)}
   ${c.y('Before launch:')} ${(flags.demo || flags.from)
     ? 'these are generated placeholders — swap in the salon\'s real photos.'
     : 'photos came from Google and are for the pitch preview only. Swap in the'}
-  ${(flags.demo || flags.from) ? '' : "owner's own photos, then set \"photoSource\": \"owner\"."} Verify with ${c.b(`npm run check -- ${config.slug}`)}.
+  ${(flags.demo || flags.from) ? '' : "owner's own photos, then set \"photoSource\": \"owner\"."} Verify with ${c.b(`npm run check:salon -- ${config.slug}`)}.
 `)
 }
 

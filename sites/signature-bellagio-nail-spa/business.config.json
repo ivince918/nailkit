@@ -1,0 +1,563 @@
+{
+  "slug": "signature-bellagio-nail-spa",
+  "name": "Signature & Bellagio",
+  "theme": "plum-lacquer",
+  "generatedAt": "2026-10-05T03:43:31.455Z",
+  "preview": true,
+  "bookingDelivery": "preview",
+  "photoSource": "google",
+  "placeholderImages": false,
+  "pages": {
+    "gallery": "/gallery/",
+    "book": "/book/"
+  },
+  "locations": [
+    {
+      "id": "signature",
+      "name": "Signature Nail Spa",
+      "address": {
+        "line1": "950 Admiral Callaghan Ln",
+        "city": "Vallejo",
+        "state": "CA",
+        "zip": "94591",
+        "full": "950 Admiral Callaghan Ln, Vallejo, CA 94591"
+      },
+      "phone": "+17076498989",
+      "phoneDisplay": "(707) 649-8989",
+      "mapsUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "geo": {
+        "lat": 38.1334102,
+        "lng": -122.2209516
+      },
+      "bookingUrl": null,
+      "hours": [
+        {
+          "day": 0,
+          "open": "10:00",
+          "close": "18:00"
+        },
+        {
+          "day": 1,
+          "open": "09:30",
+          "close": "19:30"
+        },
+        {
+          "day": 2,
+          "open": "09:30",
+          "close": "19:30"
+        },
+        {
+          "day": 3,
+          "open": "09:30",
+          "close": "19:30"
+        },
+        {
+          "day": 4,
+          "open": "09:30",
+          "close": "19:30"
+        },
+        {
+          "day": 5,
+          "open": "09:00",
+          "close": "19:30"
+        },
+        {
+          "day": 6,
+          "open": "09:00",
+          "close": "19:30"
+        }
+      ],
+      "services": [
+        {
+          "name": "Manicures",
+          "icon": "hand",
+          "items": [
+            "Manicure",
+            "Gel nails",
+            "Polish change"
+          ]
+        },
+        {
+          "name": "Pedicures",
+          "icon": "footprints",
+          "items": [
+            "Pedicure",
+            "Manicure & pedicure"
+          ]
+        },
+        {
+          "name": "Enhancements & art",
+          "icon": "palette",
+          "items": [
+            "Acrylic nails",
+            "Nail fill-in",
+            "Pink & white nails",
+            "Airbrush designs"
+          ]
+        },
+        {
+          "name": "Beauty",
+          "icon": "sparkles",
+          "items": [
+            "Waxing",
+            "Eyelash extensions"
+          ]
+        }
+      ],
+      "factsSources": [
+        "https://www.google.com/maps?cid=9589898982454186941",
+        "https://www.yelp.com/biz/signature-nail-spa-vallejo"
+      ],
+      "utcOffsetMinutes": -420,
+      "timeZone": "America/Los_Angeles",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=950%20Admiral%20Callaghan%20Ln%2C%20Vallejo%2C%20CA%2094591",
+      "showPrices": false,
+      "preview": true,
+      "bookingDelivery": "preview",
+      "image": {
+        "alt": "Signature Nail Spa storefront in Vallejo",
+        "attribution": "Signature Nail Spa · Google Maps",
+        "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+        "src": "/photos/13.webp",
+        "srcSm": "/photos/13@sm.webp",
+        "smallWidth": 681,
+        "width": 681,
+        "height": 658,
+        "locationId": "signature"
+      }
+    },
+    {
+      "id": "bellagio",
+      "name": "Bellagio Nail Spa",
+      "address": {
+        "line1": "5055 Main St, Suite 104",
+        "city": "American Canyon",
+        "state": "CA",
+        "zip": "94503",
+        "full": "5055 Main St, Suite 104, American Canyon, CA 94503"
+      },
+      "phone": "+17079806568",
+      "phoneDisplay": "(707) 980-6568",
+      "mapsUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "geo": {
+        "lat": 38.1805716,
+        "lng": -122.2537776
+      },
+      "bookingUrl": "https://booksy.com/en-us/1067489_bellagio-nail-spa_nail-salon_103417_american-canyon",
+      "bookingProvider": "Booksy",
+      "hours": [
+        {
+          "day": 0,
+          "open": "10:00",
+          "close": "18:00"
+        },
+        {
+          "day": 1,
+          "open": "09:30",
+          "close": "19:00"
+        },
+        {
+          "day": 2,
+          "open": "09:30",
+          "close": "19:00"
+        },
+        {
+          "day": 3,
+          "open": "09:30",
+          "close": "19:00"
+        },
+        {
+          "day": 4,
+          "open": "09:30",
+          "close": "19:00"
+        },
+        {
+          "day": 5,
+          "open": "09:30",
+          "close": "19:00"
+        },
+        {
+          "day": 6,
+          "open": "09:30",
+          "close": "19:00"
+        }
+      ],
+      "services": [
+        {
+          "name": "Manicures",
+          "icon": "hand",
+          "items": [
+            "Basic Manicure",
+            "Deluxe Manicure",
+            "Gel Manicure",
+            "French Manicure"
+          ]
+        },
+        {
+          "name": "Pedicures",
+          "icon": "footprints",
+          "items": [
+            "Basic Pedicure",
+            "Deluxe Pedicure",
+            "Golden Pedicure",
+            "Jelly Pedicure",
+            "Milk Bath Pedicure"
+          ]
+        },
+        {
+          "name": "Enhancements",
+          "icon": "gem",
+          "items": [
+            "Acrylic with Gel Color (Full Set)",
+            "Acrylic with Gel Color (Refill)",
+            "Pink & White (Full Set)",
+            "Ombré Pink & White (Full Set)",
+            "Dipping Powder with Manicure"
+          ]
+        },
+        {
+          "name": "Beauty",
+          "icon": "sparkles",
+          "items": [
+            "Eyelash Extensions",
+            "Individual Eyelashes",
+            "Eyebrow Waxing",
+            "Full Face Waxing"
+          ]
+        },
+        {
+          "name": "Kids",
+          "icon": "heart",
+          "items": [
+            "Kids Manicure",
+            "Kids Pedicure",
+            "Kids Manicure and Pedicure"
+          ]
+        }
+      ],
+      "factsSources": [
+        "https://www.google.com/maps?cid=15287164325555185933",
+        "https://booksy.com/en-us/1067489_bellagio-nail-spa_nail-salon_103417_american-canyon"
+      ],
+      "utcOffsetMinutes": -420,
+      "timeZone": "America/Los_Angeles",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=5055%20Main%20St%2C%20Suite%20104%2C%20American%20Canyon%2C%20CA%2094503",
+      "showPrices": false,
+      "preview": true,
+      "bookingDelivery": "preview",
+      "image": {
+        "alt": "Black and white graphic French tips at Bellagio Nail Spa",
+        "attribution": "Bellagio Nails Spa · Google Maps",
+        "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+        "src": "/photos/10.webp",
+        "srcSm": "/photos/10@sm.webp",
+        "smallWidth": 800,
+        "width": 1200,
+        "height": 1200,
+        "locationId": "bellagio"
+      }
+    }
+  ],
+  "phone": null,
+  "phoneDisplay": null,
+  "address": {
+    "city": "Vallejo & American Canyon",
+    "state": "CA"
+  },
+  "hours": [],
+  "services": [],
+  "bookingUrl": null,
+  "showRating": false,
+  "showPrices": false,
+  "reviews": [],
+  "why": [],
+  "amenities": [],
+  "social": {},
+  "hero": {
+    "showEyebrow": true,
+    "showStatus": false,
+    "showPhotoCredit": false,
+    "sub": "Manicures, pedicures, and nail art. Visit Signature Nail Spa in Vallejo or Bellagio Nail Spa in American Canyon.",
+    "headline": "Your next\nfavorite set."
+  },
+  "heroImage": {
+    "alt": "White French tips with delicate daisies and crystal details at Signature Nail Spa",
+    "attribution": "Signature Nail Spa · Google Maps",
+    "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+    "src": "/photos/01.webp",
+    "srcSm": "/photos/01@sm.webp",
+    "smallWidth": 800,
+    "width": 2400,
+    "height": 2400,
+    "locationId": "signature"
+  },
+  "storyImage": {
+    "alt": "Powder-blue and white French manicure shared by Bellagio Nail Spa",
+    "attribution": "Bellagio Nails Spa · Google Maps",
+    "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+    "src": "/photos/04.webp",
+    "srcSm": "/photos/04@sm.webp",
+    "smallWidth": 800,
+    "width": 1200,
+    "height": 1500,
+    "locationId": "bellagio"
+  },
+  "story": {
+    "title": "Bring your nail inspiration.",
+    "body": [
+      "A classic French tip, a new color, or something a little more detailed. Explore recent work from Signature Nail Spa and Bellagio Nail Spa, then find the services at your nearest location.",
+      "Signature is on Admiral Callaghan Lane in Vallejo. Bellagio is on Main Street in American Canyon. Each has its own treatment menu, hours, and way to book."
+    ]
+  },
+  "galleryTitle": "Your next color crush.",
+  "galleryBlurb": "A little inspiration for your next visit. Explore real nail looks from Signature and Bellagio, and pick a favorite to show your nail artist.",
+  "showGalleryCredits": false,
+  "showImageCredits": false,
+  "photos": [
+    {
+      "alt": "White French tips with delicate daisies and crystal details at Signature Nail Spa",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "src": "/photos/01.webp",
+      "srcSm": "/photos/01@sm.webp",
+      "smallWidth": 800,
+      "width": 2400,
+      "height": 2400,
+      "locationId": "signature"
+    },
+    {
+      "alt": "Soft pink almond nails shared by Bellagio Nail Spa",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "src": "/photos/02.webp",
+      "srcSm": "/photos/02@sm.webp",
+      "smallWidth": 800,
+      "width": 1200,
+      "height": 1500,
+      "locationId": "bellagio"
+    },
+    {
+      "alt": "Purple stiletto nails with glitter, butterfly and crystal accents at Signature Nail Spa",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "src": "/photos/03.webp",
+      "srcSm": "/photos/03@sm.webp",
+      "smallWidth": 800,
+      "width": 1512,
+      "height": 2016,
+      "locationId": "signature"
+    },
+    {
+      "alt": "Powder-blue and white French manicure shared by Bellagio Nail Spa",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "src": "/photos/04.webp",
+      "srcSm": "/photos/04@sm.webp",
+      "smallWidth": 800,
+      "width": 1200,
+      "height": 1500,
+      "locationId": "bellagio"
+    },
+    {
+      "alt": "Emerald glitter tips with floral and butterfly details at Signature Nail Spa",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "src": "/photos/05.webp",
+      "srcSm": "/photos/05@sm.webp",
+      "smallWidth": 800,
+      "width": 1600,
+      "height": 1600,
+      "locationId": "signature"
+    },
+    {
+      "alt": "Pink and cobalt blue nail art shared by Bellagio Nail Spa",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "src": "/photos/06.webp",
+      "srcSm": "/photos/06@sm.webp",
+      "smallWidth": 800,
+      "width": 1200,
+      "height": 1500,
+      "locationId": "bellagio"
+    },
+    {
+      "alt": "Pink nails with white line art, shared by Signature Nail Spa",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "src": "/photos/07.webp",
+      "srcSm": "/photos/07@sm.webp",
+      "smallWidth": 800,
+      "width": 1600,
+      "height": 1600,
+      "locationId": "signature"
+    },
+    {
+      "alt": "Red-orange nail design shared by Bellagio Nail Spa",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "src": "/photos/08.webp",
+      "srcSm": "/photos/08@sm.webp",
+      "smallWidth": 800,
+      "width": 1200,
+      "height": 1500,
+      "locationId": "bellagio"
+    },
+    {
+      "alt": "Bright neon French tips at Signature Nail Spa",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "src": "/photos/09.webp",
+      "srcSm": "/photos/09@sm.webp",
+      "smallWidth": 800,
+      "width": 1600,
+      "height": 2133,
+      "locationId": "signature"
+    },
+    {
+      "alt": "Black and white graphic French tips at Bellagio Nail Spa",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "src": "/photos/10.webp",
+      "srcSm": "/photos/10@sm.webp",
+      "smallWidth": 800,
+      "width": 1200,
+      "height": 1200,
+      "locationId": "bellagio"
+    },
+    {
+      "alt": "Orange and black Halloween nail art at Signature Nail Spa",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "src": "/photos/11.webp",
+      "srcSm": "/photos/11@sm.webp",
+      "smallWidth": 800,
+      "width": 1600,
+      "height": 1600,
+      "locationId": "signature"
+    },
+    {
+      "alt": "Pink glitter nails with ribbon designs at Bellagio Nail Spa",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "src": "/photos/12.webp",
+      "srcSm": "/photos/12@sm.webp",
+      "smallWidth": 800,
+      "width": 1200,
+      "height": 1500,
+      "locationId": "bellagio"
+    }
+  ],
+  "seo": {
+    "title": "Signature & Bellagio | Nail Spas in Vallejo & American Canyon",
+    "description": "Explore Signature Nail Spa in Vallejo and Bellagio Nail Spa in American Canyon. View nail looks, treatments, opening hours and ways to plan your visit."
+  },
+  "design": "lacquer",
+  "topbarLabel": "SIGNATURE NAIL SPA · BELLAGIO NAIL SPA",
+  "footerTagline": "Your color. Your details. Your neighborhood nail spa.",
+  "locationCopy": {
+    "visitTitle": "Two salons. Your kind of care.",
+    "visitBlurb": "Visit Signature in Vallejo or Bellagio in American Canyon. Choose the place that fits your day.",
+    "menuEyebrow": "Manicures, pedicures & more",
+    "menuTitle": "The nail menu.",
+    "menuBlurb": "Choose a location to explore its services.",
+    "bookEyebrow": "A LITTLE TIME FOR YOURSELF",
+    "bookTitle": "Make time for a fresh set.",
+    "bookBlurb": "Request a time at Signature or book Bellagio through Booksy."
+  },
+  "studio": {
+    "wordmark": [
+      "Signature",
+      "Bellagio"
+    ],
+    "localityLine": "NAIL SPAS IN VALLEJO & AMERICAN CANYON",
+    "topbarLink": "Two locations. Find your chair.",
+    "heroEyebrow": "A FRESH SET. A FRESH FEELING.",
+    "headline": [
+      "Good nails.",
+      "Great mood."
+    ],
+    "heroDescription": "Your favorite color. A fresh little detail. Nail care and art with room for every version of you.",
+    "swatchPrompt": "PICK YOUR COLOR CRUSH",
+    "moods": [
+      {
+        "label": "Powder blue",
+        "note": "a softer kind of statement",
+        "color": "#92bfd4",
+        "photo": "/photos/04.webp",
+        "surface": "#c4dcea"
+      },
+      {
+        "label": "Sheer pink",
+        "note": "the everyday favorite",
+        "color": "#e69bab",
+        "photo": "/photos/02.webp",
+        "surface": "#efc2d2"
+      },
+      {
+        "label": "French details",
+        "note": "a classic, with a little more",
+        "color": "#f5e9d9",
+        "photo": "/photos/01.webp",
+        "surface": "#f5e9d9"
+      },
+      {
+        "label": "Violet after hours",
+        "note": "made to stand out",
+        "color": "#8d449f",
+        "photo": "/photos/03.webp",
+        "surface": "#c2a1de"
+      },
+      {
+        "label": "Citrus pop",
+        "note": "a bright change of pace",
+        "color": "#d96b46",
+        "photo": "/photos/08.webp",
+        "surface": "#edbb9c"
+      }
+    ],
+    "heroMarginNote": "PICK A COLOR. MAKE IT YOURS.",
+    "manifestoLabel": "SIGNATURE & BELLAGIO",
+    "manifesto": "Life’s better with a fresh set.",
+    "lookbookEyebrow": "THE INSPIRATION FILE",
+    "lookbookTitle": "Find your color crush.",
+    "lookbookDescription": "Soft pinks, bold tips, tiny details. Real sets from our two salons, ready for your next “these, please.”",
+    "lookbookPhotos": [
+      "/photos/02.webp",
+      "/photos/05.webp",
+      "/photos/08.webp",
+      "/photos/10.webp"
+    ],
+    "lookbookLabels": [
+      "Soft pink",
+      "A floral moment",
+      "Citrus pop",
+      "The graphic French"
+    ],
+    "menuEyebrow": "TAKE A SEAT. TAKE A BREATHER.",
+    "menuTitle": [
+      "A little care.",
+      "A lot of color."
+    ],
+    "menuDescription": "From a fresh manicure to detailed nail art. Choose your salon to explore its treatment menu.",
+    "locationsEyebrow": "03 / YOUR NEIGHBORHOOD NAIL SPA",
+    "closingEyebrow": "A LITTLE TIME. ALL YOURS.",
+    "closingTitle": [
+      "Make room",
+      "for a fresh set."
+    ],
+    "footerNote": "Nail care in Vallejo & American Canyon.",
+    "counterArtwork": {
+      "src": "/art/color-counter-cream.webp",
+      "tint": false,
+      "concept": true,
+      "description": "Decorative AI-generated polish still life; not salon premises or a product offering."
+    },
+    "counterLabel": "THE COLOR COUNTER",
+    "counterLabelSub": "a little inspiration, on us.",
+    "sealTop": "A LITTLE",
+    "sealMain": "me time",
+    "sealBottom": "LOOKS GOOD ON YOU"
+  },
+  "industry": "nail-salon",
+  "schemaType": "NailSalon"
+}

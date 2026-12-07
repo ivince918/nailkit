@@ -79,7 +79,7 @@ export async function createSalon(request,progress=()=>{}){
   await fs.mkdir(dir) // Exclusive reservation: never overwrite another generation.
   try {
   await scaffoldSite(config,buffers)
-  if(config.photos.length){config.heroImage={...config.photos[0]};await fs.writeFile(path.join(dir,'salon.config.json'),JSON.stringify(config,null,2)+'\n')}
+  if(config.photos.length){config.heroImage={...config.photos[0]};await fs.writeFile(path.join(dir,'business.config.json'),JSON.stringify(config,null,2)+'\n')}
   const originals=path.join(dir,'source-images');await fs.mkdir(originals,{recursive:true})
   for(const [i,p]of buffers.entries()){const meta=await sharp(p.data).metadata();await fs.writeFile(path.join(originals,`${String(i+1).padStart(2,'0')}.${meta.format}`),p.data)}
   await fs.writeFile(path.join(dir,'import-report.json'),JSON.stringify({source:raw.mapsUrl||'manual',importedAt:request.importedAt||null,createdAt:new Date().toISOString(),warnings,listing:raw,photos:photoInputs.map(({data,...p})=>p)},null,2)+'\n')

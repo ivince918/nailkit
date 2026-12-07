@@ -1,0 +1,102 @@
+{
+  "businessSource": "User-confirmed brief and supplied brochure",
+  "serviceSource": "/Users/vincentle/Downloads/CamScanner 11-24-26 20.39.pdf",
+  "verified": "2026-11-25",
+  "photos": [
+    {
+      "src": "/photos/facial.webp",
+      "small": "/photos/facial-sm.webp",
+      "width": 2000,
+      "height": 3000,
+      "alt": "Illustrative photograph of a facial treatment in warm light",
+      "creator": "Kimia Kazemi",
+      "sourceUrl": "https://unsplash.com/photos/a-person-receiving-a-facial-treatment-RbIcMsh0NSk",
+      "type": "illustrative-stock",
+      "license": "https://unsplash.com/license",
+      "notClientResults": true
+    },
+    {
+      "src": "/photos/skin.webp",
+      "small": "/photos/skin-sm.webp",
+      "width": 2000,
+      "height": 2748,
+      "alt": "Illustrative close-up of natural skin and lips in soft light",
+      "creator": "Omid Armin",
+      "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-womans-face-with-a-blurry-background-KDCsN92zVs8",
+      "type": "illustrative-stock",
+      "license": "https://unsplash.com/license",
+      "notClientResults": true
+    },
+    {
+      "src": "/photos/portrait.webp",
+      "small": "/photos/portrait-sm.webp",
+      "width": 2000,
+      "height": 3002,
+      "alt": "Illustrative portrait with eyes closed in warm sunlight",
+      "creator": "JR Clavant",
+      "sourceUrl": "https://unsplash.com/photos/close-up-profile-of-a-woman-with-eyes-closed-gK26zeBuW48",
+      "type": "illustrative-stock",
+      "license": "https://unsplash.com/license",
+      "notClientResults": true
+    },
+    {
+      "src": "/photos/brows.webp",
+      "small": "/photos/brows-sm.webp",
+      "width": 2000,
+      "height": 3000,
+      "alt": "Illustrative close-up of an eye and eyebrow",
+      "creator": "Selma DA SILVA",
+      "sourceUrl": "https://unsplash.com/photos/close-up-of-a-womans-eye-and-face-zUgh9W_F8Zk",
+      "type": "illustrative-stock",
+      "license": "https://unsplash.com/license",
+      "notClientResults": true
+    },
+    {
+      "src": "/photos/hero-natural-brows.webp",
+      "small": "/photos/hero-natural-brows-sm.webp",
+      "width": 2000,
+      "height": 1406,
+      "alt": "Illustrative close-up of natural brows and freckled skin",
+      "creator": "Joceline Painho",
+      "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-woman-with-freckles-on-her-face-fEhkhCbIdLQ",
+      "type": "illustrative-stock",
+      "license": "https://unsplash.com/license",
+      "notClientResults": true,
+      "verified": "2026-11-27"
+    },
+    {
+      "src": "/photos/hero-sunlit.webp",
+      "small": "/photos/hero-sunlit-sm.webp",
+      "width": 1600,
+      "height": 2400,
+      "alt": "Illustrative close-up portrait of a woman with closed eyes in warm sunlight",
+      "creator": "Daria",
+      "sourceUrl": "https://www.pexels.com/photo/close-up-view-of-woman-face-with-eyes-closed-10187257/",
+      "type": "illustrative-stock",
+      "license": "https://www.pexels.com/license/",
+      "licenseLabel": "Pexels License",
+      "notClientResults": true,
+      "verified": "2026-11-30"
+    }
+  ],
+  "notes": [
+    "All prices confirmed current by user. Starting prices preserved.",
+    "No staff biographies, treatment durations, testimonials, or client result photos supplied.",
+    "Local booking requests are stored by the test backend. Outbound email and SMS remain disabled in test mode."
+  ],
+  "video": [
+    {
+      "src": "/media/water-light.mp4",
+      "poster": "/media/water-light.webp",
+      "title": "Close-Up of Sunlit Water Ripple",
+      "provider": "Mixkit",
+      "sourceUrl": "https://mixkit.co/free-stock-video/close-up-of-sunlit-water-ripple-101192/",
+      "license": "https://mixkit.co/license/#videoFree",
+      "verified": "2026-11-30",
+      "type": "illustrative-stock",
+      "notStudioFootage": true,
+      "processing": "Four-second excerpt, 960\u00d7540 H.264, no audio; muted color grade.",
+      "bytes": 555021
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { Section, SectionHead } from '../components/Primitives.jsx'
 export function Story({ config }) {
   const { story = {}, photos = [], name } = config
   // A portrait shot fills the 4:5 frame without cropping; skip the gallery lead so the two sections differ.
-  const img = photos.find((p, i) => i > 0 && p.height > p.width) || photos[1] || photos[0]
+  const img = config.storyImage || photos.find((p, i) => i > 0 && p.height > p.width) || photos[1] || photos[0]
 
   return (
     <Section id="about">
@@ -21,6 +21,7 @@ export function Story({ config }) {
               loading="lazy"
               className="aspect-[4/5] w-full object-cover transition-transform duration-[1.2s] hover:scale-[1.04]"
             />
+            {config.showImageCredits !== false && img.sourceUrl && <a className="story-photo-credit" href={img.sourceUrl} target="_blank" rel="noopener noreferrer">Photo: {img.attribution}</a>}
           </div>
         )}
 

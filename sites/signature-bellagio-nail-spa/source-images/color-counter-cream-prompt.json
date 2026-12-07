@@ -1,0 +1,7 @@
+{
+  "tool": "Built-in image_gen",
+  "source": "/art/color-counter.webp",
+  "output": "/art/color-counter-cream.webp",
+  "purpose": "Decorative concept still life, not salon premises or real product imagery",
+  "prompt": "Edit only lavender background wall and countertop to warm pale cream #fff3d9. Preserve composition, objects, sunlight and botanical shadows. Keep original cherry-red polish bottle, cap and bottom splash matching; preserve ivory ceramic bowl. No added objects, text, logos, hands or nail photos."
+}

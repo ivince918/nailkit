@@ -3,13 +3,19 @@ import { Phone, MapPin, Instagram, Facebook, Star } from 'lucide-react'
 import { Masthead } from '../components/Masthead.jsx'
 import { fmtTime, DAYS } from '../hooks/useOpenNow.js'
 import { navFor } from './Header.jsx'
-import { usePage } from '../page.jsx'
+import { linksFor, usePage } from '../page.jsx'
 
 export function Footer({ config }) {
   const { name, address, phone, phoneDisplay, hours = [], social = {}, mapsUrl, rating, reviewCount, showRating = true } = config
   const year = new Date().getFullYear()
   const { page } = usePage()
   const ordered = [1, 2, 3, 4, 5, 6, 0].map((d) => hours.find((h) => h.day === d)).filter(Boolean)
+
+  if (config.locations?.length > 1) return <footer className="multi-footer"><div className="multi-footer-grid">
+    <div><Masthead config={config} variant="stacked" className="!items-start !text-left" /><p className="footer-tagline">{config.footerTagline || 'Beautiful nails. A moment for you.'}</p></div>
+    {config.locations.map(location => <div key={location.id}><p className="eyebrow">{location.address.city}</p><h3 className="display">{location.name}</h3><a href={`tel:${location.phone}`}><Phone size={14} />{location.phoneDisplay}</a><a href={location.directionsUrl} target="_blank" rel="noopener noreferrer"><MapPin size={15}/><span>{location.address.line1}<br />{location.address.city}, CA {location.address.zip}</span></a><a className="footer-visit" href={linksFor({...config, ...location, locationId: location.id}, page).book}>{location.bookingUrl && location.bookingProvider ? `Book on ${location.bookingProvider}` : 'Plan your visit'} ↗</a></div>)}
+    <nav aria-label="Footer"><p className="eyebrow">Explore</p>{navFor(config,page).map(link=><a key={link.key} href={link.href}>{link.label}</a>)}</nav>
+    </div><div className="multi-footer-bottom"><span>© {year} {name}</span><span>{config.locations.map(l=>l.address.city).join(' · ')}</span></div></footer>
 
   return (
     <footer className="border-t px-5 sm:px-8 py-16" style={{ borderColor: 'var(--line)', background: 'var(--bg)' }}>

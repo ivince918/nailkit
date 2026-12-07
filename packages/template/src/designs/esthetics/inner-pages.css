@@ -1,0 +1,183 @@
+/* Inner pages share the approved cream and olive palette. */
+.eb-inner{--bg:#f7f3eb;--paper:#faf6f0;--ink:#303a2d;--muted:#606b59;--line:#d1d7c9;--green:#5c6b53;--sand:#e6eadf;background:var(--bg);color:var(--ink);min-height:100svh}
+.eb-inner .eb-button{gap:10px;border-radius:4px}
+.eb-inner .eb-button:hover{background:#46543e}
+.eb-inner .eb-button-outline:hover{background:var(--sand)}
+.eb-inner .eb-header{background:var(--paper)}
+.eb-inner .eb-page-heading{max-width:1600px;padding:64px 7% 44px;text-align:left;display:grid;grid-template-columns:1.2fr 1fr;gap:18px 8%;align-items:end}
+.eb-inner .eb-page-heading>.eb-eyebrow{grid-column:1/-1;color:var(--green)}
+.eb-inner .eb-page-heading h1{font-size:clamp(2.7rem,4.4vw,4.7rem);margin:0;line-height:1.07;max-width:720px}
+.eb-inner .eb-page-intro{margin:0 0 3px;max-width:420px;font-size:.9rem}
+.eb-heading-byline{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;margin-top:18px;color:var(--muted)}
+.eb-inner .eb-text-link{min-height:44px;border-color:#9ba78f}
+.eb-inner .eb-cta{background:#e6eadf;color:var(--ink);border-top:1px solid var(--line);padding:64px 7%}
+.eb-inner .eb-cta>div>p:not(.eb-eyebrow),.eb-inner .eb-cta .eb-text-link{color:var(--muted)}
+.eb-inner .eb-cta .eb-button{background:var(--green);color:var(--paper)}
+.eb-inner .eb-cta .eb-button:hover{background:#46543e}
+.eb-inner .eb-footer{background:var(--green);color:var(--paper)}
+.eb-inner .eb-footer-main p,.eb-inner .eb-footer-bottom{color:#eceee6}
+.eb-inner .eb-footer-bottom{border-color:#89967f}
+.eb-inner .eb-footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.eb-inner .eb-footer :focus-visible{outline-color:#fff}
+
+/* Menu: keep prices and request actions easy to compare. */
+.eb-inner .eb-menu-section{padding-top:0}
+.eb-menu-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px;border-block:1px solid var(--line);padding:18px 0;margin-bottom:36px}
+.eb-inner .eb-filter-row{justify-content:flex-start;flex-wrap:wrap;border:0;margin:0;gap:8px}
+.eb-inner .eb-filter-row button{border:1px solid var(--line);border-radius:30px;min-height:44px;padding:11px 18px;font-size:.8rem;color:var(--ink)}
+.eb-inner .eb-filter-row button:hover{background:var(--sand)}
+.eb-inner .eb-filter-row button.is-active{background:var(--green);border-color:var(--green);color:var(--paper)}
+.eb-menu-count{font-size:.75rem;color:var(--muted);white-space:nowrap}
+.eb-inner .eb-menu-layout{grid-template-columns:minmax(0,.68fr) minmax(0,1.5fr);gap:6%}
+.eb-inner .eb-menu-layout>aside{top:28px}
+.eb-menu-photo{overflow:hidden;border-radius:180px 180px 5px 5px}
+.eb-inner .eb-menu-photo img{height:360px}
+.eb-menu-help{padding:28px 4px}
+.eb-inner .eb-menu-help .eb-eyebrow{margin:0;color:var(--green);font-size:.65rem}
+.eb-menu-help h2{font-size:1.7rem;font-weight:400;line-height:1.25;letter-spacing:-.04em;margin-top:12px}
+.eb-inner .eb-menu-help p:not(.eb-eyebrow){margin-top:12px}
+.eb-inner .eb-menu-group{border:1px solid var(--line);border-radius:6px;overflow:clip;background:var(--paper);margin-bottom:28px}
+.eb-menu-group-heading{padding:26px 28px;background:#e6eadf;border-bottom:1px solid var(--line)}
+.eb-menu-group-heading .eb-eyebrow{font-size:.65rem;color:var(--muted)}
+.eb-inner .eb-menu-group h2{font-size:clamp(1.7rem,2.5vw,2.5rem);margin:8px 0 0;line-height:1.2}
+.eb-inner .eb-service-row{padding:23px 28px;gap:22px}
+.eb-inner .eb-service-row:last-child{border-bottom:0}
+.eb-inner .eb-service-row h3{font-weight:600}
+.eb-inner .eb-service-row p{line-height:1.7}
+.eb-inner .eb-service-action{gap:10px}
+.eb-inner .eb-service-action>span{font-weight:600}
+.eb-inner .eb-service-action a{display:inline-flex;align-items:center;gap:7px;min-height:44px;border:1px solid var(--line);border-radius:24px;padding:9px 13px;text-decoration:none;color:var(--green)}
+.eb-inner .eb-service-action a:hover{background:var(--sand);border-color:#89967f}
+
+/* Editorial pages use the same portrait shape without inventing client work. */
+.eb-inner .eb-about-detail{padding-top:8px;gap:8%;align-items:center}
+.eb-about-portrait{position:relative;overflow:hidden;border-radius:260px 260px 6px 6px}
+.eb-inner .eb-about-portrait img{height:560px}
+.eb-about-portrait>span{position:absolute;bottom:0;left:0;right:0;padding:35px 25px 22px;background:linear-gradient(transparent,#273022b8);color:#fff;font-size:.75rem;letter-spacing:.04em}
+.eb-inner .eb-about-detail h2{font-size:clamp(2.2rem,3.2vw,3.6rem);line-height:1.13}
+.eb-about-facts{border-block:1px solid var(--line);padding:20px 0;margin-top:28px;display:grid;gap:18px}
+.eb-about-facts>div{display:flex;align-items:flex-start;gap:14px;font-size:.8rem;line-height:1.7}
+.eb-about-facts svg{margin-top:3px;color:var(--green)}
+.eb-about-facts small{display:block;font-size:.75rem;color:var(--muted);margin-top:3px}
+.eb-inner .eb-results-empty{max-width:1400px;padding-top:8px;gap:8%}
+.eb-results-placeholder{min-height:380px;background:#e6eadf;border:1px solid var(--line);border-radius:190px 190px 6px 6px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:50px 24px}
+.eb-empty-frame{width:132px;height:155px;display:grid;place-items:center;border:1px solid #9ba78f;border-radius:70px 70px 3px 3px;color:var(--green);margin-bottom:24px}
+.eb-inner .eb-results-placeholder .eb-eyebrow{font-size:.7rem;color:var(--green);margin:0}
+.eb-inner .eb-results-placeholder p:last-child{margin-top:8px;font-size:.8rem}
+.eb-inner .eb-results-empty h2{font-size:clamp(2.2rem,3.3vw,3.6rem);line-height:1.12}
+.eb-results-disclosure{display:flex;align-items:flex-start;gap:12px;border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+.eb-results-disclosure svg{color:var(--green);margin-top:4px}
+.eb-inner .eb-results-disclosure p{margin:0;font-size:.8rem}
+.eb-inner .eb-contact-layout{padding-top:8px;gap:8%}
+.eb-inner .eb-address-panel{background:var(--green);color:var(--paper);padding:42px 10%;border-radius:160px 160px 6px 6px;align-self:start}
+.eb-address-icon{width:52px;height:52px;display:grid;place-items:center;border:1px solid #a5af9b;border-radius:50%;margin:0 auto 24px}
+.eb-inner .eb-address-panel p{color:var(--paper)}
+.eb-inner .eb-address-panel h2{font-size:clamp(2rem,3vw,3rem);margin:24px 0;line-height:1.12}
+.eb-address-panel h2 small{display:block;font:400 .65rem Manrope,sans-serif;text-transform:uppercase;letter-spacing:.2em;margin-top:14px}
+.eb-inner .eb-address-panel .eb-button{background:var(--paper);color:var(--green);border-color:var(--paper)}
+.eb-inner .eb-address-panel .eb-button:hover{background:var(--sand)}
+.eb-inner .eb-address-panel .eb-address-caption{font-size:.65rem;margin-top:12px;color:#e7ecdf}
+.eb-inner .eb-contact-details>section{padding:25px 0}
+.eb-inner .eb-contact-details>section:first-child{padding-top:0}
+.eb-inner .eb-large-phone{font-size:clamp(1.8rem,3vw,2.6rem);letter-spacing:-.035em}
+
+/* Forms stay still, readable, and usable on small screens. */
+.eb-inner .eb-book-layout{padding-top:8px;gap:7%;max-width:1400px;grid-template-columns:minmax(0,.85fr) minmax(0,1.2fr)}
+.eb-book-photo{overflow:hidden;border-radius:180px 180px 4px 4px}
+.eb-inner .eb-book-aside h2{font-size:1.65rem;line-height:1.3;letter-spacing:-.03em}
+.eb-inner .eb-book-form,.eb-inner .eb-success{border-radius:8px;padding:32px}
+.eb-inner .eb-field input,.eb-inner .eb-field select,.eb-inner .eb-field textarea,.eb-inner .eb-dashboard-tools select{border-color:#89927f;font-size:1rem;background:#fffcf7}
+.eb-inner .eb-selected-service,.eb-inner .eb-preview-notice{background:#edf0e6;border-color:var(--line);border-radius:4px}
+.eb-inner .eb-calendar{background:#fffcf7;border-radius:5px}
+.eb-inner .eb-calendar-top button{width:44px;height:44px}
+.eb-inner .eb-calendar-grid button{min-height:44px;aspect-ratio:auto}
+.eb-inner .eb-book-updates{border-color:var(--line);font-size:.85rem}
+.eb-inner .eb-contact-choice label{min-height:44px}
+.eb-inner .eb-privacy-link{padding:9px 0}
+.eb-privacy-nav{max-width:1400px;margin:0 auto 32px;padding:0 7%;display:flex;gap:10px;flex-wrap:wrap}
+.eb-privacy-nav a{display:flex;align-items:center;min-height:44px;padding:10px 18px;border:1px solid var(--line);border-radius:24px;font-size:.8rem}
+.eb-privacy-nav a:hover{background:var(--sand)}
+.eb-inner .eb-prose{max-width:880px;margin:0 auto 70px;padding:12px 46px 36px;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+.eb-inner .eb-prose h2{scroll-margin-top:30px;font-size:1.7rem}
+.eb-inner .eb-prose ul{padding-left:22px}
+.eb-inner .eb-staff{background:var(--bg)}
+.eb-inner .eb-staff-sidebar{background:var(--sand)}
+.eb-inner .eb-search{border-color:#89927f}
+.eb-inner .eb-login{min-height:100svh;max-width:560px;padding:60px 28px}
+.eb-inner .eb-login form{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:28px}
+.eb-inner .eb-login h1{font-weight:400;letter-spacing:-.04em}
+@media(prefers-reduced-motion:no-preference){
+  .eb-inner .eb-page-heading{animation:eb-enter .65s ease-out both}
+  .eb-inner .reveal.is-in{animation-duration:.75s}
+  .eb-inner .reveal:focus-within{animation:none}
+}
+@media(max-width:1100px){
+  .eb-inner .eb-page-heading{padding:50px 6% 36px;gap:18px 6%}
+  .eb-inner .eb-menu-layout{gap:4%;grid-template-columns:minmax(0,.65fr) minmax(0,1.5fr)}
+  .eb-inner .eb-menu-photo img{height:300px}
+  .eb-inner .eb-service-row{padding:22px}
+  .eb-menu-group-heading{padding:24px 22px}
+  .eb-inner .eb-book-form{padding:26px}
+  .eb-inner .eb-about-portrait img{height:520px}
+}
+@media(max-width:820px){
+  .eb-inner .eb-page-heading{grid-template-columns:1fr;gap:16px}
+  .eb-inner .eb-page-intro{max-width:570px;margin:0}
+  .eb-inner .eb-menu-layout{grid-template-columns:1fr}
+  .eb-inner .eb-menu-layout>aside{display:block;position:static;order:2}
+  .eb-menu-photo{display:none}
+  .eb-menu-help{background:var(--sand);padding:25px;border-radius:6px}
+  .eb-menu-help h2{font-size:1.5rem}
+  .eb-menu-count{display:none}
+  .eb-inner .eb-about-detail{gap:5%}
+  .eb-inner .eb-about-portrait img{height:490px}
+  .eb-inner .eb-about-detail h2{font-size:2.2rem}
+  .eb-inner .eb-results-empty{gap:6%}
+  .eb-inner .eb-address-panel{padding:40px 7%;border-radius:120px 120px 5px 5px}
+  .eb-inner .eb-book-layout{grid-template-columns:1fr;max-width:680px;gap:28px}
+  .eb-inner .eb-book-aside{display:block;order:2;background:var(--sand);padding:26px;border-radius:6px}
+  .eb-book-photo{display:none}
+  .eb-inner .eb-book-aside h2{margin-top:0}
+  .eb-inner .eb-book-help{margin-top:22px;padding-top:20px}
+  .eb-inner .eb-prose{margin:0 6% 60px;padding:8px 30px 30px}
+}
+@media(max-width:580px){
+  .eb-inner .eb-page-heading{padding:38px 6% 30px;gap:14px}
+  .eb-inner .eb-page-heading h1{font-size:2.65rem}
+  .eb-inner .eb-page-intro{font-size:.875rem}
+  .eb-menu-toolbar{padding:15px 0;margin-bottom:24px}
+  .eb-inner .eb-filter-row{gap:7px}
+  .eb-inner .eb-filter-row button{font-size:.72rem;padding:10px 13px}
+  .eb-inner .eb-menu-section{padding-top:0}
+  .eb-menu-group-heading{padding:22px 18px}
+  .eb-inner .eb-menu-group h2{font-size:1.8rem}
+  .eb-inner .eb-service-row{padding:20px 18px;gap:12px}
+  .eb-inner .eb-service-row h3{font-size:.875rem}
+  .eb-inner .eb-service-action a{padding:9px 10px;font-size:.7rem;gap:4px}
+  .eb-inner .eb-service-action>span{font-size:.8rem}
+  .eb-inner .eb-cta{padding:45px 6%}
+  .eb-inner .eb-cta h2{font-size:2.4rem}
+  .eb-inner .eb-footer-main{grid-template-columns:1fr 1fr}
+  .eb-inner .eb-footer-main>div:first-child{grid-column:1/-1}
+  .eb-inner .eb-about-detail,.eb-inner .eb-contact-layout,.eb-inner .eb-results-empty{padding-top:0;gap:30px;grid-template-columns:1fr}
+  .eb-inner .eb-about-portrait img{height:390px}
+  .eb-inner .eb-about-detail h2{font-size:2.4rem}
+  .eb-results-placeholder{min-height:290px;border-radius:160px 160px 5px 5px;padding:32px 20px}
+  .eb-empty-frame{width:100px;height:120px;margin-bottom:18px}
+  .eb-inner .eb-results-empty h2{font-size:2.35rem}
+  .eb-inner .eb-address-panel{padding:38px 25px}
+  .eb-inner .eb-address-panel h2{font-size:2.6rem}
+  .eb-inner .eb-large-phone{font-size:2.2rem}
+  .eb-inner .eb-book-layout{padding:0 4% 50px}
+  .eb-inner .eb-book-form,.eb-inner .eb-success{padding:22px 17px}
+  .eb-inner .eb-book-aside{padding:23px}
+  .eb-inner .eb-calendar{padding:10px 8px}
+  .eb-inner .eb-calendar-grid{gap:2px}
+  .eb-inner .eb-calendar-grid button{min-width:0;padding:0}
+  .eb-privacy-nav{padding:0 6%;gap:7px;margin-bottom:25px}
+  .eb-privacy-nav a{padding:9px 13px;font-size:.75rem}
+  .eb-inner .eb-prose{padding:4px 20px 22px}
+  .eb-inner .eb-prose h2{font-size:1.55rem;margin:28px 0 14px}
+  .eb-inner .eb-login{padding:35px 18px}
+  .eb-inner .eb-login form{padding:22px 18px}
+}

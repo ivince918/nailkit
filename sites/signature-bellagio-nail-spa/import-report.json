@@ -1,0 +1,132 @@
+{
+  "createdAt": "2026-10-05T03:43:31.455Z",
+  "sources": [
+    {
+      "id": "signature",
+      "urls": [
+        "https://www.google.com/maps?cid=9589898982454186941",
+        "https://www.yelp.com/biz/signature-nail-spa-vallejo"
+      ]
+    },
+    {
+      "id": "bellagio",
+      "urls": [
+        "https://www.google.com/maps?cid=15287164325555185933",
+        "https://booksy.com/en-us/1067489_bellagio-nail-spa_nail-salon_103417_american-canyon"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "locationId": "signature",
+      "file": "signature-3.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrO2aIobqtg-KMcx3c_s51fJZ_ygyM_kRH2Z43ffujpHNFxcs0xK9DKcld0_G0L3eG_x1jMcGU-0lrrkMwSjLNnVsbvHYAZk70aDhnfSwDYK_hBdfdl6VfX_UFdNxKgtnWYkkgxQ=w2400-h2400-k-no",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "alt": "White French tips with delicate daisies and crystal details at Signature Nail Spa"
+    },
+    {
+      "locationId": "bellagio",
+      "file": "bellagio-5.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkh0AVRSFS-w2XaojHxmJvtsSUohFcbzQ2tST00DXoGD1ETMI8JLIXv-9AzwDNy_TZQPJJe9MDLJHnrbtDd5SuhUQxfgvUtPKXNgo3NCwvZLLVcy9uG06cEMQqvS2UdC_Q1IbuOpnRzoQ=w2400-h2400-k-no",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "alt": "Soft pink almond nails shared by Bellagio Nail Spa"
+    },
+    {
+      "locationId": "signature",
+      "file": "signature-1.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfeV4V5obOeV-yUOjvvYLejgzRdiO3kpbDoHTuQ9-okkRiWQ7yplmVLTrtC4oR1sflDJxP9Pr0wPzcMTE-JW-zCxh3aCT0h9fVGH7k5WIuMRO__SeVGwq_Oz5cafGAXjyVIMiuDg=w2400-h2400-k-no",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "alt": "Purple stiletto nails with glitter, butterfly and crystal accents at Signature Nail Spa"
+    },
+    {
+      "locationId": "bellagio",
+      "file": "bellagio-2.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkagdKWOmE4a0bAXsC8Lvg9Ytzuh23dxhdEPUcAtIiZwipSy8hBTjN17TZG8MJw30FCfhzFRuaFNmTc1DrI3rino_kw_mr2mq-l-4fLIFjmCqRLCFwR3CeOm5mnnKWG0QgqYv4BAOUtKya1=w2400-h2400-k-no",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "alt": "Powder-blue and white French manicure shared by Bellagio Nail Spa"
+    },
+    {
+      "locationId": "signature",
+      "file": "signature-5.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-M5OfkznhpcO3PTovYeVkG0--lmSoprbqktKHuX9fJLtjuYfoOFnnyRVwFccHgoEGHd3YeYBXcEXrUpmh6mxt4LFZZKBpJjzJXWfZJ03ifGqvWCFiXp7ZeBcfFV-aA9UPxisSrg=w2400-h2400-k-no",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "alt": "Emerald glitter tips with floral and butterfly details at Signature Nail Spa"
+    },
+    {
+      "locationId": "bellagio",
+      "file": "bellagio-3.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9aOJJ2ihYhwbz7yRDhWmcLuedxl3DxqojyyS0o-sSLJbAGd_0AZmsWWSRnxXrEArFk58h-9fv5AYHCU08nMa3aKf8FUdF7ihyKG1i1GRHHDrq4BNDzoMynMj2Ud5u9IkuPV3EYVupeWw=w2400-h2400-k-no",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "alt": "Pink and cobalt blue nail art shared by Bellagio Nail Spa"
+    },
+    {
+      "locationId": "signature",
+      "file": "signature-2.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlATXnNK4fbvEwfVGTLPsHL0dHnC0FFdGbVhHnwF-G8kbXoS8q_5WPh4yOqoG_yUh1Lr74IF17P2ointyKXAkXfDRUb1NZ_8mTXJLNjXOLLiF4L7Vf6XIgGlkJFOUUTRAxoNJ-A=w2400-h2400-k-no",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "alt": "Pink nails with white line art, shared by Signature Nail Spa"
+    },
+    {
+      "locationId": "bellagio",
+      "file": "bellagio-4.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksEMzqFkCgIa5_aWTsd6avjouXL7mzIZo4JQ3eTn15K30-eSl0HpBhGYfbXKCCjA0c831fdZzVL35E4BzVT7odUSoAAQhWw5zeFhbTiIu1b-qsdJZDEaIT_ypnjcuMt2Xq0XhiEQ38xKs=w2400-h2400-k-no",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "alt": "Red-orange nail design shared by Bellagio Nail Spa"
+    },
+    {
+      "locationId": "signature",
+      "file": "signature-4.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWniBGM5ydcseIwCxqMooTDDJau_7jk2EgQHcXez5W-j1mG1j_IL_DRxUm_dWOP2_2k7pWbxqlTlT8v2u34mPeIMm5Ad8py9Nd19Slh9Ym2cydZnr5BvdACG6wHL9ZlbUaVD3-7G=w2400-h2400-k-no",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "alt": "Bright neon French tips at Signature Nail Spa"
+    },
+    {
+      "locationId": "bellagio",
+      "file": "bellagio-6.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbPRpzPwoAFv27d8PxKvD8zMIknV2uWn9yzefC25fFFX0XGmYLV-4cvXQNKNwXmFtSflY2UxPYRt8ihS2J9Z2TayIx2DlTk6sdTgsHYY_LpjctMTuZ4t3noE8zI8RFj7U1prhA=w2400-h2400-k-no",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "alt": "Black and white graphic French tips at Bellagio Nail Spa"
+    },
+    {
+      "locationId": "signature",
+      "file": "signature-7.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZp90PzXzGdbPLf7RJAmOE4TE63K-EFZJswNFbxZyjfhcKqecF-gXdKLKhKaLn9oEpmzP03li0wSBTIF8BJMRwXHik3MSHFARn1FX9Greo_wUcN7_lv4cuWM2wS_tDbZ_7g5HbYA=w2400-h2400-k-no",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "alt": "Orange and black Halloween nail art at Signature Nail Spa"
+    },
+    {
+      "locationId": "bellagio",
+      "file": "bellagio-7.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwARPXQRHcquk8oIBDz9Uw9fpuwBgx_4ebCUXFTY51I6umawb6UYfm-gqRfx-1xKmTG2bw33ZXrqxX4hmxfX9D7s5luBOZVw5eM1nUEmPj0UZrH3AilKoVoDCkvpe3UXJIu9L_U77hm56O=w2400-h2400-k-no",
+      "attribution": "Bellagio Nails Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=15287164325555185933",
+      "alt": "Pink glitter nails with ribbon designs at Bellagio Nail Spa"
+    },
+    {
+      "locationId": "signature",
+      "file": "signature-6.jpg",
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNcBR9i7JV6EC2AQczLJlLAVqiLBiwwpQ13WXelEvGSWGKl7pOW7IRhdoeYW-BvyPz66GnzaOonHsLcC4fpu3eJEsvLeyYjS_cAvTJi_dYIK_NSCwUf1SOQPQ8g34NLSEaUE0=w2400-h2400-k-no",
+      "attribution": "Signature Nail Spa · Google Maps",
+      "sourceUrl": "https://www.google.com/maps?cid=9589898982454186941",
+      "alt": "Signature Nail Spa storefront in Vallejo"
+    }
+  ],
+  "notes": [
+    "Both locations belong to the same owner according to the user.",
+    "Hours, addresses and phones verified in the live Google Maps listings.",
+    "Services verified on Signature Yelp and Bellagio Booksy; prices omitted pending owner confirmation.",
+    "Photos selected from each listing’s By owner gallery. Listing imagery is for the prospect preview; replace with owner-supplied originals before public launch.",
+    "No reviews or aggregate ratings are reproduced. Signature requests are preview-only; Bellagio links to the existing Booksy page."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "name": "nailkit",
+  "name": "webdesign",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -8,16 +8,19 @@
     "sites/*"
   ],
   "scripts": {
-    "new": "node generator/cli.mjs",
-    "check": "node generator/check.mjs",
+    "new": "node generator/new.mjs",
+    "check": "node generator/check-business.mjs",
     "deploy": "node generator/deploy.mjs",
     "dev": "node generator/run.mjs dev",
     "build": "node generator/run.mjs build",
     "list": "node generator/list.mjs",
     "inline": "node generator/inline.mjs",
-    "studio": "node builder/server.mjs",
     "test:builder": "node --test builder/*.test.mjs",
-    "generate": "node builder/generate.mjs"
+    "new:salon": "node generator/cli.mjs",
+    "generate:salon": "node builder/generate.mjs",
+    "studio:salon": "node builder/server.mjs",
+    "check:salon": "node generator/check.mjs",
+    "test": "node --test generator/business.test.mjs builder/*.test.mjs"
   },
   "devDependencies": {
     "puppeteer": "^25.10.0",

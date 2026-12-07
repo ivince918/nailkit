@@ -165,7 +165,7 @@ export function BookCTA({ config }) {
   const openDays = hours.filter((h) => !h.closed).length
   const WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven']
   return (
-    <section className="relative overflow-hidden px-5 sm:px-8 py-24 sm:py-32 text-center" style={{ background: 'var(--invert-bg)' }}>
+    <section className="booking-cta relative overflow-hidden px-5 sm:px-8 py-24 sm:py-32 text-center" style={{ background: 'var(--invert-bg)' }}>
       <div className="grain" />
       <div className="relative mx-auto max-w-2xl" style={{ color: 'var(--invert-fg)' }}>
         <h2 className="display reveal text-[clamp(30px,5.4vw,54px)]">Book your next visit</h2>
@@ -179,10 +179,10 @@ export function BookCTA({ config }) {
             rel={links.bookExternal ? 'noopener noreferrer' : undefined}
             className="btn btn-primary !px-7 !py-4 text-[15px]"
           >
-            {links.bookExternal ? 'Book online' : 'Request a time'} <ArrowRight size={16} />
+            {config.locations?.length > 1 ? 'Choose your salon' : links.bookExternal ? 'Book online' : 'Request a time'} <ArrowRight size={16} />
           </a>
-          <a href={`tel:${phone}`} className="btn !px-7 !py-4 text-[15px] border border-white/25 text-white hover:bg-white/10">
-            <Phone size={15} /> {phoneDisplay}
+          <a href={config.locations?.length > 1 ? links.visit : `tel:${phone}`} className="btn !px-7 !py-4 text-[15px] border border-white/25 text-white hover:bg-white/10">
+            <Phone size={15} /> {config.locations?.length > 1 ? 'Explore our locations' : phoneDisplay}
           </a>
         </div>
       </div>

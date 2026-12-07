@@ -1,5 +1,5 @@
 /*
- * Turns a raw Places API payload into a salon.config.json.
+ * Turns a raw Places API payload into a business.config.json.
  *
  * Rule followed throughout: never invent a verifiable fact. No made-up founding
  * years, award claims, staff counts, or prices. Everything asserted here is
@@ -247,6 +247,8 @@ export function deriveConfig(d, { photos = [], themeOverride = null, bookingUrl 
 
   return {
     slug,
+    industry: 'nail-salon',
+    schemaType: 'NailSalon',
     placeId: d.id,
     generatedAt: new Date().toISOString(),
     name,

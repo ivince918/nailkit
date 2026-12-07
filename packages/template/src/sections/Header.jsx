@@ -21,12 +21,13 @@ export function navFor(config, page = 'home') {
     reviews: (config.reviews || []).length > 0,
     book: (config.hours || []).length > 0 && (config.services || []).length > 0,
   }
-  return NAV.filter((n) => present[n.key] !== false).map((n) => ({ ...n, href: links[n.key] }))
+  return NAV.filter((n) => present[n.key] !== false).map((n) => ({ ...n, label: n.key === 'visit' && config.locations?.length > 1 ? 'Locations' : n.label, href: links[n.key] }))
 }
 
 /** Utility strip above the nav: socials on the left, Google rating + call on the right. */
 export function TopBar({ config }) {
   const { social = {}, rating, reviewCount, phoneDisplay, phone, mapsUrl, showRating = true } = config
+  if (config.locations?.length > 1) return <div className="multi-topbar"><div><span>{config.topbarLabel || 'YOUR MOMENT, CLOSER TO HOME'}</span>{config.locations.map(location => <a key={location.id} href={`tel:${location.phone}`}>{location.address.city} <span>{location.phoneDisplay}</span></a>)}</div></div>
   return (
     <div className="hidden md:block border-b" style={{ background: 'var(--invert-bg)', borderColor: 'rgba(255,255,255,0.10)' }}>
       <div className="mx-auto flex max-w-shell items-center justify-between px-8 py-2 text-[12px]" style={{ color: 'var(--invert-fg)' }}>
@@ -84,6 +85,7 @@ export function Nav({ config }) {
   }, [open])
 
   const bookHref = pageLinks.book
+  const multi = config.locations?.length > 1
 
   return (
     <header
@@ -112,10 +114,10 @@ export function Nav({ config }) {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2">
-          <a href={`tel:${phone}`} className="btn btn-ghost hidden sm:inline-flex !py-2.5 !px-4">
+          {!multi && <a href={`tel:${phone}`} className="btn btn-ghost hidden sm:inline-flex !py-2.5 !px-4">
             <Phone size={14} /> <span className="hidden xl:inline">{phoneDisplay}</span><span className="xl:hidden">Call</span>
-          </a>
-          <a href={bookHref} className="btn btn-primary hidden sm:inline-flex !py-2.5 !px-5">{bookingUrl ? 'Book online' : 'Request a time'}</a>
+          </a>}
+          <a href={bookHref} className="btn btn-primary hidden sm:inline-flex !py-2.5 !px-5">{multi ? 'Choose a salon' : bookingUrl ? 'Book online' : 'Request a time'}</a>
           <button
             className="lg:hidden ml-1 p-2 -mr-2"
             onClick={() => setOpen((v) => !v)}
@@ -141,8 +143,8 @@ export function Nav({ config }) {
                 {n.label}
               </a>
             ))}
-            <a href={`tel:${phone}`} className="btn btn-ghost mt-4 w-full">
-              <Phone size={15} /> {phoneDisplay}
+            <a href={multi ? bookHref : `tel:${phone}`} className="btn btn-ghost mt-4 w-full">
+              <Phone size={15} /> {multi ? 'Choose a salon' : phoneDisplay}
             </a>
           </nav>
         </div>

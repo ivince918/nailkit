@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "widths": [
+    1440,
+    375
+  ],
+  "checks": [
+    "home has no artist section",
+    "home ends with studio/map",
+    "About retains artist",
+    "ten stars across two verified reviews",
+    "source-note line removed",
+    "keyboard expand/collapse full review",
+    "Vietnamese rating and controls",
+    "no overflow or browser errors"
+  ]
+}

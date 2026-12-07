@@ -1,5 +1,5 @@
 /* The Vercel serverless function scaffolded into every site as api/book.js. */
-export const bookApiSource = `import config from '../salon.config.json' with { type: 'json' }
+export const bookApiSource = `import config from '../business.config.json' with { type: 'json' }
 
 /*
  * Booking request -> SMS to the salon.
@@ -27,6 +27,9 @@ function throttled(ip, limit = 5, windowMs = 10 * 60 * 1000) {
 }
 
 export default async function handler(req, res) {
+  if (config.bookingDelivery === 'preview') {
+    return res.status(503).json({ ok: false, error: 'This preview does not send appointment requests' })
+  }
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST')
     return res.status(405).json({ ok: false, error: 'Method not allowed' })

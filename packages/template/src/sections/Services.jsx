@@ -18,10 +18,10 @@ export function Services({ config }) {
   const current = services[active]
 
   return (
-    <Section id="services">
+    <Section id={config.serviceSectionId || 'services'}>
       <SectionHead
-        title="From a quick classic to full custom art"
-        blurb="Tap a category to see the full menu."
+        title={config.serviceTitle || 'From a quick classic to full custom art'}
+        blurb={config.serviceBlurb || 'Tap a category to see the full menu.'}
       />
       {config.menuNote && <p className="preview-note">{config.menuNote}</p>}
 
@@ -47,7 +47,7 @@ export function Services({ config }) {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h3 className="display text-[26px] sm:text-[32px]">{current.name}</h3>
           <a href={links.book} className="btn btn-primary !py-3 !px-5 text-[13.5px]">
-            {links.bookExternal ? 'Book online' : 'Request a time'}
+            {links.bookExternal ? config.bookingProvider ? `Book on ${config.bookingProvider}` : 'Book online' : 'Request a time'}
           </a>
         </div>
 
@@ -67,7 +67,7 @@ export function Services({ config }) {
                 <a className="service-book-link text-[15px]" href={links.bookService(label)} onClick={() => window.dispatchEvent(new CustomEvent('salon:select-service', { detail: label }))}>{label}<ArrowRight size={13} aria-hidden="true" /></a>
                 <span className="flex-1 border-b border-dotted opacity-30" style={{ borderColor: 'var(--muted)' }} />
                 <span className="text-[14px] font-semibold tabular-nums" style={{ color: showPrices && price ? 'var(--ink)' : 'var(--muted)' }}>
-                  {showPrices && price ? price : 'Call'}
+                  {showPrices && price ? price : links.bookExternal && config.bookingProvider ? `On ${config.bookingProvider}` : 'Call'}
                 </span>
               </li>
             )
@@ -76,7 +76,7 @@ export function Services({ config }) {
 
         {!showPrices && (
           <p className="mt-6 text-[13px]" style={{ color: 'var(--muted)' }}>
-            Prices depend on length, shape, and design. Call for a quote.
+            {links.bookExternal && config.bookingProvider ? `View current prices and choose your service on ${config.bookingProvider}.` : 'Prices depend on length, shape, and design. Call for a quote.'}
           </p>
         )}
       </div>

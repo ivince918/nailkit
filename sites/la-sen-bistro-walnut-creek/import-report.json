@@ -1,0 +1,38 @@
+{
+  "reviewed": "2026-11-01",
+  "sources": [
+    "https://www.lasenbistro.com/index.html",
+    "https://www.lasenbistro.com/about-us.html",
+    "https://www.lasenbistro.com/menu.html",
+    "https://www.lasenbistro.com/hours--address.html",
+    "https://www.lasenbistro.com/reservation.html",
+    "https://www.opentable.com/restaurant/profile/729187"
+  ],
+  "notes": [
+    "Public restaurant photos from official menu gallery, original files retained. No stock or AI business photography.",
+    "Photography reuse rights not independently established; owner permission needed for production use. Preview is noindex.",
+    "Yelp and Maps could not be fetched; no ratings or reviews copied.",
+    "Home page reservation notice lists 925-448-4147 and lasen.wc@gmail.com; general contact and OpenTable list 925-448-8187. Both preserved by purpose.",
+    "Hours follow official home page; OpenTable hours differ. Confirm before production.",
+    "Original dinner menu image dated 8-11-26 in filename; original lunch image dated 2026-01-15. Prices transcribed from these images.",
+    "Mussels photo excluded because original includes a device overlay.",
+    "OpenTable restaurant ID 729187 is from the official reservation embed, verified against the matching listing."
+  ],
+  "photos": [
+    {
+      "local": "/photos/duck.webp",
+      "source": "https://www.lasenbistro.com/uploads/3/4/4/5/34451238/breassst_orig.jpeg",
+      "attribution": "La Sen Bistro public menu gallery"
+    },
+    {
+      "local": "/photos/onion-soup.webp",
+      "source": "https://www.lasenbistro.com/uploads/3/4/4/5/34451238/fo_orig.jpeg",
+      "attribution": "La Sen Bistro public menu gallery"
+    },
+    {
+      "local": "/photos/scallops.webp",
+      "source": "https://www.lasenbistro.com/uploads/3/4/4/5/34451238/scallops_orig.jpeg",
+      "attribution": "La Sen Bistro public menu gallery"
+    }
+  ]
+}

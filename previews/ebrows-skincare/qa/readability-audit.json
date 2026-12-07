@@ -1,0 +1,524 @@
+[
+  {
+    "width": 1440,
+    "route": "/",
+    "text": [
+      {
+        "selector": ".sk-hero-copy>p",
+        "text": "3D hair-stroke brows, permanent makeup and facials by Truc Le.",
+        "size": "22px",
+        "weight": "400",
+        "line": "35.2px",
+        "color": "rgb(245, 240, 231)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-treatment-caption h3",
+        "text": "Permanent makeup",
+        "size": "36px",
+        "weight": "400",
+        "line": "43.2px",
+        "color": "rgb(53, 45, 38)",
+        "font": "Newsreader, Georgia, serif"
+      },
+      {
+        "selector": ".sk-treatment-caption p",
+        "text": "3D hair-stroke brows, eyeliner & lip color",
+        "size": "17px",
+        "weight": "400",
+        "line": "27.2px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-photo-price",
+        "text": "From $200",
+        "size": "15px",
+        "weight": "400",
+        "line": "24px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-appointment li p",
+        "text": "Browse the full menu, with prices listed.",
+        "size": "20px",
+        "weight": "400",
+        "line": "32px",
+        "color": "rgb(245, 240, 231)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-faq summary",
+        "text": "Is my appointment confirmed when I submit a request?",
+        "size": "18px",
+        "weight": "400",
+        "line": "27px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main>div:not(:first-child)",
+        "text": "Treatments & pricesAboutInstagram",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main p",
+        "text": "Brows, permanent makeup and skincare in Westminster, California.",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-bottom",
+        "text": "© 2026 Ebrows ArtistryEditorial photographs, not client results.P",
+        "size": "13px",
+        "weight": "400",
+        "line": "20.8px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-brand-caption",
+        "text": "Skin & brow artistry",
+        "size": "11px",
+        "weight": "400",
+        "line": "14.3px",
+        "color": "rgb(245, 240, 231)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/services/",
+    "text": [
+      {
+        "selector": ".sk-footer-main>div:not(:first-child)",
+        "text": "Treatments & pricesAboutInstagram",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main p",
+        "text": "Brows, permanent makeup and skincare in Westminster, California.",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-bottom",
+        "text": "© 2026 Ebrows ArtistryEditorial photographs, not client results.P",
+        "size": "13px",
+        "weight": "400",
+        "line": "20.8px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-brand-caption",
+        "text": "Skin & brow artistry",
+        "size": "11px",
+        "weight": "400",
+        "line": "14.3px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-service-card h3",
+        "text": "Permanent Makeup Eyebrows",
+        "size": "28px",
+        "weight": "500",
+        "line": "35px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-service-card>p",
+        "text": "Long-lasting color shaped to your face, for defined brows without",
+        "size": "20px",
+        "weight": "400",
+        "line": "33px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-service-card .sk-text-link",
+        "text": "Request",
+        "size": "17px",
+        "weight": "500",
+        "line": "25.5px",
+        "color": "rgb(109, 72, 53)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/about/",
+    "text": [
+      {
+        "selector": ".sk-appointment li p",
+        "text": "Browse the full menu, with prices listed.",
+        "size": "20px",
+        "weight": "400",
+        "line": "32px",
+        "color": "rgb(245, 240, 231)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main>div:not(:first-child)",
+        "text": "Treatments & pricesAboutInstagram",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main p",
+        "text": "Brows, permanent makeup and skincare in Westminster, California.",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-bottom",
+        "text": "© 2026 Ebrows ArtistryEditorial photographs, not client results.P",
+        "size": "13px",
+        "weight": "400",
+        "line": "20.8px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-brand-caption",
+        "text": "Skin & brow artistry",
+        "size": "11px",
+        "weight": "400",
+        "line": "14.3px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-artist-copy>p",
+        "text": "Truc Le",
+        "size": "34px",
+        "weight": "400",
+        "line": "54.4px",
+        "color": "rgb(57, 70, 52)",
+        "font": "Newsreader, Georgia, serif"
+      },
+      {
+        "selector": ".sk-about-facts address",
+        "text": "9613 Bolsa Ave, Westminster",
+        "size": "17px",
+        "weight": "400",
+        "line": "27.2px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-client-review blockquote",
+        "text": "Amazing first time collagen facial experience with Thuong! My ski",
+        "size": "23px",
+        "weight": "400",
+        "line": "37.95px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-review-expand",
+        "text": "Read full review",
+        "size": "16px",
+        "weight": "600",
+        "line": "25.6px",
+        "color": "rgb(57, 70, 52)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-client-review figcaption a",
+        "text": "Google",
+        "size": "15px",
+        "weight": "400",
+        "line": "24px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/",
+    "text": [
+      {
+        "selector": ".sk-hero-copy>p",
+        "text": "3D hair-stroke brows, permanent makeup and facials by Truc Le.",
+        "size": "18px",
+        "weight": "400",
+        "line": "28.8px",
+        "color": "rgb(245, 240, 231)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-treatment-caption h3",
+        "text": "Permanent makeup",
+        "size": "29px",
+        "weight": "400",
+        "line": "34.8px",
+        "color": "rgb(53, 45, 38)",
+        "font": "Newsreader, Georgia, serif"
+      },
+      {
+        "selector": ".sk-treatment-caption p",
+        "text": "3D hair-stroke brows, eyeliner & lip color",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-photo-price",
+        "text": "From $200",
+        "size": "15px",
+        "weight": "400",
+        "line": "24px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-appointment li p",
+        "text": "Browse the full menu, with prices listed.",
+        "size": "19px",
+        "weight": "400",
+        "line": "30.4px",
+        "color": "rgb(245, 240, 231)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-faq summary",
+        "text": "Is my appointment confirmed when I submit a request?",
+        "size": "17px",
+        "weight": "400",
+        "line": "25.5px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main>div:not(:first-child)",
+        "text": "Treatments & pricesAboutInstagram",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main p",
+        "text": "Brows, permanent makeup and skincare in Westminster, California.",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-bottom",
+        "text": "© 2026 Ebrows ArtistryEditorial photographs, not client results.P",
+        "size": "13px",
+        "weight": "400",
+        "line": "20.8px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-brand-caption",
+        "text": "Skin & brow artistry",
+        "size": "8px",
+        "weight": "400",
+        "line": "10.4px",
+        "color": "rgb(245, 240, 231)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/services/",
+    "text": [
+      {
+        "selector": ".sk-footer-main>div:not(:first-child)",
+        "text": "Treatments & pricesAboutInstagram",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main p",
+        "text": "Brows, permanent makeup and skincare in Westminster, California.",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-bottom",
+        "text": "© 2026 Ebrows ArtistryEditorial photographs, not client results.P",
+        "size": "13px",
+        "weight": "400",
+        "line": "20.8px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-brand-caption",
+        "text": "Skin & brow artistry",
+        "size": "8px",
+        "weight": "400",
+        "line": "10.4px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-service-card h3",
+        "text": "Permanent Makeup Eyebrows",
+        "size": "27px",
+        "weight": "500",
+        "line": "33.75px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-service-card>p",
+        "text": "Long-lasting color shaped to your face, for defined brows without",
+        "size": "19px",
+        "weight": "400",
+        "line": "31.35px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-service-card .sk-text-link",
+        "text": "Request",
+        "size": "17px",
+        "weight": "500",
+        "line": "25.5px",
+        "color": "rgb(109, 72, 53)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/about/",
+    "text": [
+      {
+        "selector": ".sk-appointment li p",
+        "text": "Browse the full menu, with prices listed.",
+        "size": "19px",
+        "weight": "400",
+        "line": "30.4px",
+        "color": "rgb(245, 240, 231)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main>div:not(:first-child)",
+        "text": "Treatments & pricesAboutInstagram",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-main p",
+        "text": "Brows, permanent makeup and skincare in Westminster, California.",
+        "size": "16px",
+        "weight": "400",
+        "line": "25.6px",
+        "color": "rgb(81, 72, 63)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-footer-bottom",
+        "text": "© 2026 Ebrows ArtistryEditorial photographs, not client results.P",
+        "size": "13px",
+        "weight": "400",
+        "line": "20.8px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-brand-caption",
+        "text": "Skin & brow artistry",
+        "size": "8px",
+        "weight": "400",
+        "line": "10.4px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-artist-copy>p",
+        "text": "Truc Le",
+        "size": "34px",
+        "weight": "400",
+        "line": "54.4px",
+        "color": "rgb(57, 70, 52)",
+        "font": "Newsreader, Georgia, serif"
+      },
+      {
+        "selector": ".sk-about-facts address",
+        "text": "9613 Bolsa Ave, Westminster",
+        "size": "17px",
+        "weight": "400",
+        "line": "27.2px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-client-review blockquote",
+        "text": "Amazing first time collagen facial experience with Thuong! My ski",
+        "size": "20px",
+        "weight": "400",
+        "line": "33px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-review-expand",
+        "text": "Read full review",
+        "size": "16px",
+        "weight": "600",
+        "line": "25.6px",
+        "color": "rgb(57, 70, 52)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      },
+      {
+        "selector": ".sk-client-review figcaption a",
+        "text": "Google",
+        "size": "15px",
+        "weight": "400",
+        "line": "24px",
+        "color": "rgb(53, 45, 38)",
+        "font": "\"DM Sans\", Arial, sans-serif"
+      }
+    ]
+  }
+]

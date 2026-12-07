@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 320,
+      "lang": "en",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 320,
+      "lang": "vi",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 375,
+      "lang": "en",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 375,
+      "lang": "vi",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 1123,
+      "lang": "en",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 1123,
+      "lang": "vi",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 1440,
+      "lang": "vi",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 1920,
+      "lang": "en",
+      "allSixRoutesFit": true
+    },
+    {
+      "width": 1920,
+      "lang": "vi",
+      "allSixRoutesFit": true
+    }
+  ],
+  "errors": []
+}

@@ -1,5 +1,5 @@
 {
-  "name": "@nailkit/template",
+  "name": "@webdesign/template",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -8,7 +8,8 @@
     ".": "./src/index.jsx",
     "./styles.css": "./src/styles.css",
     "./tailwind-preset": "./src/tailwind-preset.js",
-    "./themes": "./src/themes.js"
+    "./themes": "./src/themes.js",
+    "./starter": "./src/BusinessStarter.jsx"
   },
   "dependencies": {
     "lucide-react": "^0.408.0"
