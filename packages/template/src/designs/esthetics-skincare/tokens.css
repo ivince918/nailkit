@@ -10,9 +10,10 @@
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
   --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
   --tracking-display: -0.02em;
---color-paper:#f6f1e9;--color-paper-2:#eee6da;--color-paper-3:#e6dccd;--color-ink:#2a241f;--color-ink-2:#4a423a;--color-muted:#5c534a;--color-rule:#d3c7b5;--color-rule-strong:#b3a58f;
---color-accent:#1f3560;--color-accent-deep:#16264a;--color-accent-ink:#f6f1e9;--color-gold:#a77b25;--color-gold-light:#d6b062;--color-focus:#1f3560;--color-transparent:transparent;
---color-hero:#32251a;--color-overlay:rgba(30,22,16,.9);--color-overlay-soft:rgba(30,22,16,.55);--color-overlay-clear:rgba(30,22,16,0);--color-cream-rule:rgba(246,241,233,.28);--color-error:#9a2f26;
+--color-paper:#faf4ed;--color-paper-2:#f5e8da;--color-paper-3:#ecdccb;--color-card:#fffdf9;--color-ink:#372b26;--color-ink-2:#54463f;--color-muted:#6a5a50;--color-rule:#e3d3c0;--color-rule-strong:#bfa68c;
+--color-accent:#372b26;--color-accent-deep:#221915;--color-accent-ink:#faf4ed;--color-gold:#a87a22;--color-gold-ink:#86601a;--color-gold-light:#d6b062;--color-blush:#eac6ae;--color-blush-soft:#f6e3d6;--color-terracotta:#a36f58;--color-sage:#8e9b84;--color-sage-soft:#e6e9dc;--color-sage-deep:#4f5d48;--color-espresso:#2e2420;--color-focus:#372b26;--color-transparent:transparent;
+--color-hero:#32251a;--color-overlay:rgba(30,22,16,.9);--color-overlay-soft:rgba(30,22,16,.55);--color-overlay-clear:rgba(30,22,16,0);--color-cream-rule:rgba(250,244,237,.24);--color-error:#9a2f26;
+--shadow-soft:0 28px 60px -32px rgba(55,43,38,.38);--radius-photo:14px;
 --font-display:'Be Vietnam Pro',Arial,sans-serif;--font-body:'Be Vietnam Pro',Arial,sans-serif;--container:1280px;--gutter:56px;--gap-columns:48px;--dur-long:700ms;
 --fs-body:18px;--fs-lead:21px;--fs-h3:28px;--fs-h2:56px;--fs-h1:72px;--fs-display:clamp(52px,5vw,76px)
 }
