@@ -1,13 +1,13 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 const useIsoLayout=typeof window!=='undefined'?useLayoutEffect:useEffect;
-import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, Phone, Languages, ArrowRight } from 'lucide-react';
+import { Plus, Menu, X, MapPin, Clock3, Star, Check, Phone, Languages, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '../../hooks/useScrollReveal.js';
 import { ICONS } from './icons.js';
-import { FACE, DIVIDER, ULINE } from './linework.js';
+import { DIVIDER } from './linework.js';
 import './skincare.css';
 
 // Final design, 2026-12-07 (Brian's spec merging directions A, B and C). A supplies the React site, the bilingual
-// content and the booking flow; B supplies Fraunces, the hair-stroke motif, the face map and the visit card;
+// content and the booking flow; B supplies Fraunces, the hair-stroke motif and the visit card;
 // C supplies the arch, the tab labels, the menu cards, the reviews panel and the palette.
 
 // Controlled switch adapted from SmoothUI's Animated Toggle via 21st.dev.
@@ -24,8 +24,8 @@ function Mark({ paths }) {
 // Lockup as on her signage: "Ebrows Artistry" over "Advanced Skincare".
 function Brand({ c }) {
   const p = c.brand.markPaths;
-  return <a className="sk-brand" href="/" aria-label={`${c.brand.wordmark} ${c.brand.subtitle}`} style={{ '--mark-crescent': p.crescentColor, '--mark-letters': p.lettersColor }}>
-    <Mark paths={p}/><span className="sk-brand-text"><span className="sk-wordmark">{c.brand.wordmark}</span><span className="sk-brand-caption">{c.brand.subtitle}</span></span>
+  return <a className="sk-brand" href="/" style={{ '--mark-crescent': p.crescentColor, '--mark-letters': p.lettersColor }}>
+    <Mark paths={p}/><span className="sk-brand-text"><span className="sk-wordmark">{c.brand.wordmark}</span>{' '}<span className="sk-brand-caption">{c.brand.subtitle}</span></span>
   </a>;
 }
 const IMG=name=>`/web/${name}.webp`;
@@ -44,7 +44,6 @@ function Ring({name}) { return <span className="sk-ring"><Icon name={name}/></sp
 function IconRow({names,t,className='',label}) { return <ul className={`sk-icon-row ${className}`.trim()} aria-label={label}>{names.map(n=><li key={n}><Ring name={n}/><span>{t.icons[n]}</span></li>)}</ul>; }
 // The recurring motif from direction B: a row of hair strokes, used as the divider above headings and under the hero script word.
 function Strokes() { return <svg className="sk-strokes" viewBox="0 0 320 36" fill="none" stroke="currentColor" strokeWidth="1.15" strokeLinecap="round" aria-hidden="true" focusable="false" dangerouslySetInnerHTML={{__html:DIVIDER}}/>; }
-function Uline() { return <svg className="sk-uline" viewBox="0 0 300 20" preserveAspectRatio="none" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" aria-hidden="true" focusable="false" dangerouslySetInnerHTML={{__html:ULINE}}/>; }
 function SecHead({ title, desc, center = false, as: Heading = 'h2', id }) {
   return <div className={`sk-sec-head ${center?'sk-center':''} reveal`}><Strokes/><Heading id={id}>{title}</Heading>{desc&&<p>{desc}</p>}</div>;
 }
@@ -67,7 +66,7 @@ function RatingStars({ value, size = 18 }) {
 // One rating line, Dream Exotics style: number, stars, source marks, count. Google and Yelp combined.
 function Rating({ c, t, size = 20, href = '/#reviews' }) {
   const r=c.reviewSummary;
-  return <a className="sk-rating" href={href} aria-label={t.ratingLine}><span className="sk-rating-n" aria-hidden="true">{r.rating.toFixed(1)}</span><RatingStars value={r.rating} size={size}/><span className="sk-rating-src" aria-hidden="true"><GoogleG size={22}/><YelpMark size={22}/></span><span aria-hidden="true">{t.ratingCount}</span></a>;
+  return <a className="sk-rating" href={href} aria-label={`${r.rating.toFixed(1)} ${t.ratingCount} (Google, Yelp)`}><span className="sk-rating-n" aria-hidden="true">{r.rating.toFixed(1)}</span><RatingStars value={r.rating} size={size}/><span className="sk-rating-src" aria-hidden="true"><GoogleG size={22}/><YelpMark size={22}/></span><span aria-hidden="true">{t.ratingCount}</span></a>;
 }
 function Stars({ n = 5, size = 18 }) { return <span className="sk-stars" aria-hidden="true">{Array.from({ length: n }, (_, i) => <Star key={i} size={size} fill="currentColor" strokeWidth={0}/>)}</span>; }
 
@@ -87,11 +86,10 @@ function Book({ c, label, href = '/book/', compact = false, submit = false, clas
 function Link({ href, children, className = '', ...rest }) {
   return <a className={`sk-text-link ${className}`.trim()} href={href} {...rest}>{children}</a>;
 }
-const MENUS=[['makeup','Permanent Makeup',['natural','lips','lasting','safe'],'lip-pigment','hairstroke'],['skin','Advanced Skincare',['cleanse','hydrate','brighten','soothe'],'serum-glass','hydrate']];
+const MENUS=[['makeup','Permanent Makeup',['natural','lips','lasting','safe'],'lip-pigment'],['skin','Advanced Skincare',['cleanse','hydrate','brighten','soothe'],'serum-glass']];
 // Menu order follows her brochure: brows first, then eyes and lips; skincare from the signature facial upward in price.
 const ORDER={makeup:[10,11,12,13,14,15],skin:[1,6,2,5,3,7,8,9,4]};
 const service=(c,n)=>c.services.find(s=>s.id===`treatment-${n}`);
-const fromPrice=(c,t,category)=>`${t.from} $${Math.min(...c.services.filter(s=>s.category===category).map(s=>s.priceUsd))}`;
 const price=(s,t)=>`${s.startingAt?`${t.from} `:''}$${s.priceUsd}`;
 
 // Header: clear over the top of the page, a translucent cream material once content is underneath. It slides away
@@ -147,25 +145,17 @@ function Hero({ c,t }) {
     </div></div><Photo c={c} className="sk-hero-tile" src={IMG('brows-shading-1')} alt={t.galleryShading} width="740" height="740" eager/></div></figure>
   </div><div className="sk-container sk-hero-bar"><ContactBar c={c} t={t}/></div></section>;
 }
-// Band under the hero: her two menus with their starting prices, then the two facts a new visitor asks about.
-function Band({c,t}) {
-  return <section className="sk-band" aria-label={t.treatments}><ul className="sk-container sk-band-list">
-    {MENUS.map(([key,category,,,icon])=><li key={key}><a href={`/services/#${key}`}><Ring name={icon}/><span className="sk-band-text"><strong>{t[key]}</strong><span>{fromPrice(c,t,category)}</span></span></a></li>)}
-    <li><div><Ring name="certified"/><span className="sk-band-text"><strong>{t.bandYears}</strong><span>{t.bandLicensed}</span></span></div></li>
-    <li><a href="/#reviews"><span className="sk-ring sk-ring-src"><GoogleG size={20}/><YelpMark size={20}/></span><span className="sk-band-text"><strong>{c.reviewSummary.rating.toFixed(1)} <RatingStars value={c.reviewSummary.rating} size={16}/></strong><span>{t.ratingCount}</span></span></a></li>
-  </ul></section>;
-}
 // C's espresso bar, reduced to where, when and the language spoken. The phone number lives in the header and the hero.
 function ContactBar({c,t}) {
   return <div className="sk-contact-bar"><a href={c.mapUrl} target="_blank" rel="noreferrer"><MapPin size={22} aria-hidden="true"/><span>{c.address}</span></a><span><Clock3 size={22} aria-hidden="true"/><span>{t.hours}</span></span><span lang="vi"><Languages size={22} aria-hidden="true"/><span>{c.translations.vi.bandLanguage}</span></span></div>;
 }
 // A real pair shown the way C frames it: two photos, BEFORE and AFTER tabs, her mark on the seam. Singles are one frame.
 function Frames({c,t,item}) {
-  const label=t.work[item.label];const mark=null;
+  const label=t.work[item.label];
   if(item.layout==='single')return <div className="sk-frames"><div className="sk-frame"><Photo c={c} {...item.photo} alt={label}/></div></div>;
   return <div className={`sk-frames sk-frames-${item.layout}`}>
     <div className="sk-frame"><Photo c={c} {...item.before} alt={`${label}: ${t.before}`}/><span className="sk-tab sk-tab-l">{t.before}</span></div>
-    <div className="sk-frame"><Photo c={c} {...item.after} alt={`${label}: ${t.after}`}/><span className={`sk-tab ${item.layout==='split'?'sk-tab-r':'sk-tab-l'} sk-tab-${item.tone||'gold'}`}>{t.after}</span></div>{mark}</div>;
+    <div className="sk-frame"><Photo c={c} {...item.after} alt={`${label}: ${t.after}`}/><span className={`sk-tab ${item.layout==='split'?'sk-tab-r':'sk-tab-l'} sk-tab-${item.tone||'gold'}`}>{t.after}</span></div></div>;
 }
 function Work({c,t}) {
   const p=c.brand.markPaths;
@@ -185,7 +175,7 @@ function Gallery({c,t}) {
 // Request link that preselects the treatment on the booking page.
 function MenuCards({c,t,language,detail=false}) {
   return <div className="sk-treatment-pair">{MENUS.map(([key,,icons,photo],k)=><article className={`sk-treatment-feature sk-menu-${key} reveal`} style={{'--i':k}} id={detail?key:undefined} key={key}>
-    <header className="sk-menu-head"><div><h3 className="sk-menu-title" aria-label={t[key]}><span className="sk-mt-caps" aria-hidden="true">{t[`${key}Caps`]}</span><span className="sk-mt-script" aria-hidden="true">{t[`${key}Script`]}</span></h3><p>{t[`${key}Desc`]}</p></div><div className="sk-treatment-image"><Photo c={c} src={IMG(photo)} width="1120" height="1400"/></div></header>
+    <header className="sk-menu-head"><div><h3 className="sk-menu-title" aria-label={t[key]} aria-level={detail?2:3}><span className="sk-mt-caps" aria-hidden="true">{t[`${key}Caps`]}</span><span className="sk-mt-script" aria-hidden="true">{t[`${key}Script`]}</span></h3><p>{t[`${key}Desc`]}</p></div><div className="sk-treatment-image"><Photo c={c} src={IMG(photo)} width="1120" height="1400"/></div></header>
     <ul className="sk-prices">{ORDER[key].map(n=>{const s=service(c,n);const local=language==='vi'?s.vi:s;return <li key={s.id} className={detail?'sk-service-card':undefined} data-service-id={detail?s.id:undefined}>
       <span className="sk-p-name">{local.name}</span><span className="sk-p-dots" aria-hidden="true"/><span className="sk-p-price">{price(s,t)}</span>
       {(detail||n===11)&&<span className="sk-p-desc">{local.description}</span>}
@@ -199,7 +189,7 @@ function MenuCards({c,t,language,detail=false}) {
 function Treatments({c,t,language}) {
   return <section className="sk-treatments"><img className="sk-treat-shadow" src={IMG('shadow-leaves')} alt="" width="1600" height="900" loading="lazy"/><div className="sk-container"><SecHead title={t.servicesTitle} center id="treatments"/><MenuCards c={c} t={t} language={language}/></div></section>;
 }
-// Reviews: C's espresso panel. The cards drift sideways on a loop; hover, focus or Pause stops them, reduced motion
+// Reviews: C's espresso panel. The cards drift sideways on a loop; hover, focus or touch stops them, reduced motion
 // shows a row you scroll yourself. The rating is shown without a review count.
 function ReviewCard({review:r,t,dup=false}) {
   return <li className={`sk-rev ${dup?'':'sk-client-review'}`}>
@@ -210,7 +200,7 @@ function ReviewCard({review:r,t,dup=false}) {
   </li>;
 }
 function Reviews({c,t}) {
-  const [held,setHeld]=useState(false);const [still,setStill]=useState(false);const strip=useRef(null);
+  const [still,setStill]=useState(false);const strip=useRef(null);
   useEffect(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)setStill(true);},[]);
   // The strip drifts on its own; hovering, focusing or touching it hands control to the visitor, who can scroll it
   // freely (trackpad, wheel, swipe). It loops by wrapping one set's width.
@@ -273,13 +263,6 @@ function FAQ({c,t}) {return <section className="sk-faq sk-container"><div classN
 // The full botanical band runs edge to edge into the footer on every page.
 function Footer({c,t}) {return <div className="sk-footer-wrap"><img className="sk-band-img" src={IMG('botanical-band')} alt="" width="1600" height="686" loading="lazy"/><footer className="sk-footer"><div className="sk-container"><div className="sk-footer-main"><div><Brand c={c}/><p>{t.footerLine}</p></div><div><a href="/services/">{t.treatmentPrices}</a><a href="/about/">{t.about}</a><a href={c.artist.instagram} target="_blank" rel="noreferrer">Instagram</a></div><div><a href={`tel:${c.phone}`}>{c.phoneDisplay}</a><a href={c.mapUrl} target="_blank" rel="noreferrer">{c.address}</a><a href="/book/">{t.request}</a></div></div><div className="sk-footer-bottom"><span>© 2026 {c.shortName}</span><a href="/privacy/">{t.privacy}</a></div></div></footer></div>;}
 
-// Services intro: B's face map. Choosing brows, eyes, lips or skin redraws that part of the face and shows its
-// treatments. Without JavaScript all four panels are listed.
-const ZONES=[['brows','makeup',[11,10,12],['natural','hairstroke','lasting','custom'],'brows-1',{left:'13.5%',top:'32%'},false],
-  ['eyes','makeup',[13],['precise','lasting','safe','custom'],null,{left:'88%',top:'41.5%'},false],
-  ['lips','makeup',[15,14],['lips','lasting','healing','confidence'],'lip-blush',{left:'17.5%',top:'72.7%'},true],
-  ['skin','skin',[1,6,2,5,3,7,8,9,4],['cleanse','hydrate','brighten','soothe'],'acne',{left:'88%',top:'61.2%'},true]];
-const HITS=[['skin',{left:'34%',top:'20.5%',width:'32%',height:'11%'}],['skin',{left:'23%',top:'49.5%',width:'20%',height:'13%'}],['skin',{left:'57%',top:'49.5%',width:'20%',height:'13%'}],['brows',{left:'24%',top:'32.4%',width:'52%',height:'7.4%'}],['eyes',{left:'27%',top:'40.2%',width:'46%',height:'8.6%'}],['lips',{left:'38.5%',top:'63%',width:'23%',height:'9.4%'}]];
 // /services/: her two menus with every price, the benefit icons, then the FAQ.
 function Services({c,t,language}) {
   return <>

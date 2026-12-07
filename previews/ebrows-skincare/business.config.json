@@ -1305,6 +1305,86 @@
           "width": 988,
           "height": 562
         }
+      },
+      {
+        "id": "pair-g30",
+        "layout": "stack",
+        "label": "brows",
+        "before": {
+          "src": "/web/work-g30-before.webp",
+          "width": 1000,
+          "height": 493
+        },
+        "after": {
+          "src": "/web/work-g30-after.webp",
+          "width": 1000,
+          "height": 493
+        },
+        "source": "GBP photo g30"
+      },
+      {
+        "id": "pair-y081",
+        "layout": "stack",
+        "label": "brows",
+        "before": {
+          "src": "/web/work-y081-before.webp",
+          "width": 1000,
+          "height": 490
+        },
+        "after": {
+          "src": "/web/work-y081-after.webp",
+          "width": 1000,
+          "height": 489
+        },
+        "source": "Yelp photo y081"
+      },
+      {
+        "id": "pair-y089",
+        "layout": "stack",
+        "label": "brows",
+        "before": {
+          "src": "/web/work-y089-before.webp",
+          "width": 1000,
+          "height": 490
+        },
+        "after": {
+          "src": "/web/work-y089-after.webp",
+          "width": 1000,
+          "height": 489
+        },
+        "source": "Yelp photo y089"
+      },
+      {
+        "id": "pair-y58",
+        "layout": "stack",
+        "label": "brows",
+        "before": {
+          "src": "/web/work-y58-before.webp",
+          "width": 1000,
+          "height": 489
+        },
+        "after": {
+          "src": "/web/work-y58-after.webp",
+          "width": 1000,
+          "height": 489
+        },
+        "source": "Yelp photo y58"
+      },
+      {
+        "id": "pair-y085",
+        "layout": "split",
+        "label": "brows",
+        "before": {
+          "src": "/web/work-y085-before.webp",
+          "width": 491,
+          "height": 332
+        },
+        "after": {
+          "src": "/web/work-y085-after.webp",
+          "width": 496,
+          "height": 332
+        },
+        "source": "Yelp photo y085 (cropped above the overlay text)"
       }
     ]
   },
