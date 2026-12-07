@@ -353,25 +353,29 @@
   },
   "treatmentGallery": {
     "title": "A closer look.",
-    "description": "Client photos haven’t been added yet. This gallery will feature brows, permanent makeup and skincare.",
+    "source": "Owner and client photos on the Ebrows Artistry Google Business Profile, collected 2026-12-06 from Brian's signed-in session (gbp-signed-in g30, g31, g03).",
     "items": [
       {
-        "id": "brows",
-        "label": "Brows",
+        "id": "brows-before-after",
+        "labelKey": "galleryBeforeAfter",
         "tone": "clay",
-        "photo": null
+        "photo": {
+          "src": "/client-photos/brows-before-after.jpg",
+          "alt": "A client's brows before and after treatment at Ebrows Artistry",
+          "width": 1400,
+          "height": 1400
+        }
       },
       {
-        "id": "permanent-makeup",
-        "label": "Lips & eyeliner",
-        "tone": "sand",
-        "photo": null
-      },
-      {
-        "id": "skincare",
-        "label": "Skincare",
+        "id": "brows-shading",
+        "labelKey": "galleryShading",
         "tone": "sage",
-        "photo": null
+        "photo": {
+          "src": "/client-photos/brows-shading-1.jpg",
+          "alt": "Close-up of powder-shaded brows by Truc Le",
+          "width": 740,
+          "height": 740
+        }
       }
     ]
   },
@@ -445,7 +449,7 @@
       "choose": "Choose treatment",
       "priceNote": "Prices marked “From” vary by treatment. Call to discuss your options.",
       "galleryTitle": "A closer look.",
-      "galleryDesc": "Client photos haven’t been added yet. Ask Truc to see examples of brows, permanent makeup and skincare.",
+      "galleryDesc": "Brow work from the studio, as posted on its Google listing.",
       "bookTitle": "Let’s plan your visit.",
       "previewNotice": "Online requests open soon. Until then, call the studio to book your appointment.",
       "treatmentLabel": "Your treatment",
@@ -461,7 +465,7 @@
       "requiredError": "Please complete your treatment, preferred day, name and phone number.",
       "emailError": "Enter a valid email address or leave this field empty.",
       "footerLine": "Brows, permanent makeup and skincare in Westminster, California.",
-      "photoDisclaimer": "Editorial photographs, not client results.",
+      "photoDisclaimer": "Photos on the home page are illustrative. Gallery and studio photos are from Ebrows Artistry.",
       "photoCredits": "Photography credits",
       "privacy": "Privacy",
       "privacyText": "The appointment form does not send your details yet. What you enter stays in this browser tab and clears when you reload. Your language choice is saved on this device. External links follow their own privacy policies. The embedded map connects to Google when it loads and follows Google’s privacy policy.",
@@ -515,7 +519,9 @@
       "reviewFull": "Read full review",
       "reviewLess": "Show less",
       "notFoundTitle": "This page doesn’t exist.",
-      "notFoundText": "The link may be old or mistyped. The treatments and prices are one click away."
+      "notFoundText": "The link may be old or mistyped. The treatments and prices are one click away.",
+      "galleryBeforeAfter": "Before and after",
+      "galleryShading": "Powder-shaded brows"
     },
     "vi": {
       "home": "Trang chủ",
@@ -566,7 +572,7 @@
       "choose": "Chọn dịch vụ",
       "priceNote": "Giá ghi “Từ” có thể thay đổi theo dịch vụ. Vui lòng gọi để trao đổi thêm.",
       "galleryTitle": "Cận cảnh vẻ đẹp.",
-      "galleryDesc": "Hình ảnh khách hàng chưa được đăng tải. Bạn có thể hỏi Truc để xem mẫu chân mày, phun xăm và chăm sóc da.",
+      "galleryDesc": "Tác phẩm chân mày của studio, được đăng trên trang Google.",
       "bookTitle": "Cùng lên lịch ghé thăm.",
       "previewNotice": "Đặt lịch trực tuyến sắp ra mắt. Trong lúc chờ, vui lòng gọi studio để đặt lịch hẹn.",
       "treatmentLabel": "Dịch vụ của bạn",
@@ -582,7 +588,7 @@
       "requiredError": "Vui lòng chọn dịch vụ, ngày mong muốn, nhập họ tên và số điện thoại.",
       "emailError": "Nhập địa chỉ email hợp lệ hoặc để trống ô này.",
       "footerLine": "Chân mày, phun xăm thẩm mỹ và chăm sóc da tại Westminster, California.",
-      "photoDisclaimer": "Ảnh minh họa, không phải kết quả của khách hàng.",
+      "photoDisclaimer": "Ảnh trên trang chủ chỉ mang tính minh họa. Ảnh thư viện và studio là của Ebrows Artistry.",
       "photoCredits": "Nguồn ảnh",
       "privacy": "Quyền riêng tư",
       "privacyText": "Biểu mẫu lịch hẹn hiện chưa gửi thông tin của bạn. Những gì bạn nhập chỉ nằm trong thẻ trình duyệt này và sẽ bị xóa khi tải lại trang. Lựa chọn ngôn ngữ được lưu trên thiết bị này. Các liên kết bên ngoài có chính sách riêng tư riêng. Bản đồ nhúng kết nối với Google khi tải và tuân theo chính sách quyền riêng tư của Google.",
@@ -636,12 +642,20 @@
       "reviewFull": "Đọc toàn bộ đánh giá",
       "reviewLess": "Thu gọn",
       "notFoundTitle": "Trang này không tồn tại.",
-      "notFoundText": "Đường dẫn có thể đã cũ hoặc bị gõ sai. Bạn có thể xem dịch vụ và bảng giá ngay bên dưới."
+      "notFoundText": "Đường dẫn có thể đã cũ hoặc bị gõ sai. Bạn có thể xem dịch vụ và bảng giá ngay bên dưới.",
+      "galleryBeforeAfter": "Trước và sau",
+      "galleryShading": "Chân mày phun bột"
     }
   },
   "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.588036066535!2d-117.9614881!3d33.7454674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd27b7a2ab6975%3A0x3e31a657816fef24!2s9613%20Bolsa%20Ave%2C%20Westminster%2C%20CA%2092683!5e0!3m2!1sen!2sus!4v1796461469519!5m2!1sen!2sus",
   "googleReviewsUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",
-  "aboutPhoto": null,
+  "aboutPhoto": {
+    "src": "/client-photos/studio-front-desk.jpg",
+    "alt": "The Ebrows Artistry team at the front desk, under the studio's crescent logo",
+    "width": 1200,
+    "height": 1600,
+    "source": "Owner and client photos on the Ebrows Artistry Google Business Profile, collected 2026-12-06 from Brian's signed-in session (gbp-signed-in g30, g31, g03)."
+  },
   "reviews": [
     {
       "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ebrows+Artistry+9613+Bolsa+Ave+Westminster",

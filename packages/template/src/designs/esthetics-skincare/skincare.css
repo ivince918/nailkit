@@ -227,3 +227,8 @@ html{scrollbar-color:var(--color-muted) var(--color-paper)}
 /* One heading family: every h1–h3 in the display serif at weight 500 (the hero headline keeps its lighter 400). */
 .sk-site main h1,.sk-site main h2,.sk-site main h3{font-family:var(--font-display);font-weight:500}
 .sk-site .sk-hero h1{font-weight:400}
+/* Real gallery photos: as many columns as photos, square frames so stacked before/after shots stay whole. */
+.sk-site .sk-gallery-grid{grid-template-columns:repeat(var(--gallery-count,3),minmax(0,1fr))}
+.sk-site .sk-gallery-item .sk-photo-placeholder:has(img){aspect-ratio:1/1;min-height:0;border:0}
+.sk-site .sk-gallery-item figcaption{font-size:18px}
+@media(max-width:540px){.sk-site .sk-gallery-grid{grid-template-columns:minmax(0,1fr)}}
