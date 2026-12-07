@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, Phone, Languages, ArrowRight, Instagram } from 'lucide-react';
+import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, Phone, Languages, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '../../hooks/useScrollReveal.js';
 import { ICONS } from './icons.js';
 import { FACE, DIVIDER, ULINE } from './linework.js';
@@ -50,6 +50,10 @@ function SecHead({ title, desc, center = false, as: Heading = 'h2', id }) {
 // Google's "G", shown wherever the Google rating appears.
 function GoogleG({ size = 22 }) {
   return <svg className="sk-g" width={size} height={size} viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.2C12.400 13.700 17.700 9.500 24 9.500z"/><path fill="#4285F4" d="M46.1 24.5c0-1.600-.1-3.100-.4-4.500H24v9h12.400c-.5 2.900-2.200 5.300-4.600 6.900l7.600 5.900c4.500-4.100 6.700-10.200 6.700-17.300z"/><path fill="#FBBC05" d="M10.500 28.600A14.500 14.500 0 0 1 9.700 24c0-1.600.3-3.100.8-4.600l-7.900-6.200A24 24 0 0 0 0 24c0 3.900.9 7.500 2.600 10.800l7.900-6.200z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.200-13.500-9.900l-7.900 6.200C6.500 42.600 14.600 48 24 48z"/></svg>;
+}
+// Instagram glyph in its own brand gradient.
+function InstagramMark({ size = 24 }) {
+  return <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true"><defs><radialGradient id="ig-g" cx="30%" cy="107%" r="150%"><stop offset="0" stopColor="#fdf497"/><stop offset=".05" stopColor="#fdf497"/><stop offset=".45" stopColor="#fd5949"/><stop offset=".6" stopColor="#d6249f"/><stop offset=".9" stopColor="#285AEB"/></radialGradient></defs><rect width="48" height="48" rx="12" fill="url(#ig-g)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" strokeWidth="3"/><circle cx="24" cy="24" r="6.2" fill="none" stroke="#fff" strokeWidth="3"/><circle cx="31.6" cy="16.4" r="1.9" fill="#fff"/></svg>;
 }
 // Yelp source mark: a small red tile with a white burst, sized like the Google G.
 function YelpMark({ size = 22 }) {
@@ -200,7 +204,7 @@ function ReviewCard({review:r,t,dup=false}) {
   return <li className={`sk-rev ${dup?'':'sk-client-review'}`}>
     <span role="img" aria-label={t.reviewRating.replace('{rating}',r.rating)}><Stars n={r.rating} size={20}/></span>
     <blockquote lang={r.originalLanguage}>{r.text}</blockquote>
-    <p className="sk-rev-by"><span className="sk-rev-name">{r.author}</span><span className="sk-rev-src" role="img" aria-label={t.googleReview}><GoogleG size={22}/></span></p>
+    <p className="sk-rev-by"><span className="sk-rev-name">{r.author}</span>{r.source==='yelp'?<span className="sk-rev-src" role="img" aria-label={t.yelpReview}><YelpMark size={22}/></span>:<span className="sk-rev-src" role="img" aria-label={t.googleReview}><GoogleG size={22}/></span>}</p>
   </li>;
 }
 function Reviews({c,t}) {
@@ -235,7 +239,7 @@ function Meet({c,t}) {
       <div className="sk-seal" aria-hidden="true"><span className="sk-seal-n">{c.artist.yearsExperience}</span><span className="sk-seal-t">{t.sealYears}</span></div></div>
     <div className="sk-meet-copy reveal"><Strokes/><h2>{t.artistTitle}</h2><p className="sk-bio">{t.meetBio}</p>
       <ul className="sk-facts"><li><Ring name="hairstroke"/>{t.meetFactYears}</li><li><Ring name="certified"/>{t.meetFactLicensed}</li><li><Ring name="language"/><span lang="vi">{c.translations.vi.bandLanguage}</span></li></ul>
-      <div className="sk-sign-row"><span className="sk-script sk-sign" aria-hidden="true">{c.artist.name}</span><a className="sk-ig" href={c.artist.instagram} target="_blank" rel="noreferrer" aria-label={`${t.instagram}: @trucle_3deyebrows`}><Instagram size={22} aria-hidden="true"/><span>@trucle_3deyebrows</span></a></div></div>
+      <div className="sk-sign-row"><span className="sk-script sk-sign" aria-hidden="true">{c.artist.name}</span><a className="sk-ig" href={c.artist.instagram} target="_blank" rel="noreferrer" aria-label={`${t.instagram}: @trucle_3deyebrows`}><InstagramMark size={24}/><span>@trucle_3deyebrows</span></a></div></div>
   </div></section>;
 }
 // Visit: B's map card with the details card overlapping it. On /contact/ this section carries the page's main heading.
@@ -257,7 +261,7 @@ function PhotoPlaceholder({c,photo,alt}) {
   return <div className="sk-photo-placeholder"><Photo c={c} src={photo.src} alt={alt||photo.alt} width={photo.width} height={photo.height}/></div>;
 }
 // Photo slots render only once a real photo is in the config; empty frames never ship.
-function Artist({c,t}) {const photo=c.artist.photo?.src;return <section className="sk-artist" id="artist"><div className={`sk-container sk-artist-grid ${photo?'':'sk-no-photo'}`}>{photo&&<div className="sk-artist-portrait reveal"><PhotoPlaceholder c={c} photo={c.artist.photo} alt={t.artistPhotoAlt}/></div>}<div className="sk-artist-copy reveal"><Strokes/><h1 className="sk-artist-heading">{t.artistTitle}</h1><p>{t.artistBio}</p><div className="sk-actions"><Book c={c} label={t.bookAppointment}/><a className="sk-ig" href={c.artist.instagram} target="_blank" rel="noreferrer" aria-label={`${t.instagram}: @trucle_3deyebrows`}><Instagram size={22} aria-hidden="true"/><span>@trucle_3deyebrows</span></a></div></div></div></section>;}
+function Artist({c,t}) {const photo=c.artist.photo?.src;return <section className="sk-artist" id="artist"><div className={`sk-container sk-artist-grid ${photo?'':'sk-no-photo'}`}>{photo&&<div className="sk-artist-portrait reveal"><PhotoPlaceholder c={c} photo={c.artist.photo} alt={t.artistPhotoAlt}/></div>}<div className="sk-artist-copy reveal"><Strokes/><h1 className="sk-artist-heading">{t.artistTitle}</h1><p>{t.artistBio}</p><div className="sk-actions"><Book c={c} label={t.bookAppointment}/><a className="sk-ig" href={c.artist.instagram} target="_blank" rel="noreferrer" aria-label={`${t.instagram}: @trucle_3deyebrows`}><InstagramMark size={24}/><span>@trucle_3deyebrows</span></a></div></div></div></section>;}
 function About({c,t}) {const photo=c.aboutPhoto?.src;return <><Artist c={c} t={t}/><section className={`sk-about-detail sk-container ${photo?'':'sk-no-photo'}`}>{photo&&<PhotoPlaceholder c={c} photo={{...c.aboutPhoto,src:IMG('studio-front-desk')}}/>}<div><Strokes/><h2>{t.careTitle}</h2><p>{t.careDescription}</p><div className="sk-about-facts"><div><MapPin size={24} aria-hidden="true"/><div><strong>{c.locatedIn}</strong><address>{c.streetAddress}, {c.city}</address></div></div><div><Clock3 size={24} aria-hidden="true"/><div><strong>{t.hours}</strong><p>{t.sunday}</p></div></div></div><Link href="/services/">{t.treatmentPrices}<ArrowRight size={20} aria-hidden="true"/></Link></div></section><Reviews c={c} t={t}/><Appointment c={c} t={t}/></>;}
 function Appointment({c,t}) {return <section className="sk-appointment"><div className="sk-container sk-appointment-grid"><div className="reveal"><Strokes/><h2>{t.appointmentTitle}</h2><p>{t.appointmentDesc}</p><Book c={c} label={t.request}/></div><ol>{[1,2,3].map(n=><li key={n} className="reveal" style={{'--i':n-1}}><span aria-hidden="true">{n}</span><div><h3>{t[`step${n}`]}</h3><p>{t[`step${n}desc`]}</p></div></li>)}</ol></div></section>;}
 function FAQ({c,t}) {return <section className="sk-faq sk-container"><div className="reveal"><Strokes/><h2>{t.faqTitle}</h2><Link href={`tel:${c.phone}`}>{t.call} {c.phoneDisplay}</Link></div><div>{t.faqs.map((f,i)=><details key={i}><summary>{f.question}<Plus size={22} aria-hidden="true"/></summary><p>{f.answer}</p></details>)}</div></section>;}

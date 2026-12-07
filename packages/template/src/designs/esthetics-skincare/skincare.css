@@ -779,3 +779,19 @@ h1{overflow-wrap:normal;word-break:normal;hyphens:none}
 .sk-js .reveal.is-in img{transform:none}
 .sk-js .sk-prices>li.reveal{transform:translateY(12px);transition-duration:600ms;transition-delay:calc(var(--i,0)*45ms)}
 @media(prefers-reduced-motion:reduce){.sk-js .reveal,.sk-js .reveal img{transform:none!important;transition:opacity 200ms linear!important;transition-delay:0ms!important}}
+
+/* Hero frame is now wide (Brian, 2026-12-07): the pair is shown whole, near its native 888x370, so it stays sharp.
+   A flattened arch keeps the doorway feel; the crescent and the round inset stay. */
+.sk-hero-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.sk-arch-wrap{max-width:660px;align-self:center}
+.sk-arch{border-radius:50% 50% 22px 22px / 46% 46% 22px 22px}
+.sk-arch-stack::after{border-radius:50% 50% 30px 30px / 46% 46% 30px 30px;inset:-12px}
+.sk-ba-stage{aspect-ratio:888/420}
+.sk-ba-stage img{object-position:50% 60%}
+.sk-ba-stage .sk-tab{bottom:22px}
+.sk-arch-stack::before{left:-70px;top:-64px;width:240px}
+.sk-hero-tile{width:clamp(96px,9vw,132px)!important;top:-34px!important;right:-18px!important}
+@media(max-width:900px){.sk-hero-grid{grid-template-columns:1fr}.sk-arch-wrap{max-width:560px;justify-self:center}}
+
+/* Both review links read and underline the same way */
+.sk-rev-actions .sk-text-link{border-bottom:0;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--color-gold-light);text-underline-offset:8px;background:none}

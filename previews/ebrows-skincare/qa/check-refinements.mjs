@@ -18,7 +18,7 @@ try{
  await reveal();await page.screenshot({path:'qa/refined-home-desktop.png',fullPage:true});
  report.checks.push('equal framed treatment images','dedicated About navigation','user-supplied map replaces visit photo');
  for(const route of ['/services/','/about/']){await ready(route);await reveal();await page.screenshot({path:`qa/refined-${route.split('/')[1]}-desktop.png`,fullPage:true});}
- assert.equal(await page.$$eval('.sk-client-review',es=>es.length),4);assert.equal(await page.$$eval('.sk-about-detail .sk-photo-placeholder img',es=>es.length),1);assert.equal(await page.$$eval('.sk-artist .sk-photo-placeholder img',es=>es.length),1);
+ assert.equal(await page.$$eval('.sk-client-review',es=>es.length),8);assert.equal(await page.$$eval('.sk-about-detail .sk-photo-placeholder img',es=>es.length),1);assert.equal(await page.$$eval('.sk-artist .sk-photo-placeholder img',es=>es.length),1);
  assert.equal(await page.$$eval('.sk-client-review a',es=>es.every(e=>e.href.startsWith('https://'))),true);
  await ready('/services/');assert.equal(await page.$$eval('[data-service-id]',es=>es.length),15);assert.equal(await page.$$eval('.sk-fm-chip',es=>es.length),0);
  assert.equal(await page.$$eval('#makeup [data-service-id]',es=>es.length),6);assert.equal(await page.$$eval('#skin [data-service-id]',es=>es.length),9);
