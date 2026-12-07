@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Plus, Menu, X, MapPin, Clock3, Star, Check, ChevronDown, Pause, Play } from 'lucide-react';
 import { useScrollReveal } from '../../hooks/useScrollReveal.js';
 import './skincare.css';
 
@@ -94,25 +94,27 @@ function PhotoPlaceholder({photo}) {
 function Artist({c,t}) {const photo=c.artist.photo?.src;return <section className="sk-artist" id="artist"><div className={`sk-container sk-artist-grid ${photo?'':'sk-no-photo'}`}>{photo&&<div className="sk-artist-portrait reveal"><PhotoPlaceholder photo={c.artist.photo}/></div>}<div className="sk-artist-copy reveal"><h1 className="sk-artist-heading">{t.artistTitle}</h1><p>{t.artistBio}</p><div className="sk-actions"><Link href={`tel:${c.phone}`}>{t.call} {c.phoneDisplay}</Link><Link href={c.artist.instagram} outline target="_blank" rel="noreferrer">{t.instagram}</Link></div></div></div></section>;}
 // On /contact/ the studio section is the page's main heading.
 function Visit({c,t,language,main=false}) {const Heading=main?'h1':'h2';return <section className="sk-visit" id="visit"><div className="sk-container sk-visit-grid"><div className="sk-map-frame"><iframe src={`${c.mapEmbedUrl}&hl=${language||'en'}`} width="600" height="450" title={t.mapTitle} allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin"/><a href={c.mapUrl} target="_blank" rel="noreferrer">{t.mapHelp}</a></div><div className="sk-visit-copy reveal"><Heading>{t.studioTitle}</Heading><p>{t.studioDescription}</p><address>{c.streetAddress}<br/>{c.city}, {c.region} {c.postalCode}</address><p>{t.hours}<br/>{t.sunday}</p><div className="sk-actions"><Link href={c.mapUrl} target="_blank" rel="noreferrer">{t.directions}</Link><Link href={`tel:${c.phone}`} outline>{t.call} {c.phoneDisplay}</Link></div></div></div></section>;}
-function ReviewCard({review:r,t}) {
-  const [expanded,setExpanded]=useState(false);
-  return <figure className="sk-client-review">
-    <span role="img" aria-label={t.reviewRating.replace('{rating}',r.rating)}><Stars n={r.rating} size={20}/></span>
-    <blockquote lang={r.originalLanguage}>{expanded?r.fullText:r.text}</blockquote>
-    {r.fullText&&<button className="sk-review-expand" type="button" aria-expanded={expanded} onClick={()=>setExpanded(!expanded)}>{expanded?t.reviewLess:t.reviewFull}<Plus size={18} aria-hidden="true"/></button>}
-    <figcaption><strong>{r.author}</strong><a href={r.sourceUrl} target="_blank" rel="noreferrer" aria-label={`${t.googleReviews}: ${r.author}`}>Google</a></figcaption>
-  </figure>;
+function ReviewCard({review:r,t,dup=false}) {
+  return <li className={`sk-rcard ${dup?'':'sk-client-review'}`} aria-hidden={dup||undefined}>
+    <span role="img" aria-label={t.reviewRating.replace('{rating}',r.rating)}><Stars n={r.rating} size={18}/></span>
+    <blockquote lang={r.originalLanguage}>{r.fullText||r.text}</blockquote>
+    <div className="sk-rcard-by"><strong>{r.author}</strong>{dup?<span>Google</span>:<a href={r.sourceUrl} target="_blank" rel="noreferrer" aria-label={`${t.googleReviews}: ${r.author}`}>Google</a>}</div>
+  </li>;
 }
-// Reviews as a one-row carousel: three cards on desktop, one and a bit on phones. Native scroll with snap;
-// the arrow buttons move one card and disable at either end.
+// Reviews: ported from the Dream Exotics review wall. Two columns of cards drift upward on a seamless loop
+// (each column repeats its cards three times so four reviews never run short); hover, focus or Pause stops it,
+// and reduced motion shows a still list.
 function Reviews({c,t}) {
-  const track=useRef(null);const [edge,setEdge]=useState({start:true,end:false});
-  useEffect(()=>{const el=track.current;if(!el)return;const sync=()=>setEdge({start:el.scrollLeft<4,end:el.scrollLeft+el.clientWidth>=el.scrollWidth-4});sync();el.addEventListener('scroll',sync,{passive:true});window.addEventListener('resize',sync);return()=>{el.removeEventListener('scroll',sync);window.removeEventListener('resize',sync);};},[]);
+  const wall=useRef(null);const [held,setHeld]=useState(false);const [still,setStill]=useState(false);
+  useEffect(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)setStill(true);},[]);
+  useEffect(()=>{const el=wall.current;if(!el||still)return;const pace=()=>el.querySelectorAll('.sk-rw-list').forEach(l=>{const shift=(l.scrollHeight+16)/3;if(shift)l.style.animationDuration=(shift/24).toFixed(1)+'s';});pace();document.fonts?.ready.then(pace);addEventListener('resize',pace);return()=>removeEventListener('resize',pace);},[still,t]);
   if(!c.reviews?.length)return null;
-  const move=dir=>{const el=track.current;const card=el.querySelector('.sk-client-review');const step=card?card.getBoundingClientRect().width+parseFloat(getComputedStyle(el).columnGap||0):el.clientWidth;el.scrollBy({left:dir*step,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});};
-  return <section className="sk-reviews" id="reviews"><div className="sk-container">
-    <SectionHeading title={t.reviewsTitle} desc={t.reviewsDescription}><div className="sk-carousel-nav"><Link href={c.googleReviewsUrl} quiet target="_blank" rel="noreferrer">{t.googleReviews}</Link><button type="button" onClick={()=>move(-1)} disabled={edge.start} aria-label={t.prevReview}><ChevronLeft size={24}/></button><button type="button" onClick={()=>move(1)} disabled={edge.end} aria-label={t.nextReview}><ChevronRight size={24}/></button></div></SectionHeading>
-    <div className="sk-review-track" ref={track} tabIndex="0" role="region" aria-label={t.reviewsTitle}>{c.reviews.map(r=><ReviewCard review={r} t={t} key={r.author}/>)}</div>
+  const cols=[c.reviews.filter((_,k)=>k%2===0),c.reviews.filter((_,k)=>k%2===1)];
+  return <section className="sk-reviews" id="reviews"><div className="sk-container sk-reviews-grid">
+    <div className="sk-reviews-head"><h2>{t.reviewsTitle}</h2><p className="sk-reviews-score"><Stars size={22}/><span>{t.ratingLine}</span></p><div className="sk-actions"><Link href={c.googleReviewsUrl} quiet target="_blank" rel="noreferrer">{t.googleReviews}</Link></div>{!still&&<button type="button" className="sk-rw-pause" aria-pressed={held} onClick={()=>setHeld(!held)}>{held?<Play size={18}/>:<Pause size={18}/>}{held?t.playReviews:t.pauseReviews}</button>}</div>
+    <div className={`sk-rwall ${still?'is-still':'is-auto'} ${held?'is-held':''}`} ref={wall} role="region" aria-label={t.reviewsTitle}>
+      {cols.map((list,k)=><div className="sk-rw-col" key={k}><ul className="sk-rw-list">{list.map(r=><ReviewCard review={r} t={t} key={r.author}/>)}{!still&&[1,2].flatMap(n=>list.map(r=><ReviewCard review={r} t={t} dup key={r.author+n}/>))}</ul></div>)}
+    </div>
   </div></section>;
 }
 
